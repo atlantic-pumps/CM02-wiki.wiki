@@ -18,7 +18,7 @@ This method can only be carried out using an Android device with Bluetooth.
 11. Ensure that the new firmware version is displaying on the CM02 screen, then turn the device off once more to reinsert the cards.
 12. Reinsert all cards and power the device back up.  The update is now complete.
 ### Via SD card
-1. Request firmware file from Atlantic Pumps - paul.brierley@atlantic-pumps.com
+1. Request firmware file from Atlantic Pumps - design@atlantic-pumps.com
 2. Turn the CM02 off, slide the metal SD card cover to the right, and remove the SD card.
 3. Put the SD card into a computer, and move the firmware file onto it.  Ensure that the firmware file is named "CORE.bin".
 4. Eject the SD card from the computer and put it into the CM02.  Slide the metal cover to the left to lock it in place.
