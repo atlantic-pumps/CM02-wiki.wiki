@@ -17,11 +17,16 @@ This method can only be carried out using an Android device with Bluetooth.
 10. Remove all cards from the CM02 apart from the power supply and 4G cards, then power the device back up.
 11. Ensure that the new firmware version is displaying on the CM02 screen, then turn the device off once more to reinsert the cards.
 12. Reinsert all cards and power the device back up.  The update is now complete.
-#### EnviroHub serial numbers 501 - 520 inclusive
-1. Do this
-2. Do that
-3. Do the other
-### EnviroHub serial numbers up to and including 500, and 521 onwards
-1. Do something
-2. Do something else
-3. Do something else again
+### Via SD card
+1. Request firmware file from Atlantic Pumps - paul.brierley@atlantic-pumps.com
+2. Turn the CM02 off, slide the metal SD card cover to the right, and remove the SD card.
+3. Put the SD card into a computer, and move the firmware file onto it.  Ensure that the firmware file is named "CORE.bin".
+4. Eject the SD card from the computer and put it into the CM02.  Slide the metal cover to the left to lock it in place.
+5. Remove all cards apart from the power supply card, then power up the CM0w.  As it starts up it will load the new programme.
+6. Ensure that the version displayed on the CM02 screen (or on the app) is the correct version, then turn the device off once more to reinsert the cards.
+7. Reinsert all cards and power the device back up.  The update is now complete.
+### Atmel-ICE
+1. Remove all cards from the CM02 apart from the power supply card.
+2. Connect the "SAM" port on the Atmel-ICE to the 10 pin header on the CM02 core board (to the right of the USB connector).
+3. Connect the Atmel-ICE to your computer using a micro USB-B lead which is capable of transferring data (not a charging only lead).
+4. Download the firmware update tool here
