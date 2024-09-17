@@ -29,4 +29,4 @@ This method can only be carried out using an Android device with Bluetooth.
 1. Remove all cards from the CM02 apart from the power supply card.
 2. Connect the "SAM" port on the Atmel-ICE to the 10 pin header on the CM02 core board (to the right of the USB connector).
 3. Connect the Atmel-ICE to your computer using a micro USB-B lead which is capable of transferring data (not a charging only lead).
-4. Download the firmware update tool here
+4. Download the firmware update tool [here](https://github.com/atlantic-pumps/CM02-wiki/raw/master/wifi.exe)
