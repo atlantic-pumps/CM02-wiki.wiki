@@ -30,3 +30,8 @@ This method can only be carried out using an Android device with Bluetooth.
 2. Connect the "SAM" port on the Atmel-ICE to the 10 pin header on the CM02 core board (to the right of the USB connector).
 3. Connect the Atmel-ICE to your computer using a micro USB-B lead which is capable of transferring data (not a charging only lead).
 4. Download the firmware update tool [here](https://github.com/atlantic-pumps/CM02-wiki/raw/master/wifi.exe)
+5. Run the firmware update tool, it will take up to 30 seconds to open, whilst it downloads the latest firmware files.
+6. Select "Core-C" from the dropdown, and press the "Update" button in the lower right.
+7. The CM02 will shutdown whilst the update is in progress, then after approximately 10 seconds will restart.
+8. Ensure that the firmware version is now as expected (displayed on the CM02 screen or in the app), then turn off the device once more to reinsert the cards.
+9. Reinsert all cards and power the device back up.  The update is now complete.
