@@ -13,3 +13,5 @@ The CM02 card to use is the FlowP-B card (flow pulse version B). This works by c
 ### Signal connections for either of the above
 1. Flowmeter terminal 56 connect to FlowP-B terminal S
 2. Flowmeter terminal 57 connect to FlowP-B terminal R
+
+![CM02 FlowP-B Card](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag8000/FlowP-B.jpg)
