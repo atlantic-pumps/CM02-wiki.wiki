@@ -1,0 +1,4 @@
+# Connecting a Mag8000 to a CM02-FlowP-B card
+1. Flowmeter terminal 56 connect to FlowP-B terminal S
+2. Flowmeter terminal 57 connect to FlowP-B terminal R
+3. Flowmeter earth/ground connect to 0V DC in the CM02 (negative of the power supply)
