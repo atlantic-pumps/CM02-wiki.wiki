@@ -16,6 +16,5 @@ The manual for the MAG 5000 can be found [here](https://cache.industry.siemens.c
 1. Flow meter terminal 56 connect to FlowP-B terminal S
 2. Flow meter terminal 57 connect to FlowP-B terminal R
 
-
-![Siemens MAG 5000](https://assets.new.siemens.com/siemens/assets/api/uuid:a8f6079e-d83f-47fd-b36d-692fa7a1a66a/width:2000/quality:high/p-sf01-xx-04297v.jpg)![Siemens MAG 5000 wiring](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJzKc9qZlQRxy1zUop616FJhZ-VIlzpCes5Q&s)
+![Siemens MAG 5000 wiring](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag5000/Mag5000%20terminals.jpg)
 ![CM02 FlowP-B Card](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag8000/FlowP-B.jpg)
