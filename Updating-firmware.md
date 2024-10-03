@@ -32,6 +32,7 @@ This method can only be carried out using an Android device with Bluetooth.
 4. Download the firmware update tool [here](https://github.com/atlantic-pumps/CM02-wiki/raw/refs/heads/master/CM02-ProgPencil-2.4.zip)
 5. Unzip the downloaded file.
 6. In the unzipped folder find the file called "run-this.exe" and double click it.
-7. The CM02 will shutdown whilst the update is in progress, then after approximately 10 seconds will restart.
-8. Ensure that the firmware version is now as expected (displayed on the CM02 screen or in the app), then turn off the device once more to reinsert the cards.
-9. Reinsert all cards and power the device back up.  The update is now complete.
+7. You may have to select "More info" and "Run anyway", depending on your computer settings.
+8. The CM02 will shutdown whilst the update is in progress, then after approximately 10 seconds will restart.
+9. Ensure that the firmware version is now as expected (displayed on the CM02 screen or in the app), then turn off the device once more to reinsert the cards.
+10. Reinsert all cards and power the device back up.  The update is now complete.
