@@ -6,6 +6,7 @@ Flow totaliser zeroing from the Senteos portal is a CM02 feature which was broug
 3. Click the settings cog on the left, this will take you to another login page (for the admin side).
 4. Enter the same username and password again, this should then display a page titled "XYZ Company Administration".
 
+## Adding the "Action"
 Once logged in, you can proceed to adding an "Action" which will trigger flow zeroing.
 1. After logging in to the admin side, click "Actions" on the left.  This will give you a list of existing actions.
 2. Select "Add Action" in the top right.
@@ -18,4 +19,5 @@ Once logged in, you can proceed to adding an "Action" which will trigger flow ze
 9. In "Authorised users" select the users who are permitted to zero the flow total.
 10. Click "Save".
 
+## Triggering the flow totaliser zero
 Now when viewing the device on the portal, the "Actions" window at the top will display a switch labelled "Flow zero".  If you are an authorised user, this switch will not be greyed out.  Switching the switch to the on position then pressing "Set" will send a command to the device to zero the flow.  Next time the device is online (typically immediately) the device will carry out the requested action (zeroing the flow) then set the portal switch back to off.
