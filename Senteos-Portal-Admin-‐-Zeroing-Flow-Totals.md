@@ -19,5 +19,5 @@ Once logged in, you can proceed to adding an "Action" which will trigger flow ze
 9. In "Authorised users" select the users who are permitted to zero the flow total.
 10. Click "Save".
 
-## Triggering the flow totaliser zero
+## Triggering the "Action"
 Now when viewing the device on the portal, the "Actions" window at the top will display a switch labelled "Flow zero".  If you are an authorised user, this switch will not be greyed out.  Switching the switch to the on position then pressing "Set" will send a command to the device to zero the flow.  Next time the device is online (typically immediately) the device will carry out the requested action (zeroing the flow) then set the portal switch back to off.
