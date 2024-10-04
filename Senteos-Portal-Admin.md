@@ -58,20 +58,6 @@ The Senteos Engine is a web portal for viewing parameters monitored by EnviroHub
 1. After logging in to the admin side, click "Parameters" on the left.  This will give you a list of existing parameters.
 2. Use the search functionality at the top of the page to find the parameter you wish to delete.
 3. Click the parameter you wish to delete, and then click "Delete" in the lower right.
-## Adding Actions (CM02)
-"Actions" are switches or user inputs which can be used to send information to CM02 units.
-1. After logging in to the admin side, click "Actions" on the left.  This will give you a list of existing actions.
-2. Select "Add Action" in the top right.
-3. Select the EnviroHub number in the "Device" field, e.g. envirohub500
-### Flow totaliser zeroing
-With 4G cards purchased after 3rd October 2024, and firmware version 2.4 or greater on the core board, flow totals can be zeroed.
-4. Type "Flow zero" or simmilar in the "Name" field.
-5. In the "Parameter serial" field type "TRS" followed by the flow total parameter serial number (found in the app), e.g. "TRS123" for flow total with serial number 123 (00123).
-6. For "Type" select "Digital".
-7. For "Input type" select "Boolean".
-8. Leave "Units" blank.
-9. In "Authorised users" select the users who are permitted to zero the flow total.
-10. Click "Save".
 ## Adding Users
 1. After logging in to the admin side, click "Users" on the left.  This will give you a list of existing users.
 2. Use the search functionality at the top of the page to check if the user is already on the system.
