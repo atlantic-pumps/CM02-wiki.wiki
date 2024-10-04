@@ -1,8 +1,8 @@
 Flow totaliser zeroing from the Senteos portal is a CM02 feature which was brought out with 4G cards purchased after 3rd October 2024, and firmware version 2.4 or greater on the core board.  The user input must first be setup, and then can be triggered as and when necessary.
 
 ## Logging In - Admin
-1. Go to https://senteosengine.com/
-2. Enter your username and password.
+1. Go to https://api.senteosengine.com/admin/login
+2. Enter your username and password (same as for the user portal https://senteosengine.com)
 3. Click the settings cog on the left, this will take you to another login page (for the admin side).
 4. Enter the same username and password again, this should then display a page titled "XYZ Company Administration".
 
