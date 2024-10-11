@@ -1,47 +1,46 @@
-## What does the customer want to monitor?
+## What do you want to monitor?
 Flow (m3/h, l/s)
-* Add a CM02-FlowP – this will connect a flowmetre to the CM02, works with mechanical flowmetres, Siemens Magflow metre, Badger metre, etc. and count pulses, eg. every 100 litres.
+* CM02-FlowP – this will connect a flowmetre to the CM02, works with mechanical flowmetres, Siemens Magflow metre, Badger metre, etc. and count pulses, eg. every 100 litres.
+
 Turbidity (NTU)
-* Add a CM02-Turbidity – this will connect an Aqualabo turbidity sensor (AP current standard sensor) to the CM02, and give a reading in NTU.
-* Add a CM02-Phathom – this will connect a Phathom quadbeam turbidity sensor (the type Siltbuster use) to the CM02, and give a reading in NTU.
+* CM02-Turbidity – this will connect an Aqualabo turbidity sensor to the CM02, and give a reading in NTU.
+* CM02-Phathom – this will connect a Phathom quadbeam turbidity sensor to the CM02, and give a reading in NTU.
+
 TSS (suspended solids, mg/l, ppm)
-To measure TSS we need to first get a sample of the dirty water from site.  Once we have this analysed we can measure mg/l with either of the two above sensor options, but our preference is the Phathom sensor.  Please note that Phathom sensors do not fit in MUs.  If using an MU, then go for the Aqualabo sensor.
+To measure TSS a sample of the dirty water must be taken from site and sent to a lab to obtain the correlation between turbidity and TSS.  Once this has been analysed, the Senteos portal can read mg/l with either of the two above sensor options (turbidity), but our preference for TSS is the Phathom sensor.  Please note that Phathom sensors do not fit in MUs.  If using an MU, the Aqualabo sensor must be used.
+
 pH
-* Add a CM02-PH1 – this will connect a Broadly James pH sensor to the CM02.  Will actually work with almost any pH electrode.
+* CM02-PH1 – this will connect a Broadly James pH sensor to the CM02.  Will actually work with almost any pH electrode.
+
 Dissolved oxygen (DO concentration, DO saturation)
-* Add a CM02-RDOBlue – this will connect an In-Situ RDOBlue probe to the CM02 and give readings of DO concentration and DO saturation.
+* CM02-RDOBlue – this will connect an In-Situ RDOBlue probe to the CM02 and give readings of DO concentration and DO saturation.
+
 Redox (ORP, mV)
-Add a CM02-ORP1590 – this will connect a Khrone ORP 1590 probe to the CM02 and give the ORP reading in mV (millivolts).
+* CM02-ORP1590 – this will connect a Khrone ORP 1590 probe to the CM02 and give the ORP reading in mV (millivolts).
+
 Height / depth (m)
-Add a CM02-VegapulsC21 – this will connect a Vega Vegapuls C21 radar level sensor to the CM02, and give the distance from the sensor in mm.  This can be displayed on the Senteos portal with an offset, so show tank level or something such.
+* CM02-VegapulsC21 – this will connect a Vega Vegapuls C21 radar level sensor to the CM02, and give the distance from the sensor in mm.  This can be displayed on the Senteos portal with an offset, to show tank level, river height, etc..
+
+Dosing on/off (e.g. fixed Stenner dosing pumps)
+* CM02-Dose85MP5 - this provides two 0V outputs for controlling solid state relays, which in turn control Stenner 85MP5 pumps.  The required dose rate is sent to the card, and the card works out how much of each three minute cycle to be on for to achieve the desired dose rate.
+
+Contactor on/off (e.g. to control a pump)
+* CM02-SwitchOR – this will provide a relay 0V contact.
+
+## What power supply will be available?
+* 24V DC – then add a CM02-PSU24 card – in most cases this would also work on 12V DC, please refer to Atlantic Pumps engineering to check if not 24V DC.
+* (we don’t have any other voltages as yet)
+
+## Is online monitoring required?
+* CM02-4G-Module – this will mean parameters such as flowrate can be displayed on Senteos.  This requires a SIM card, typically a 500MB per month data limit is ample.
  
-
-What power supply does the customer have?
-
-24V DC – then add a CM02-PSU24 card – in most cases this would also work on 12V DC, please refer to engineering to check if not 24V DC.
-(we don’t have any other voltages as yet)
+## What does the CM02 Base unit include?
+* CM02 motherboard (core), enclosure, screws, lid seal, etc.
  
-
-Online monitoring?
-
-Add a CM02-4G, CM02-4GU and SIM card – this will mean we can display parameters such as flowrate on Senteos.  If the customer is a hire partner such as RVT, we do not supply the SIM card.
- 
-
-Want to turn something on or off based on a parameter such as pH?
-
-Add a CM02-SwitchOR – this will provide a 0V contact for the customer (or one of our control panels) to use.
- 
-
-What does the CM02 Base unit on Orderwise include?
-
-CM02 motherboard, enclosure, screws, lid seal, etc.
- 
-
-What does the CM02 Standard unit on Orderwise include?
-
-CM02 motherboard, enclosure, screws, lid seal, etc.
-CM02-PSU24 card – 24V DC power supply card
-CM02-4G & CM02-4GU cards – for sending data to Senteos
-CM02-FlowP card – for monitoring flow
-CM02-Turbidity card – for monitoring turbidity
-CM02-PH1 card – for monitoring pH
+## What does the CM02 Standard unit include?
+* CM02 motherboard, enclosure, screws, lid seal, etc.
+* CM02-PSU24 card – 24V DC power supply card
+* CM02-4G-Module cards – for sending data to Senteos
+* CM02-FlowP card – for monitoring flow
+* CM02-Turbidity card – for monitoring turbidity
+* CM02-PH1 card – for monitoring pH
