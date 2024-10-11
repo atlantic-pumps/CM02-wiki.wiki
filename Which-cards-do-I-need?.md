@@ -1,6 +1,6 @@
 ## What do you want to monitor?
 Flow (m3/h, l/s)
-* CM02-FlowP – this will connect a flowmetre to the CM02, works with mechanical flowmetres, Siemens Magflow metre, Badger metre, etc. and count pulses, eg. every 100 litres.
+* CM02-FlowP – this will connect a flow metre to the CM02, works with mechanical flow metres, Siemens Magflow metre, Badger metre, etc. and count pulses, e.g. every 100 litres.
 
 Turbidity (NTU)
 * CM02-Turbidity – this will connect an Aqualabo turbidity sensor to the CM02, and give a reading in NTU.
