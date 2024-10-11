@@ -40,7 +40,7 @@ Contactor on/off (e.g. to control a pump)
 ## What does the CM02 Standard unit include?
 * CM02 motherboard, enclosure, screws, lid seal, etc.
 * CM02-PSU24 card – 24V DC power supply card
-* CM02-4G-Module cards – for sending data to Senteos
+* CM02-4G-Module – for sending data to Senteos
 * CM02-FlowP card – for monitoring flow
 * CM02-Turbidity card – for monitoring turbidity
 * CM02-PH1 card – for monitoring pH
