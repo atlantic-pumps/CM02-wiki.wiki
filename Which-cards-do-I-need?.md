@@ -7,7 +7,7 @@ Turbidity (NTU)
 * CM02-Phathom – this will connect a Phathom quadbeam turbidity sensor to the CM02, and give a reading in NTU.
 
 TSS (suspended solids, mg/l, ppm)
-To measure TSS a sample of the dirty water must be taken from site and sent to a lab to obtain the correlation between turbidity and TSS.  Once this has been analysed, the Senteos portal can read mg/l with either of the two above sensor options (turbidity), but our preference for TSS is the Phathom sensor.  Please note that Phathom sensors do not fit in MUs.  If using an MU, the Aqualabo sensor must be used.
+* To measure TSS a sample of the dirty water must be taken from site and sent to a lab to obtain the correlation between turbidity and TSS.  Once this has been analysed, the Senteos portal can read mg/l with either of the two above sensor options (turbidity), but our preference for TSS is the Phathom sensor.  Please note that Phathom sensors do not fit in MUs.  If using an MU, the Aqualabo sensor must be used.
 
 pH
 * CM02-PH1 – this will connect a Broadly James pH sensor to the CM02.  Will actually work with almost any pH electrode.
