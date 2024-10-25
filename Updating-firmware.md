@@ -29,7 +29,7 @@ This method can only be carried out using an Android device with Bluetooth.
 1. Remove all cards from the CM02 apart from the power supply card.
 2. Connect the "SAM" port on the Atmel-ICE to the 10 pin header on the CM02 core board (to the right of the USB connector).
 3. Connect the Atmel-ICE to your computer using a micro USB-B lead which is capable of transferring data (not a charging only lead).
-4. Download the firmware update tool [here](https://github.com/atlantic-pumps/CM02-wiki/raw/refs/heads/master/CM02-ProgPencil-2.4.zip)
+4. Download the firmware update tool [here](https://github.com/user-attachments/files/17521920/CM02-ProgPencil-2.5.zip)
 5. Unzip the downloaded file.
 6. In the unzipped folder find the file called "run-this.exe" and double click it.
 7. You may have to select "More info" and "Run anyway", depending on your computer settings.
