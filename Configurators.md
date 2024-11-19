@@ -19,6 +19,7 @@ Cards must be inserted in the following order, working anti-clockwise around the
 * SwitchOR-A (relay output) Pump 2
 * SwitchOR-A (relay output) Pump 3
 * SwitchOR-A (relay output) Solenoid valve
+* PanelPilot-A (Screen)
 * PSU24-C (power supply) 24V DC power supply card
 * 4G Module
 
