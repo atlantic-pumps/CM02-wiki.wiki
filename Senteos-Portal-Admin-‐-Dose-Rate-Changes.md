@@ -23,6 +23,7 @@ Once logged in, you can proceed to adding an "Action" which will trigger dose ra
 9. In "Authorised users" select the users who are permitted to change the dose rate.
 10. In "Min value" put a suitable maximum dose rate (as it's negative), for example -0.00005 for limiting to 50ml / m3.
 11. In "Max value" put a suitable minimum dose rate (as it's negative), for example 0.0 for allowing to turn dosing down to zero.
+12. In "Step" put a suitable step size, e.g. 0.000001 (one volumetric part per million).
 12. Click "Save".
 
 ## Triggering The "Action"
