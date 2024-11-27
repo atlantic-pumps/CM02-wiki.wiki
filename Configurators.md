@@ -6,8 +6,6 @@ Configurators are automatic setup programmes for common CM02 applications.  They
 3. Type "help" and press enter.  The available commands will be shown, including the available configurator options such as "configure hl150".
 4. Type the required command, e.g. "configure hl150" and press enter.  The CM02 will reply if it cannot find the required inputs and outputs, but otherwise will complete setup as necessary.
 
-### Configurator via App
-
 ## Configurator options
 
 ### HL150
