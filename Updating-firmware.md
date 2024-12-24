@@ -29,7 +29,7 @@ This method can only be carried out using an Android device with Bluetooth.
 1. Remove all cards from the CM02 apart from the power supply card.
 2. Connect the "SAM" port on the Atmel-ICE to the 10 pin header on the CM02 core board (to the right of the USB connector).
 3. Connect the Atmel-ICE to your computer using a micro USB-B lead which is capable of transferring data (not a charging only lead).
-4. Download the firmware update tool [here](https://github.com/user-attachments/files/17980240/CM02-ProgPencil-3.0.zip) this download is always the latest stable version.  It is advisable to re-download just before using to ensure you have the latest version.
+4. Download the firmware update tool [here](https://github.com/user-attachments/files/18237810/CM02-ProgPencil-3.1.zip) this download is always the latest stable version.  It is advisable to re-download just before using to ensure you have the latest version.
 5. Unzip the downloaded file.
 6. In the unzipped folder find the file called "run-this.exe" and double click it.
 7. You may have to select "More info" and "Run anyway", depending on your computer settings.
