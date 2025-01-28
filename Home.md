@@ -1,10 +1,11 @@
 [Image banner]
-# Welcome to the CM02 wiki
+# Welcome to the EnviroHub CM02 wiki
 
 [Image CM02]
 
 ## What is the CM02?
 The CM02 is a cutting edge industrial PLC with specialised capabilities for use with EnviroHub systems.  It can be configured for a large array of water monitoring and control purposes and is capable of returning data to the Senteos portal, for graphical display.
+[Example use cases]
 
 ## Why CM02?
 [Update whys]
