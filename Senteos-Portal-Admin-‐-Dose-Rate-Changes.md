@@ -1,10 +1,14 @@
 [Inside Senteos]
+
 Chemical dose rates can be remotely changed from the online Senteos portal.  The CM02 doses chemical in proportion to other inputs (flow, turbidity, etc.), so the proportional factor is the number which must be changed.  The dose rate is a negative fluid proportion, so for example:
+[data table]
 * A proportional factor of -1 would dose as much chemical as the water to be dosed, i.e. a ratio of 1:1
 * A proportional factor of -0.1 would dose 1/10th chemical compared to the water to be dosed, i.e. a ratio of 10:1
 * A proportional factor of -0.00005 would dose 50 parts of chemical to every million parts of water to be dosed
+[note]
 The reason they are negative is that the dosing is controlled with a PID loop with a target of zero, so a positive flow of water to be dosed (positive error) would normally need negative correction to reach the target, but the dosing pump obviously needs a command > zero, so this inverts the control.
 
+## [how to edit dose rate]
 ## Logging In - Admin
 1. Go to https://api.senteosengine.com/admin/login
 2. Enter your username and password (same as for the user portal https://senteosengine.com)
