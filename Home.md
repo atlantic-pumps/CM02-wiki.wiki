@@ -14,3 +14,5 @@ The CM02 is a cutting edge industrial PLC with specialised capabilities for use 
 * Process - dose acids/bases to correct pH levels.
 * Modularity - any input/output "card" can go in any slot, so any combination of inputs and outputs is possible (up to 15 cards).
 * Simplicity - zero setup for inputs, just connect the wires and plug it in.
+
+## Contents page
