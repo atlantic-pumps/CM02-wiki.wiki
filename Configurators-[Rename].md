@@ -10,7 +10,7 @@ Configurators are automatic setup programmes for common CM02 applications.  They
 
 ### [Configs via App]
 
-## Configurator options
+## Configurator options [Diagrams]
 
 ### HL150
 Cards must be inserted in the following order, working anti-clockwise around the CM02 (so starting in the top left corner working downwards, across the bottom and up the right side):
