@@ -1,6 +1,9 @@
 ## Senteos Overview
 The Senteos Engine is a web portal for viewing parameters monitored by EnviroHub CM01 and CM02 devices.  It puts this information into a graphical format for users to view.
+[Images of senteos]
+
 ## Senteos Fundamental Aspects
+[table]
 * Companies - For example "Tarmac".
 * Sites - For example "Tunstead", which are assigned to a company.
 * Users - Either managers (who can see several sites), or non-managers (who can see just the one site they are assigned to).
@@ -8,7 +11,9 @@ The Senteos Engine is a web portal for viewing parameters monitored by EnviroHub
 * Parameters - Measured variables such as pH.  These are each assigned to devices.
 * Actions - Configurable switches and inputs e.g. to change dose rates (CM02 only).  These are each assigned to devices.
 
+[Intro. Common functions to do]
 ![Senteos diagram](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/Senteos/senteos.jpg)
+[Contents & numbered list. Section splits]
 ## Logging In
 1. Go to https://senteosengine.com/
 2. Enter your username and password.
