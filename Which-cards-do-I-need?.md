@@ -1,3 +1,5 @@
+## [Restructure. Split into flow, turb, etc..]
+## [CM02 cards database]
 ## What do you want to monitor?
 Flow (m3/h, l/s)
 * CM02-FlowP – this will connect a flow metre to the CM02, works with mechanical flow metres, Siemens Magflow metre, Badger metre, etc. and count pulses, e.g. every 100 litres.
