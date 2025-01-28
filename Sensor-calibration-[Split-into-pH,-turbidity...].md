@@ -1,5 +1,7 @@
 ## pH calibration
 An Android device with Bluetooth is required to carry out calibration.
+
+[Rephrase]
 1. Search for "envirohub installer" on PlayStore, then download & install.
 2. Open the app, it will ask for location permissions, which is necessary to obtain Bluetooth permissions.  We do not collect or track location data.
 3. Ensure the CM02 you wish to calibrate a sensor on has been powered up for at least 1 minute.
