@@ -1,3 +1,5 @@
+[Why configs are good - simplicity]
+[Details on using configs]
 Configurators are automatic setup programmes for common CM02 applications.  They remove all current state machines, states, rules, conditions, and mappings, then set the new ones up as required, after scanning for the needed inputs and outputs.  Configurators have an expected card order, so it is important to keep the cards in the correct order but where gaps are doesn't matter.  The expected order is so that for example if there are two pH cards, the configurator can always use the first one for pH input and the second for pH output and set rules etc. accordingly.
 
 ### Configurator via USB
@@ -5,6 +7,8 @@ Configurators are automatic setup programmes for common CM02 applications.  They
 2. Open a serial terminal programme capable of serial communication with 8 bits, no parity, one stop bit (for example the Arduino IDE serial monitor).
 3. Type "help" and press enter.  The available commands will be shown, including the available configurator options such as "configure hl150".
 4. Type the required command, e.g. "configure hl150" and press enter.  The CM02 will reply if it cannot find the required inputs and outputs, but otherwise will complete setup as necessary.
+
+### [Configs via App]
 
 ## Configurator options
 
@@ -32,3 +36,5 @@ Cards must be inserted in the following order, working anti-clockwise around the
 * SwitchOR-A (agitator output)
 * PSU24-C (power supply) 24V DC power supply card
 * 4G Module
+
+### [More options?]
