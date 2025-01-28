@@ -1,3 +1,4 @@
+[Inside Senteos]
 Chemical dose rates can be remotely changed from the online Senteos portal.  The CM02 doses chemical in proportion to other inputs (flow, turbidity, etc.), so the proportional factor is the number which must be changed.  The dose rate is a negative fluid proportion, so for example:
 * A proportional factor of -1 would dose as much chemical as the water to be dosed, i.e. a ratio of 1:1
 * A proportional factor of -0.1 would dose 1/10th chemical compared to the water to be dosed, i.e. a ratio of 10:1
