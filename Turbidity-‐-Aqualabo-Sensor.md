@@ -3,10 +3,9 @@
 | ---: | --- |
 | **Component name** | Aqualabo turbidity sensor |
 | **Function** | Turbidity measurement |
-| **CM02 card required** | `CM02-Turbidity` |
-
-[Component image]
-[Card image]
+| **Component image** | <img src="https://github.com/user-attachments/assets/3256b76f-9658-4cf8-9663-d84df8c293a9" width=30%>
+| **CM02 card required** | `CM02-Turbidity`|
+| CM02 card image | <img src="https://github.com/user-attachments/assets/2f4e353f-6f76-4c44-af35-0806b15413de" width=30%> |
 
 ***
 ## Wiring & setup instructions
