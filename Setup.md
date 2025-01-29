@@ -1,6 +1,6 @@
 The Envirohub CM02 is a fully modular PLC. It consists of a main board with core firmware into which removeable 'cards' are inserted. Each card contains the required control electronics for a specific input or output component such as a pH sensor, 4G connectivity or a pump. In general, cards are specific to the manufacturer and model of the input/output component so the correct card must be used.
 
-[Diagram of card in main board]
+[Diagram of some cards being inserted into the main board]
 
 A range of default system setups are provided which cover the majority of use cases. Each of these default systems uses a set list of cards.
 The CM02 can also be setup with a customised list of cards and operating rules to adapt to other system requirements.
@@ -12,6 +12,7 @@ The CM02 can also be setup with a customised list of cards and operating rules t
 Each input/output card is identified by the card name printed onto the circuit board.
 1. Remove the cover of the CM02 enclosure.
 2. Insert the cards required for the application into the main board. Refer to the information below on the position in which to install each card.
+
 Note: Cards must installed in the correct orientation. The CM02 will not be damaged if a card is inserted incorrectly, but it will not function correctly until corrected.
 3. Configure the system type via USB or the smartphone app. 
 
@@ -23,11 +24,12 @@ Note: Cards must installed in the correct orientation. The CM02 will not be dama
 
 ## Setup via the App
 
-## Standard setup configurations[Diagrams]
-These standard setups require the following cards to be inserted into the CM02 main board. They must be inserted in the order listed, moving anticlockwise around the board starting at the top left corner. Empty card slots can be left between cards as long as the order is maintained.
-[Diagram of card slots]
+# Standard setup configurations[Diagrams]
+These standard setups require the following cards to be inserted into the CM02 main board. They must be inserted in the order listed, moving anticlockwise around the board starting at the top left corner. Card slots can be left empty between cards as long as the order is maintained.
 
-### Envirohub HL150
+[Diagram of main board with numbered card slots & anticlockwise arrow]
+
+## Envirohub HL150
 1. Phathom-B (turbidity) 1
 2. Phathom-B (turbidity) 2
 3. Phathom-B (turbidity) 3
@@ -39,7 +41,7 @@ These standard setups require the following cards to be inserted into the CM02 m
 9. PSU24-C (power supply) 24V DC power supply card
 10. 4G Module
 
-### Envirohub TU02
+## Envirohub TU02
 1. PH1-A (pH)
 2. FlowP-B (flow input)
 3. Switch-A (machine on selector switch)
@@ -50,7 +52,7 @@ These standard setups require the following cards to be inserted into the CM02 m
 8. PSU24-C (power supply) 24V DC power supply card
 9. 4G Module
 
-### [Other standard setups]
+## [Other standard setups]
 ...
 
 # other info...
