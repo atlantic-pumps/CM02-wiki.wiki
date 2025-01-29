@@ -59,16 +59,5 @@ These standard setups require the following cards to be inserted into the CM02 m
 ...
 
 # other info...
-Configurators are automatic setup programmes for common CM02 applications.  They remove all current state machines, states, rules, conditions, and mappings, then set the new ones up as required, after scanning for the needed inputs and outputs.  Configurators have an expected card order, so it is important to keep the cards in the correct order but where gaps are doesn't matter.  The expected order is so that for example if there are two pH cards, the configurator can always use the first one for pH input and the second for pH output and set rules etc. accordingly.
-
-There are two main methods of setting up (programming) a CM02, firstly via the Android app, and secondly by plugging a laptop into the USB C port on the CM02 Core board (the main circuit board) and communicating via a serial terminal.  The main method is via the app, but some debugging functions and new features may not be available in the app.
-
-## USB
-### Condition setpoint changes from an input
-[Who would do this? Why is it a lone point?]
-In cases where a condition setpoint must be changed from an input (for example a cycle timer length being changed from a touchscreen), this can be achieved by using input to condition setpoint mappings.  Care must be taken that a frequently changing input is not used, as changes more than once every few hours will prematurely wear out the CM02 memory.  For example, do not adjust a condition setpoint from a pH level, turbidity level, flow rate, or such, whereas this feature can be used for infrequently changing inputs such as user controls.
-The serial commands available are as follows:
-[Are these the serial commands?]
-* Listing out existing mappings - print input to condition setpoint mappings
-* Adding a new mapping - map input 123 to condition 456
-* Deleting an existing mapping - delete mapping number 7
+* Configurators explained
+* Setting custom rules & custom system setup. Card order for custom system.
