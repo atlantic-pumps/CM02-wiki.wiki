@@ -61,7 +61,7 @@ Flow (m3/h, l/s)
 ### Is online monitoring required?
 * CM02-4G-Module – this will mean parameters such as flowrate can be displayed on Senteos.  This requires a SIM card, typically a 500MB per month data limit is ample.
 
----
+ - - - 
 | First Header  | Second Header | 3rd |
 | ------------- | ------------- | ds |
 | Content Cell  || 3rd content |
