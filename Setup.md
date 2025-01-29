@@ -17,10 +17,11 @@ Note: Cards must installed in the correct orientation. The CM02 will not be dama
 3. Configure the system type via USB or the smartphone app. 
 
 ## Setup via USB
-1. Connect power? Connect a USB cable between a laptop and the USB-C port on the main CM02 board, below the screen.
+1. [Connect power?] Connect a USB cable between a laptop and the USB-C port on the main CM02 board, below the screen.
 2. Open a serial terminal programme capable of serial communication with 8 bits, no parity, one stop bit (for example the Arduino IDE serial monitor).
-3. In the serial monitor, type `help` and press enter.  The available commands will be shown, including the available configurator options such as "configure hl150".
-4. Type the required command, e.g. "configure hl150" and press enter.  The CM02 will reply if it cannot find the required inputs and outputs, but otherwise will complete setup as necessary.
+3. In the serial monitor, type `help` and press `Enter`.  The available commands will be displayed, including the available configurator options such as `configure hl150`.
+4. Type the required command (e.g. `configure hl150`) and press `Enter`.  If the CM02 cannot find the required inputs and outputs this will displayed. Otherwise will complete setup as necessary
+[Success message?]
 
 [Diagram of USB-C port location on main board]
 
