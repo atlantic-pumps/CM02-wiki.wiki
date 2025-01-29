@@ -5,11 +5,13 @@
 | **Function** | Turbidity measurement |
 | **CM02 card required** | `CM02-Turbidity` |
 
+[Component image]
+
 [diagrams]
 [Warnings]
 
 ## Wiring & setup instructions
-1. Ensure the CM02 is powered down
+1. Switch off the CM02
 2. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure
 3. Select a turbidity card which will be identified with the text such as “Turbidity-A” [Show on diagram]
 > Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted
