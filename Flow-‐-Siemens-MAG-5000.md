@@ -18,7 +18,7 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 > Disconnect power from the CM02 before inserting cards.
 
 > Card must be inserted in correct orientation and location. See [____].
-1. Connect the flowmeter terminals to the power supply.
+1. Connect the flowmeter terminals to the power supply. This power supply can be the CM02 core board or an external supply.
 
 | 24V Flow meter terminals | 24V Power supply terminals|
 | :---: | :---: |
@@ -38,8 +38,8 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 | 56 | S |
 | 57 | R |
 
-1. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure.
-2. Select a turbidity card (labelled `Turbidity-A`)
+1. Feed the signal cable from flow meter through the appropriate gland in the CM02 enclosure.
+2. Select a flow card (labelled `FlowP-B`)
 3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 | Wire colour | Terminal label|
