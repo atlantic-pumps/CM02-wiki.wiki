@@ -24,7 +24,7 @@ Note: Cards must installed in the correct orientation. The CM02 will not be dama
 
 ## Setup via the App
 
-# Standard setup configurations[Diagrams]
+# Standard setup configurations
 These standard setups require the following cards to be inserted into the CM02 main board. They must be inserted in the order listed, moving anticlockwise around the board starting at the top left corner. Card slots can be left empty between cards as long as the order is maintained.
 
 [Diagram of main board with numbered card slots & anticlockwise arrow]
