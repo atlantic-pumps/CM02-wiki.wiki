@@ -42,7 +42,7 @@ Find your requirement / component in the list below for more information on the 
 | Redox | Khrone ORP 1590 probe | ORP, mV |
 | Distance / Depth | Vega Vegapuls C21 radar level sensor | mm | 
 
-Note: Total Suspended Solids is measured via Turbidity. Lab analysis of a sample is required to correlate the NTU measurement to milligram/litre. The 
+Note: Total Suspended Solids is measured via Turbidity. Lab analysis of a sample is required to correlate the NTU measurement to milligram/litre.
 
 ## Peripherals
 
@@ -54,5 +54,4 @@ Note: Total Suspended Solids is measured via Turbidity. Lab analysis of a sample
 Note: 24V power supply card may function with 12V in most cases. Contact Atlantic Pumps to confirm.
 
 
-###
-If the card you require is not listed here...
+## If the card you require is not listed here...
