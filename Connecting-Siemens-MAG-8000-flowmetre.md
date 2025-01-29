@@ -3,16 +3,16 @@
 | ---: | --- |
 | **Component name** | Siemens MAG 8000 |
 | **Function** | Flow measurement |
-| **Component image** | <img src="https://github.com/user-attachments/assets/64414ba2-f660-4af7-8c5f-25983f8ab139" width=30%>
+| **Component image** | <img src="https://github.com/user-attachments/assets/e525210b-5c26-493c-b9cb-5b6f016cf16a" width=30%>
 | **CM02 card required** | `FlowP-B`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
 
 ***
 ## Summary
 This card counts pulses from the flow meter. The default scaling is 100 litres (0.1 m3) per pulse.
-It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) versions.
+
 > Note that the pulse duration from the flowmeter must be set to 25 milliseconds or greater. This can be viewed / modified in the flowmeter setup. By default, the factory setting is 66 milliseconds.
-> The manual for the MAG 5000 can be found [here](https://cache.industry.siemens.com/dl/files/683/109810683/att_1103281/v1/A5E02338368en_MAG_5000-6000_OI_en-US.pdf). Refer to page 38 for wiring instructions.
+> The manual for the MAG 5000 can be found [here](https://cache.industry.siemens.com/dl/files/781/109769781/att_993156/v1/A5E03071515-AFen_MAG_8000_OI_en-US.pdf). Refer to page 38 for wiring instructions.
 
 ## Wiring & setup instructions
 > Disconnect power from the CM02 before inserting cards.
