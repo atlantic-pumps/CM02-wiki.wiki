@@ -32,28 +32,19 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 | 2 | Neutral (Blue) |
 | Earth/Ground | Earth/Ground |
 
-### Signal connections for either of the above
+2. Feed the signal cable from flow meter through the appropriate gland in the CM02 enclosure.
+3. Select a flow card (labelled `FlowP-B`)
+4. Connect the wires from the flow meter sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+
 | Flow meter terminal | CM02 FlowP-B terminal|
 | :---: | :---: |
 | 56 | S |
 | 57 | R |
 
-1. Feed the signal cable from flow meter through the appropriate gland in the CM02 enclosure.
-2. Select a flow card (labelled `FlowP-B`)
-3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
-
-| Wire colour | Terminal label|
-| :---: | :---:|
-| Red | Red |
-| Green | Green |
-| White | White |
-| Black | Black |
-
-4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
-5. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-6. Switch on the CM02.  The Aqualabo turbidity sensor will be automatically detected and will start reading both turbidity and temperature. This will be displayed on the CM02 core board screen and in the app.
-
-
+5. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+6. Switch on the CM02. The CM02 will automatically detect the sensor is connected. [This will be confirmed...]
+[shows flow on screen? ]
+The Aqualabo turbidity sensor will be automatically detected and will start reading both turbidity and temperature. This will be displayed on the CM02 core board screen and in the app.
 
 [Diagram MAG 5000 terminals 24 V & 230V labelled] [Diagram CM02 flow card terminals labelled]
 ![Siemens MAG 5000 wiring](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag5000/Mag5000%20terminals.jpg)
