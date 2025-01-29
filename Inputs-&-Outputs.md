@@ -1,11 +1,12 @@
-By default, the CM02 is supplied as either a Base Unit or a Standard Unit.
-### CM02 Base unit contents:
+Each input and output connected to the CM02 requires an input/output card. There are 15 card slots for these cards on the core board. By default, the CM02 is supplied as either a Base Unit or a Standard Unit.
+
+### CM02 Base unit contents
 * CM02 motherboard (core), enclosure, screws, lid seal, etc.
 No input/output cards are included within this.
 
 [Diagram base unit contents]
 
-### CM02 Standard unit contents:
+### CM02 Standard unit contents
 * CM02 motherboard (core), enclosure, screws, lid seal, etc.
 * CM02-PSU24 card – 24V DC power supply card
 * CM02-4G-Module – for sending data to Senteos
