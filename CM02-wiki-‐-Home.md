@@ -10,7 +10,7 @@ It offers a simple and hassle-free solution for environmental protection related
 * Low-stress - Online portal for viewing of live data and receiving alerts from anywhere in the world.
 * Control - Integrated control of pumps & valves for automatic responses to pollution events
 * Process - Chemical dosing for water quality correction such as flocculants, coagulants and pH correction
-* Modularity - Interchangeable input and output controls allow any system configuration
+* Modularity - Interchangeable input and output controls allow any system configuration including future upgrades
 * Simplicity - zero setup for inputs, just connect the wires and plug it in.
 
 ### Example applications
