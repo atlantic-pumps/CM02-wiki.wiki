@@ -1,7 +1,7 @@
 ***
 |||
 | ---: | --- |
-| **Component name** | Siemens MAG 5000 |
+| **Component name** | Siemens MAG 5000 (24V & 230V)|
 | **Function** | Flow measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/28c5a8b4-cb3a-4931-ae2a-98d95eafd0e3" width=30%>
 | **CM02 card required** | `FlowP-B`|
@@ -10,6 +10,7 @@
 ***
 ## Summary
 This card counts pulses from the flow meter. The default scaling is 100 litres (0.1 m3) per pulse.
+It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) versions.
 > Note that the pulse duration from the flowmeter must be set to 25 milliseconds or greater. This can be viewed / modified in the flowmeter setup. By default, the factory setting is 66 milliseconds.
 > The manual for the MAG 5000 can be found [here](https://cache.industry.siemens.com/dl/files/683/109810683/att_1103281/v1/A5E02338368en_MAG_5000-6000_OI_en-US.pdf). Refer to page 38 for wiring instructions.
 
@@ -17,15 +18,15 @@ This card counts pulses from the flow meter. The default scaling is 100 litres (
 > Disconnect power from the CM02 before inserting cards.
 
 > Card must be inserted in correct orientation and location. See [____].
-### 24V version (11-30V DC or 11-24V AC) [Data in tables]
-| Flow meter terminal | Power supply terminal|
+1. Connect the flowmeter terminals to the power supply.
+
+| 24V Flow meter terminals | 24V Power supply terminals|
 | :---: | :---: |
 | 1 | + |
 | 2 | - |
 | Earth/Ground | Earth/Ground |
 
-### 230V version (115 to 230V AC)
-| Flow meter terminal | Power supply terminal|
+| 230V Flow meter terminals | 230V Power supply terminals |
 | :---: | :---: |
 | L1 | Line/Live (Brown) |
 | 2 | Neutral (Blue) |
@@ -37,7 +38,23 @@ This card counts pulses from the flow meter. The default scaling is 100 litres (
 | 56 | S |
 | 57 | R |
 
-[Diagram MAG 5000 terminals 24 V & 230V labelled]
-[Diagram CM02 flow card terminals labelled
+1. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure.
+2. Select a turbidity card (labelled `Turbidity-A`)
+3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+
+| Wire colour | Terminal label|
+| :---: | :---:|
+| Red | Red |
+| Green | Green |
+| White | White |
+| Black | Black |
+
+4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
+5. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+6. Switch on the CM02.  The Aqualabo turbidity sensor will be automatically detected and will start reading both turbidity and temperature. This will be displayed on the CM02 core board screen and in the app.
+
+
+
+[Diagram MAG 5000 terminals 24 V & 230V labelled] [Diagram CM02 flow card terminals labelled]
 ![Siemens MAG 5000 wiring](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag5000/Mag5000%20terminals.jpg)
 ![CM02 FlowP-B Card](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag8000/FlowP-B.jpg)
