@@ -16,7 +16,7 @@ It offers a simple and hassle-free solution for environmental protection related
 ### Example applications
 The modular nature of Envirohub CM02 allows it be configured for many different use cases. Our customers have used CM02 is a wide range of applications including:
 * Water quality monitoring of turbidity, pH & dissolved oxygen both upstream and downstream of a waterway infrastructure project to confirm river health.
-* Continuous, automatic uploading of water quality for environmental compliance with historical records that can be accessed online.
+* Continuous, automatic uploading of water quality for environmental compliance with online, historical records.
 * Automated routing of discharges either to local water courses or to onsite recirculation dependent upon live water quality.
 * Chemical dosing for solids settlement and pH correction of process water.
 * Touchscreen, user-controlled solids settlement with monitoring of collected sludge volumes and pumped discharges.
