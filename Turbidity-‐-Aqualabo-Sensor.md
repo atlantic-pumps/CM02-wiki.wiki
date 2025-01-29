@@ -1,6 +1,14 @@
+
+|||
+| ---: | --- |
+| **Component name** | Aqualabo turbidity sensor |
+| **Function** | Turbidity measurement |
+| **CM02 card required** | `CM02-Turbidity` |
+
 [diagrams]
 [Warnings]
 
+## Wiring & setup instructions
 1. Ensure the CM02 is powered down
 2. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure
 3. Select a turbidity card which will be identified with the text such as “Turbidity-A” [Show on diagram]
