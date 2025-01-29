@@ -2,6 +2,8 @@ Each input and output connected to the CM02 requires an input/output card. In ge
 
 There are 15 card slots for these cards on the core board. By default, the CM02 is supplied as either a Base Unit or a Standard Unit.
 
+[core board functions]
+
 ### CM02 Base unit contents
 * CM02 motherboard (core), enclosure, screws, lid seal, etc.
 No input/output cards are included within this.
