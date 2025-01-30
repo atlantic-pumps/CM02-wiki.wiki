@@ -9,7 +9,7 @@
 
 ***
 ## Summary
-This card ...
+This will connect an Aqualabo turbidity sensor to the CM02 and give a reading in NTU.
 
 ## Wiring & setup instructions
 > Disconnect power from the CM02 before inserting cards.
