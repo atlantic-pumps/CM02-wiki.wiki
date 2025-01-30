@@ -6,6 +6,9 @@ and manage companies, sites, devices and users. They can change some settings su
 2. Enter your username and password.
 3. Click the settings cog on the left to access the admin login page.
 4. Enter the same username and password again. A page titled "_XYZ Company Administration_" should be displayed.
+<p align="center">
+  <img width="460" height="300" src="https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/Senteos/senteos1.JPG">
+</p>
 
 ![Senteos logging in](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/Senteos/senteos1.JPG)
 
