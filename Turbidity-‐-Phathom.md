@@ -1,15 +1,15 @@
 ***
 |||
 | ---: | --- |
-| **Component name** | Phathom S40-SWW turbidity sensor |
+| **Component name** | Phathom S40-SWW quadbeam turbidity sensor |
 | **Function** | Turbidity measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%>
-| **CM02 card required** | `---`|
+| **CM02 card required** | `CM02-Phathom`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
 
 ***
 ## Summary
-This card ...
+This card will connect a Phathom S40-SWW quadbeam turbidity sensor to the CM02 and give a reading in NTU.
 > This sensor is incompatible with the Envirohub Monitoring Unit (MU) range. Please use the Aqualabo Turbidity sensor for this application.
 
 ## Wiring & setup instructions
@@ -17,7 +17,7 @@ This card ...
 
 > Card must be inserted in correct orientation and location. See [____].
 1. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure.
-2. Select a turbidity card (labelled `---`)
+2. Select a turbidity card (labelled `CM02-Phathom`)
 3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 | Wire colour | Terminal label|
