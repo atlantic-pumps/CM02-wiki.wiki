@@ -13,7 +13,7 @@
 This will connect a Broadley James pH sensor to the CM02. 
 [ Link to the manual ]
 
-The manual for the sensor can be found [here](files/CM02-wiki/wiki_files/Broadley James S410 pH sensor datasheet.pdf)
+The manual for the sensor can be found [here](files/CM02-wiki/wiki_files/Broadley_James_S410_pH_sensor_datasheet.pdf "Broadley James S410 datasheet pdf")
 
 ## Wiring & setup instructions
 > Disconnect power from the CM02 before inserting cards.
