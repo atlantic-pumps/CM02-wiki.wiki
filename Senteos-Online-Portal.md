@@ -16,10 +16,19 @@ New to CM02, the portal also allows the remote actuation of systems components s
 | Devices | PLC monitors such as CM01 and CM02 | Assigned to a site |
 | Parameters | Measured variables such as pH | Assigned to a device |
 | Actions (CM02 only) | Configurable switches and inputs e.g. to change dose rates | Assigned to a device |
+||||
+| Admin | System administrator for management of sites & users on the portal | Assigned to a company |
 
 ![Senteos diagram](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/Senteos/senteos.jpg)
-[Contents & numbered list. Section splits]
 
-## Logging In
+## How to log in
 1. Go to https://senteosengine.com/
 2. Enter your username and password.
+
+If you are having trouble logging in, please contact your company's system administrator or Atlantic Pumps.
+
+## How to use the portal
+[Open a site]
+[What is displayed]
+[What the user can do]
+[Customisation]
