@@ -27,6 +27,9 @@ New to CM02, the portal also allows the remote actuation of systems components s
 
 If you are having trouble logging in, please contact your company's system administrator or Atlantic Pumps.
 
+## Admin access
+For information on admin management access, please follow go to this page. [Link]
+
 ## How to use the portal
 [Open a site]
 [What is displayed]
