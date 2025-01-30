@@ -41,7 +41,7 @@
 5. Untick all notifications except those the user wants.
 
 ### To add a user to a site
-1. 
+1. when a new user is added, they have to have logged in to activate the account, before they can be assigned to sites. So when they first log in, all they see is a blank screen - only then can sites be added for them to view
 2. 
 
 ### To remove a user
