@@ -1,6 +1,6 @@
 > This feature is only available with CM02.
 
-Chemical dose rates can be remotely changed via the Senteos portal. This is controlled via an _Action_ which needs to be added and configured to trigger a dose rate change.
+Chemical dose rates can be remotely changed via the Senteos portal. This is controlled via an _Action_ which needs to be creating and configured to trigger a dose rate change.
 
 The CM02 chemical doserate is proportional to other measured inputs  such as flowrate or turbidity. The doserate is adjusted by changing the proportional scaling factor that is applied to these measured inputs. 
 The dose rate is a negative fluid proportion, so for example:
@@ -16,7 +16,7 @@ The dose rate is a negative fluid proportion, so for example:
 The dosing scaling factors are negative due to the PID algorithm that controls the dosing. A positive error above the target value requires a negative correction to reach the target but the dosing pump cannot receive a negative command input, so this inverts the control signal.
 </details>
 
-## Adding the dose rate _action_
+## Creating the dose rate action
 Once logged in, you can proceed to adding an "Action" which will trigger dose rate change.
 1. Log into the Senteos Portal admin and select `Actions` on the left of the screen.  This displays a list of existing actions.
 2. Select `Add Action` in the top right.
@@ -35,10 +35,10 @@ Once logged in, you can proceed to adding an "Action" which will trigger dose ra
 [image actions window]
 [image actions setup window]
 
-## Editing the _action_
+## Editing the dose rate action
 [How to edit an action that is created]
 
-## Triggering the dose rate _action_
+## Triggering the dose rate action
 Once the dose rate action has been created, this action will be shown in the `Actions` window of the Senteos Portal admin. The action will have the name that was assigned in the setup.
 
 To update the dose rate, enter a new required dose rate in the action and select `Set`. This will send a command to the device to update the rule that controls dosing. When the device is next online, the device will carry out the requested action and display the current set level next to the input.
