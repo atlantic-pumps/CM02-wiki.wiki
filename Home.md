@@ -1,4 +1,5 @@
-Welcome to the CM02-wiki wiki!
+# Welcome!
+to the CM02-wiki wiki!
 dsdasdsad
 
 What is the wiki for.
