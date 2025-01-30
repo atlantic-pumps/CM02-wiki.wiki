@@ -8,6 +8,9 @@
 | CM02 card image | <img src="https://github.com/user-attachments/assets/2f4e353f-6f76-4c44-af35-0806b15413de" width=30%> |
 
 ***
+## Summary
+This card ...
+
 ## Wiring & setup instructions
 > Disconnect power from the CM02 before inserting cards.
 
