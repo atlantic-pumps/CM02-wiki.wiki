@@ -2,7 +2,7 @@
 |||
 | ---: | --- |
 | **Component name** | Stenner 85MP5 or other fixed dose rate pump |
-| **Function** | --- |
+| **Function** | Dosing pump on/off |
 | **Component image** | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%>
 | **CM02 card required** | `---`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
@@ -19,6 +19,8 @@ This card ...
 2. Select a turbidity card (labelled `---`)
 3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
+[wiring pump]
+
 | Wire colour | Terminal label|
 | :---: | :---:|
 | -- | -- |
@@ -30,4 +32,3 @@ This card ...
 
 [Diagram showing card label]
 [Diagram showing wiring]
-[Image showing -- readings on screen & app]
