@@ -1,7 +1,7 @@
 [intro]
 
 <details>
-<summary markdown='span'> Adding & removing companies </summary>
+<summary markdown='span'> Setup & remove companies </summary>
 
 ### To add a company
 1. After logging in to the admin side, click "Companies" on the left.  This will give you a list of existing companies.
@@ -16,7 +16,7 @@
 </details>
 
 <details>
-<summary> Adding & removing sites </summary>
+<summary> Setup & remove sites </summary>
 
 ### To add a site
 1. After logging in to the admin side, click "Sites" on the left.  This will give you a list of existing sites.
@@ -31,7 +31,7 @@
 </details>
 
 <details>
-<summary> Adding & removing users </summary>
+<summary> Setup & remove users </summary>
 
 ### To add a user
 1. After logging in to the admin side, click "Users" on the left.  This will give you a list of existing users.
@@ -39,6 +39,11 @@
 3. If necessary, add the user by clicking "Add User" in the top right.
 4. If the user needs to see devices on more than one site, tick the "Manager" box.
 5. Untick all notifications except those the user wants.
+
+### To add a user to a site
+1. 
+2. 
+
 ### To remove a user
 Once a user has been deleted, the email address associated with the account cannot be used again in the future.
 By default, always remove the user from any sites they are assigned to, but leave the account active.
@@ -50,7 +55,7 @@ Only delete a user account if the email address will not be needed on an account
 
 
 <details>
-<summary> Adding & removing devices </summary>
+<summary> Setup & remove devices </summary>
 
 ### To add a device
 1. After logging in to the admin side, click "Devices" on the left.  This will give you a list of existing devices.
@@ -67,7 +72,7 @@ Only delete a user account if the email address will not be needed on an account
 </details>
 
 <details>
-<summary> Adding & removing parameters (CM02 only) </summary>
+<summary> Setup & remove parameters (CM02 only) </summary>
 
 ### To add a parameter
 1. After logging in to the admin side, click "Parameters" on the left.  This will give you a list of existing parameters.
