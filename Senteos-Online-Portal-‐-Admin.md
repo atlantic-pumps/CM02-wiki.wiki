@@ -6,7 +6,6 @@ and manage companies, sites, devices and users. They can change some settings su
 2. Enter your username and password. This is the same as your Senteos portal login.
 
 A page titled "_XYZ Company Administration_" should be displayed.
-
 > This admin login page can also be accessed from within the Senteos Portal via the `Settings` cog on the left side of the screen.
 
 [better image quality]
