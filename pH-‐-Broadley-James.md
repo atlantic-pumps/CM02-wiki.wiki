@@ -8,12 +8,13 @@
 | CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
 
 ***
+wiki_files/Broadley_James_S410_pH_sensor_datasheet.pdf
 
 ## Summary
 This will connect a Broadley James pH sensor to the CM02. 
 [ Link to the manual ]
 
-The manual for the sensor can be found [here](files/atlantic-pumps/CM02-wiki/wiki_files/Broadley_James_S410_pH_sensor_datasheet.pdf "Broadley James S410 datasheet pdf")
+The manual for the sensor can be found [here](wiki_files/Broadley_James_S410_pH_sensor_datasheet.pdf "Broadley James S410 datasheet pdf")
 
 ## Wiring & setup instructions
 > Disconnect power from the CM02 before inserting cards.
