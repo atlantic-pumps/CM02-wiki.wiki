@@ -1,8 +1,8 @@
 ***
 |||
 | ---: | --- |
-| **Component name** | --- |
-| **Function** | --- |
+| **Component name** | Generic actuator e.g. pump|
+| **Function** | Actuator on/off |
 | **Component image** | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%>
 | **CM02 card required** | `---`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
