@@ -12,8 +12,8 @@
 This will provide a relay 0V contact.
 
 ## Wiring & setup instructions
-> Disconnect power from the CM02 before inserting cards.
-
+> [!WARNING]
+> Disconnect power from the CM02 before inserting cards.\
 > Card must be inserted in correct orientation and location. See [____].
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
 2. Select a turbidity card (labelled `---`)
