@@ -1,5 +1,5 @@
 > For admin information please click [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Online-Portal-%E2%80%90-Admin)
-## Senteos Overview
+## Overview
 The Senteos Engine is a web portal for viewing parameters monitored by EnviroHub CM01 and CM02 devices. Information is displayed graphically for users to view and data from multiple systems and sites is accessible in one place. Historical data is recorded and can be viewed for environmental compliance.
 
 New to CM02, the portal also allows the remote actuation of systems components such as pumps and valves which can be controlled with customisable buttons.
@@ -7,7 +7,7 @@ New to CM02, the portal also allows the remote actuation of systems components s
 [Logo senteos]
 [Images of senteos]
 
-## Senteos Fundamental Aspects
+## User types
 | Stakeholders | Description | Assigned to |
 | --- | --- | --- |
 | Companies | E.g Tarmac | NA |
@@ -27,9 +27,6 @@ New to CM02, the portal also allows the remote actuation of systems components s
 2. Enter your username and password.
 
 If you are having trouble logging in, please contact your company's system administrator or Atlantic Pumps.
-
-## Admin access
-For information on admin management access, please follow go to this page. [Link]
 
 ## How to use the portal
 [Open a site]
