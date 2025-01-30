@@ -4,12 +4,12 @@
 | **Component name** | In-Situ RDOBlue probe |
 | **Function** | Dissolved Oxygen measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%>
-| **CM02 card required** | `---`|
+| **CM02 card required** | `CM02-RDOBlue`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
 
 ***
 ## Summary
-This card ...
+This will connect an In-Situ RDOBlue probe to the CM02 and give readings of dissolved oxygen concentration and dissolved oxygen saturation.
 
 ## Wiring & setup instructions
 > Disconnect power from the CM02 before inserting cards.
