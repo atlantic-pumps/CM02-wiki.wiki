@@ -1,0 +1,34 @@
+***
+|||
+| ---: | --- |
+| **Component name** | Phathom S40-SWW turbidity sensor |
+| **Function** | Turbidity measurement |
+| **Component image** | <img src="https://github.com/user-attachments/assets/3256b76f-9658-4cf8-9663-d84df8c293a9" width=30%>
+| **CM02 card required** | `---`|
+| CM02 card image | <img src="https://github.com/user-attachments/assets/2f4e353f-6f76-4c44-af35-0806b15413de" width=30%> |
+
+***
+## Summary
+This card ...
+
+## Wiring & setup instructions
+> Disconnect power from the CM02 before inserting cards.
+
+> Card must be inserted in correct orientation and location. See [____].
+1. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure.
+2. Select a turbidity card (labelled `---`)
+3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+
+| Wire colour | Terminal label|
+| :---: | :---:|
+| -- | -- |
+| -- | -- |
+
+4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
+5. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+6. Switch on the CM02.  The Phathom turbidity sensor will be automatically detected and will start reading -- --. This will be displayed on the CM02 core board screen and in the app.
+[Will it?}
+
+[Diagram showing card label]
+[Diagram showing wiring]
+[Image showing turbidity readings on screen & app]
