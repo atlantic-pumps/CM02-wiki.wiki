@@ -4,12 +4,12 @@
 | **Component name** | Vega Vegapuls C21 radar level sensor |
 | **Function** | Distance / Depth measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%>
-| **CM02 card required** | `---`|
+| **CM02 card required** | `CM02-VegapulsC21`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
 
 ***
 ## Summary
-This card ...
+This will connect a _Vega Vegapuls C21 radar level sensor_ to the CM02 and give the distance from the sensor in millimetres.  This can be displayed on the Senteos online portal with an offset to show tank level, river height or another physical value.
 
 ## Wiring & setup instructions
 > Disconnect power from the CM02 before inserting cards.
