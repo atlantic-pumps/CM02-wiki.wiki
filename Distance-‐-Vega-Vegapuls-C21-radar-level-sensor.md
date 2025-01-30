@@ -12,8 +12,8 @@
 This will connect a _Vega Vegapuls C21 radar level sensor_ to the CM02 and give the distance from the sensor in millimetres.  This can be displayed on the Senteos online portal with an offset to show tank level, river height or another physical value.
 
 ## Wiring & setup instructions
-> Disconnect power from the CM02 before inserting cards.
-
+> [!WARNING]
+> Disconnect power from the CM02 before inserting cards.\
 > Card must be inserted in correct orientation and location. See [____].
 1. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure.
 2. Select a turbidity card (labelled `---`)
