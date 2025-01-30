@@ -4,12 +4,12 @@
 | **Component name** | Khrone ORP 1590 probe |
 | **Function** | Redox measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%>
-| **CM02 card required** | `---`|
+| **CM02 card required** | `CM02-ORP1590`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
 
 ***
 ## Summary
-This card ...
+This will connect a _Khrone ORP 1590_ probe to the CM02 and give the ORP reading in millivolts.
 
 ## Wiring & setup instructions
 > Disconnect power from the CM02 before inserting cards.
