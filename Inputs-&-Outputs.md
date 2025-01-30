@@ -45,9 +45,9 @@ Find your requirement / component in the list below for more information on the 
 | Flow | Siemens Magflow 5000 | m3/h, l/s |
 | Flow | Siemens Magflow 8000 | m3/h, l/s |
 | Flow | Any mechanical | m3/h, l/s |
-| Turbidity | Aqualabo |  NTU|
-| Turbidity | Phathom | NTU |
-|Total Suspended Solids | Phathom | mg/l |
+| Turbidity | [Aqualabo](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Aqualabo-Sensor) |  NTU|
+| Turbidity | Phathom S40-SWW | NTU |
+|Total Suspended Solids | Phathom S40-SWW | mg/l |
 | pH | Broadley James | pH |
 | Dissolved oxygen | [In-Situ RDOBlue probe](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dissolved-Oxygen-%E2%80%90-In%E2%80%90Situ-RDOBlue-probe) | DO Concentration, DO saturation |
 | Redox | Khrone ORP 1590 probe | ORP, mV |
