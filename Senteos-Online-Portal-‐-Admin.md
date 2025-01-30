@@ -92,9 +92,7 @@ Only delete a user account if the email address will not be needed on an account
 3. Click the parameter you wish to delete, and then click "Delete" in the lower right.
 </details>
 
-
-***
-***
+## [page](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-Admin-%E2%80%90-Zeroing-Flow-Totals)
 
 # Assigning users to sites
 New User needs to login before they can see reporting
