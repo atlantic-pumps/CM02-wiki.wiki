@@ -12,8 +12,8 @@
 This provides two 0V outputs for controlling solid state relays which in turn control Stenner 85MP5 pumps. The required dose rate is sent to the card, and the card outputs calculates the required duty cycle for each three minute period to achieve the desired dose rate.
 
 ## Wiring & setup instructions
-> Disconnect power from the CM02 before inserting cards.
-
+> [!WARNING] 
+> Disconnect power from the CM02 before inserting cards.\
 > Card must be inserted in correct orientation and location. See [____].
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
 2. Select a turbidity card (labelled `---`)
