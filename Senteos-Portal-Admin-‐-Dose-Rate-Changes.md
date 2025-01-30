@@ -1,3 +1,4 @@
+> [!NOTE]
 > This feature is only available with CM02.
 
 Chemical dose rates can be remotely changed via the Senteos portal. This is controlled via an _Action_ which needs to be creating and configured to trigger a dose rate change.
