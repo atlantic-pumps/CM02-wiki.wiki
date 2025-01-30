@@ -3,7 +3,7 @@
 | ---: | --- |
 | **Component name** | Phathom S40-SWW quadbeam turbidity sensor |
 | **Function** | Turbidity measurement |
-| **Component image** | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%>
+| **Component image** | <img src="https://github.com/user-attachments/assets/4c293eca-db50-486c-98e1-73ad019393ab" width=30%>
 | **CM02 card required** | `CM02-Phathom`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
 
