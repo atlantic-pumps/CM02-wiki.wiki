@@ -1,3 +1,4 @@
+> [!NOTE]
 > This feature is only available with CM02 using 4G Module cards purchased after 03/01/2024 and core firmware version 2.4 or above.
 
 The total flow recorded by a flowmeter can be reset to zero on the Senteos Portal. This is controlled via an _Action_ which needs to be created and configured to trigger a flow rate total reset.
