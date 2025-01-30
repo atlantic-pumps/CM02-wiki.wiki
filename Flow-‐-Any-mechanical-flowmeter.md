@@ -10,14 +10,13 @@
 ***
 ## Summary
 This card counts pulses from the flow meter. The default scaling is 100 litres (0.1 m3) per pulse.
-
+> [!NOTE]
 > Note that the pulse duration from the flowmeter must be set to 25 milliseconds or greater. This can be viewed / modified in the flowmeter setup. By default, the factory setting is 66 milliseconds.
 
 ## Wiring & setup instructions
-> Disconnect power from the CM02 before inserting cards.
-
-> Card must be inserted in correct orientation and location. See [____].
-
+> [!WARNING] 
+> Disconnect power from the CM02 before inserting cards.\
+> Card must be inserted in correct orientation and location. See [____].\
 >Flow per pulse on the flowmeter must match the value used in the CM02.
 1. Feed the signal cable from flow meter through the appropriate gland in the CM02 enclosure.
 2. Select a flow card (labelled `---`)
