@@ -11,15 +11,16 @@
 ## Summary
 This will connect a Siemens Magflow meter to the CM02. It counts pulses from the flow meter with a default scaling of 100 litres (0.1 m3) per pulse.
 
+> [!NOTE] 
 > Note that the pulse duration from the flowmeter must be set to 25 milliseconds or greater. This can be viewed / modified in the flowmeter setup. By default, the factory setting is 66 milliseconds.
 
+> [!TIP] 
 > The manual for the MAG 5000 can be found [here](https://cache.industry.siemens.com/dl/files/781/109769781/att_993156/v1/A5E03071515-AFen_MAG_8000_OI_en-US.pdf). Refer to page 35 for wiring instructions.
 
 ## Wiring & setup instructions
-> Disconnect power from the CM02 before inserting cards.
-
-> Card must be inserted in correct orientation and location. See [____].
-
+> [!WARNING] 
+> Disconnect power from the CM02 before inserting cards.\
+> Card must be inserted in correct orientation and location. See [____].\
 >Flow per pulse on the flowmeter must match the value used in the CM02.
 1. Feed the signal cable from flow meter through the appropriate gland in the CM02 enclosure.
 2. Select a flow card (labelled `FlowP-B`)
