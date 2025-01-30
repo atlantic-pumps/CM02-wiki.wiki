@@ -1,5 +1,6 @@
-## HOME
-## INPUTS / OUTPUTS
+## [HOME]()
+## [ABOUT CM02]()
+## [INPUTS / OUTPUTS](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs)
 ## [SETUP](https://github.com/atlantic-pumps/CM02-wiki/wiki/Setup)
 ## SENTEOS ONLINE PORTAL
 ## TROUBLESHOOTING
