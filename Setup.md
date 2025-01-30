@@ -1,10 +1,11 @@
 The Envirohub CM02 is a fully modular PLC. It consists of a main board with core firmware into which removeable 'cards' are inserted. Each card contains the required control electronics for a specific input or output component such as a pH sensor, 4G connectivity or a pump. In general, cards are specific to the manufacturer and model of the input/output component so the correct card must be used.
 
-[Rendered image of some cards being inserted into the main board]
+<p align="center">
+<img src="https://github.com/user-attachments/assets/95aa68dd-9c76-4c7d-8a01-d84ff4c54595" width=50%>
+</p>
 
 A range of default system setups are provided which cover the majority of use cases. Each of these default systems uses a set list of cards.
 The CM02 can also be setup with a customised list of cards and operating rules to adapt to other system requirements.
-![Core board labelled](https://github.com/user-attachments/assets/c3933546-3844-4c1a-a905-e42c12b1c14b)
 
 
 # Setup process
@@ -25,43 +26,68 @@ Note: Cards must installed in the correct orientation. The CM02 will not be dama
 4. Type the required command (e.g. `configure hl150`) and press `Enter`.  If the CM02 cannot find the required inputs and outputs this will displayed. Otherwise will complete setup as necessary
 [Success message?]
 
-[Diagram of USB-C port location on main board]
+<p align="center">
+<img src="https://github.com/user-attachments/assets/27b79ef7-222d-48e6-855c-1cf93971db53" width=50%>
+</p>
 
 ## Setup via the App
+....
 
 # Standard setup configurations
 These standard setups require the following cards to be inserted into the CM02 main board. They must be inserted in the order listed, moving anticlockwise around the board starting at the top left corner. Card slots can be left empty between cards as long as the order is maintained.
 
-[Diagram of main board with numbered card slots & anticlockwise arrow]
+<p align="center">
+<img src="https://github.com/user-attachments/assets/d6ed141e-4448-4548-bccd-eb60400b7958" width=50%>
+</p>
 
 ## Envirohub HL150
-1. Phathom-B (turbidity) 1
-2. Phathom-B (turbidity) 2
-3. Phathom-B (turbidity) 3
-4. SwitchOR-A (relay output) Pump 1
-5. SwitchOR-A (relay output) Pump 2
-6. SwitchOR-A (relay output) Pump 3
-7. SwitchOR-A (relay output) Solenoid valve
-8. PanelPilot-A (Screen)
-9. PSU24-C (power supply) 24V DC power supply card
-10. 4G Module
+| Order | CM02 Card | Function |
+| :---: | :---: | :---: |
+|1|`Phathom-B`|Turbidity 1|
+|2|`Phathom-B`|Turbidity 2|
+|3|`Phathom-B`|Turbidity 3|
+|4|`SwitchOR-A`|Relay output pump 1|
+|5|`SwitchOR-A`|Relay output pump 2|
+|6|`SwitchOR-A`|Relay output pump 3|
+|7|`SwitchOR-A`|Relay output solenoid valve|
+|8|`PanelPilot-A`|Touchscreen|
+|9|`PSU24-C`|24V DC power supply|
+|10|`4G Module`| 4G connectivity |
 
 ## Envirohub TU02
-1. PH1-A (pH)
-2. FlowP-B (flow input)
-3. Switch-A (machine on selector switch)
-4. SwitchOR-A (pump output and floatswitch input)
-5. SwitchOM-A (solenoid output)
-6. Dose85MP5-A (dosing pumps)
-7. SwitchOR-A (agitator output)
-8. PSU24-C (power supply) 24V DC power supply card
-9. 4G Module
+| Order | CM02 Card | Function |
+| :---: | :---: | :---: |
+|1|`PH1-A`|pH|
+|2|`FlowP-B`|Flowrate|
+|3|`Switch-A`|Selector switch input|
+|4|`SwitchOR-A`|Pump output and floatswitch input|
+|5|`SwitchOR-A`|Solenoid output|
+|6|`Dose85MP5-A`|2x Dosing pumps|
+|7|`SwitchOR-A`|Agitator output|
+|8|`PSU24-C`|24V DC power supply|
+|9|`4G Module`| 4G connectivity |
 
 ## [Other standard setups]
+...\
 ...
 
 # Mechanical installation
 The CM02 enclosures are injection moulded plastic, with pre-drilled and tapped holes for cable glands etc.
+
+> [!NOTE]
+> Useful information that users should know, even when skimming content.
+
+> [!TIP]
+> Helpful advice for doing things better or more easily.
+
+> [!IMPORTANT]
+> Key information users need to know to achieve their goal.
+
+> [!WARNING]
+> Urgent info that needs immediate user attention to avoid problems.
+
+> [!CAUTION]
+> Advises about risks or negative outcomes of certain actions.
 
 [notes & warnings]
 
