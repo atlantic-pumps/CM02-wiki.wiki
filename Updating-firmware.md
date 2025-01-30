@@ -1,3 +1,5 @@
+> The Updates Log can be found [here]()
+
 ## Updating firmware on the main (Core) board
 There are three methods of updating the firmware on CM02 main (Core) boards:
 1. [Via the app](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updating-firmware#via-the-app) - this is the standard method.
