@@ -1,6 +1,6 @@
 ## HOME
 ## PARAMETERS
-## SETUP  [[Link Text|(https://github.com/atlantic-pumps/CM02-wiki/wiki/Setup)]]
+## SETUP  [Link Text](WikiPage)
 ## SENTEOS ONLINE PORTAL
 ## TROUBLESHOOTING
 ## UPDATE LOG
