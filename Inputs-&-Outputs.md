@@ -27,9 +27,9 @@ No input/output cards are included within this.
 
 # List of Inputs / Outputs available
 Find your requirement / component in the list below for more information on the setup and card requirements.
-> A power supply card is required.
-
-> A 4G module card is required for remote control or monitoring. Bluetooth connectivity for local communication with the app is included within the core board.
+> [!NOTE]
+> A power supply card is required.\
+A 4G module card is required for remote control or monitoring. Bluetooth connectivity for local communication with the app is included within the core board.
 
 ## Actuation
 
@@ -62,7 +62,8 @@ Note: Total Suspended Solids is measured via Turbidity. Lab analysis of a sample
 | Power supply | 24V supply |
 | Connectivity | 4G module |
 
-Note: 24V power supply card may function with 12V in most cases. Contact Atlantic Pumps to confirm.
+> [!NOTE]
+> 24V power supply card may function with 12V in most cases. Please contact Atlantic Pumps to confirm for your specific application.
 
 
 ### Not found the card / component you require?
