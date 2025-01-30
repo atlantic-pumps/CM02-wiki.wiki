@@ -1,5 +1,5 @@
 [intro]
-### Setup & remove companies
+### [Setup & remove companies](
 ### Setup & remove sites
 
 
@@ -89,3 +89,15 @@ Only delete a user account if the email address will not be needed on an account
 2. Use the search functionality at the top of the page to find the parameter you wish to delete.
 3. Click the parameter you wish to delete, and then click "Delete" in the lower right.
 </details>
+
+## Setup and remove a company
+### To add a company
+1. After logging in to the admin side, click "Companies" on the left.  This will give you a list of existing companies.
+2. Use the search functionality at the top of the page to check if the company you want is already on the system.
+3. If necessary, add the company you want by clicking "Add Company" in the top right.
+
+![Senteos adding company](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/Senteos/senteos2.JPG)
+### To remove a company
+1. After logging in to the admin side, click "Companies" on the left.  This will give you a list of existing companies.
+2. Use the search functionality at the top of the page to find the company you wish to delete.
+3. Click the company name you wish to delete, and then click "Delete" in the lower right.
