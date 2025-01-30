@@ -10,6 +10,7 @@
 ***
 ## Summary
 This card ...
+> This sensor is incompatible with the Envirohub Monitoring Unit (MU) range. Please use the Aqualabo Turbidity sensor for this application.
 
 ## Wiring & setup instructions
 > Disconnect power from the CM02 before inserting cards.
