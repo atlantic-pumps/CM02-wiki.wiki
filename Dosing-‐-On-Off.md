@@ -4,12 +4,12 @@
 | **Component name** | Stenner 85MP5 or other fixed dose rate pump |
 | **Function** | Dosing pump on/off |
 | **Component image** | <img src="https://github.com/user-attachments/assets/c7507650-3f75-44e1-bbf1-e9507d154723" width=30%>
-| **CM02 card required** | `---`|
+| **CM02 card required** | `CM02-Dose85MP5`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
 
 ***
 ## Summary
-This card ...
+This provides two 0V outputs for controlling solid state relays which in turn control Stenner 85MP5 pumps. The required dose rate is sent to the card, and the card outputs calculates the required duty cycle for each three minute period to achieve the desired dose rate.
 
 ## Wiring & setup instructions
 > Disconnect power from the CM02 before inserting cards.
