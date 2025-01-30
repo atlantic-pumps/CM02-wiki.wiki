@@ -1,16 +1,17 @@
 ***
 |||
 | ---: | --- |
-| **Component name** | --- |
-| **Function** | --- |
+| **Component name** | 4G Module |
+| **Function** | 4G Network connection |
 | **Component image** | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%>
-| **CM02 card required** | `---`|
+| **CM02 card required** | `CM02-4G-Module`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
 
 ***
 ## Summary
-This card ...
+This will provide a 4G network connection to the CM02 so that data can be transmitted to and received from the Senteos online portal.
 
+This requires a SIM card with a minimum monthly data limit of 500MB.
 ## Wiring & setup instructions
 > Disconnect power from the CM02 before inserting cards.
 
