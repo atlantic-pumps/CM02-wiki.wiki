@@ -12,4 +12,4 @@ and manage companies, sites, devices and users. They can change some settings su
 ## How to...
 ### [Setup & remove companies, sites, users, devices & parameters](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-%E2%80%90-Setup-&-remove-companies,-sites,-users,-devices-&-parameters)
 ### [Change dose rate](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-Admin-%E2%80%90-Dose-Rate-Changes)
-### [Zero flow totales](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-Admin-%E2%80%90-Zeroing-Flow-Totals)
+### [Zero flow totals](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-Admin-%E2%80%90-Zeroing-Flow-Totals)
