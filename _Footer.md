@@ -1,8 +1,3 @@
-[Senteos Online Portal](https://senteosengine.com/)
-
-[Envirohub logo image]
-Link home
-Link Senteos portal
-Link contact...
-![Senteos_RGB](https://github.com/user-attachments/assets/d5797bfc-bf3c-4eaa-b857-42b5dc55450e)
-![EnvriHub_FINAL_RGB-01](https://github.com/user-attachments/assets/8c04675f-c1db-4d39-91cb-c7099ab49e45)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/a76a28f9-bfe0-4788-8219-744a09c61225" width=50%>
+</p>
