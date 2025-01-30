@@ -1,14 +1,11 @@
-Flow totaliser zeroing from the Senteos portal is a CM02 feature which was brought out with 4G cards purchased after 3rd October 2024, and firmware version 2.4 or greater on the core board.  The user input must first be setup, and then can be triggered as and when necessary.
+> This feature is only available on CM02 with 4G Module cards purchased after 03/01/2024 and core firmware version 2.4 or above
 
-## Logging In - Admin
-1. Go to https://api.senteosengine.com/admin/login
-2. Enter your username and password (same as for the user portal https://senteosengine.com)
-3. Click the settings cog on the left, this will take you to another login page (for the admin side).
-4. Enter the same username and password again, this should then display a page titled "XYZ Company Administration".
+The flow total for a flowmeter can be reset to zero on the Senteos Portal.
 
-## Adding The "Action"
-Once logged in, you can proceed to adding an "Action" which will trigger flow zeroing.
-1. After logging in to the admin side, click "Actions" on the left.  This will give you a list of existing actions.
+The feature must be created as an _action_ that the user triggers when required.
+
+## Adding the flow total reset action
+1. in to the admin side, click "Actions" on the left.  This will give you a list of existing actions.
 2. Select "Add Action" in the top right.
 3. Select the EnviroHub number in the "Device" field, e.g. envirohub500
 4. Type "Flow zero" or simmilar in the "Name" field.
