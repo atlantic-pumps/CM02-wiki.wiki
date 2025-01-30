@@ -1,5 +1,3 @@
-[Image banner]
-## Welcome
 The Envirohub CM02 is at the forefront of industrial PLC control with specialised capabilities for the remote monitoring and control of water quality, treatment and discharge.
 It offers a simple and hassle-free solution for environmental protection related to water.
 
