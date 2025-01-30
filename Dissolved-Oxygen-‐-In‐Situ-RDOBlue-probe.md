@@ -12,8 +12,8 @@
 This will connect an In-Situ RDOBlue probe to the CM02 and give readings of dissolved oxygen concentration and dissolved oxygen saturation.
 
 ## Wiring & setup instructions
-> Disconnect power from the CM02 before inserting cards.
-
+> [!WARNING] 
+> Disconnect power from the CM02 before inserting cards.\
 > Card must be inserted in correct orientation and location. See [____].
 1. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure.
 2. Select a turbidity card (labelled `---`)
