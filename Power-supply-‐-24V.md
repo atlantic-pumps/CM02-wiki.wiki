@@ -1,16 +1,17 @@
 ***
 |||
 | ---: | --- |
-| **Component name** | --- |
-| **Function** | --- |
+| **Component name** | 24V Power Supply |
+| **Function** | Connect 24DC power supply to CM02 |
 | **Component image** | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%>
-| **CM02 card required** | `---`|
+| **CM02 card required** | `CM02-PSU24`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
 
 ***
 ## Summary
-This card ...
+This card allows a 24V DC power supply to be connected to the CM02.
 
+In most cases this will also work on 12V DC but please confirm this with Atlantic Pumps for your application.
 ## Wiring & setup instructions
 > Disconnect power from the CM02 before inserting cards.
 
