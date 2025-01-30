@@ -4,15 +4,13 @@
 | **Component name** | S4____ Broadley James pH probe |
 | **Function** | pH measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/57565133-d120-40c7-b3d1-f98ff88e6a3b" width=30%>
-| **CM02 card required** | `---`|
+| **CM02 card required** | `CM02-PH1`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
 
 ***
 
-**REWRITE ALL BELOW **
-
 ## Summary
-This card ...
+This will connect a Broadley James pH sensor to the CM02. 
 [ Link to the manual ]
 
 ## Wiring & setup instructions
