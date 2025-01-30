@@ -1,22 +1,25 @@
 Each input and output connected to the CM02 requires an input/output card. In general, these are specific to the manufacturer and model of the component to minimise additional setup by the operator.
 
-There are 15 card slots for these cards on the core board. By default, the CM02 is supplied as either a Base Unit or a Standard Unit.
+There are 15 card slots for these cards on the core board. By default, the CM02 is supplied as either a Base Unit or a Standard Unit:
 
 [core board functions]
 
-### CM02 Base unit contents
-* CM02 motherboard (core), enclosure, screws, lid seal, etc.
+| | CM02 Base Unit contents |
+| --- | --- |
+| 1 | CM02 motherboard (core), enclosure, screws, lid seal, etc. |
+
 No input/output cards are included within this.
 
 [Diagram base unit contents]
 
-### CM02 Standard unit contents
-* CM02 motherboard (core), enclosure, screws, lid seal, etc.
-* CM02-PSU24 card – 24V DC power supply card
-* CM02-4G-Module – for sending data to Senteos
-* CM02-FlowP card – for monitoring flow
-* CM02-Turbidity card – for monitoring turbidity
-* CM02-PH1 card – for monitoring pH
+| | CM02 Standard Unit contents | Function |
+| --- | --- | --- |
+| 1 | CM02 motherboard (core), enclosure, screws, lid seal, etc. | |
+| 2 | `CM02-PSU24` card | 24V DC power supply card |
+| 3 | `CM02-4G-Module` card | Sending data to online Senteos portal |
+| 4 | `CM02-FlowP` card |  Monitoring flow |
+| 5 | `CM02-Turbidity` card | Monitoring turbidity |
+| 6 | `CM02-PH1` card | Monitoring pH |
 
 [diagram standard unit contents]
 
