@@ -76,3 +76,5 @@ Only delete a user account if the email address will not be needed on an account
 1. After logging in to the admin side, click "Users" on the left.  This will give you a list of existing users.
 2. Use the search functionality at the top of the page to find the user you which to delete.
 3. Click the user you wish to delete, and then click "Delete" in the lower right.
+
+New User needs to login before they can see reporting
