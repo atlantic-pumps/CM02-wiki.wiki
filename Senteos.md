@@ -1,15 +1,18 @@
 ## Senteos Overview
-The Senteos Engine is a web portal for viewing parameters monitored by EnviroHub CM01 and CM02 devices.  It puts this information into a graphical format for users to view.
+The Senteos Engine is a web portal for viewing parameters monitored by EnviroHub CM01 and CM02 devices. Information is displayed graphically for users to view and data from multiple systems and sites is accessible in one place. Historical data is recorded and can be viewed for environmental compliance. The portal also allows remote control of systems components such as pumps and valves which can be actuated with customisable buttons.
+
 [Images of senteos]
 
 ## Senteos Fundamental Aspects
-[table]
-* Companies - For example "Tarmac".
-* Sites - For example "Tunstead", which are assigned to a company.
-* Users - Either managers (who can see several sites), or non-managers (who can see just the one site they are assigned to).
-* Devices - Monitors such as CM01 and CM02s.  These are each assigned to sites.
-* Parameters - Measured variables such as pH.  These are each assigned to devices.
-* Actions - Configurable switches and inputs e.g. to change dose rates (CM02 only).  These are each assigned to devices.
+| Stakeholders | Description | Assigned to |
+| --- | --- | --- |
+| Companies | E.g Tarmac | NA |
+| Sites | E.g. Tarmac Tunstead | Assigned to a company |
+|Users (manager) | Can view data from several sites | Assigned to several sites |
+| Users (standard) | Can view data from a single site | Assigned to a single site | 
+| Devices | PLC monitors such as CM01 and CM02 | Assigned to a site |
+| Parameters | Measured variables such as pH | Assigned to a device |
+| Actions (CM02 only) | Configurable switches and inputs e.g. to change dose rates | Assigned to a device |
 
 [Intro. Common functions to do]
 ![Senteos diagram](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/Senteos/senteos.jpg)
