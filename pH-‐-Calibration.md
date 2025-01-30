@@ -1,4 +1,3 @@
-## pH calibration
 > An Android device with Bluetooth switched-on is required to carry out calibration.
 
 1. Download and install `Envirohub installer` from the Google PlayStore (not yet available on iOS). 
