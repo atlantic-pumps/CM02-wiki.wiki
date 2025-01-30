@@ -4,8 +4,9 @@ This is the wiki for Envirohub CM02 and the Senteos online portal - a home for a
 We believe the CM02 is a market leading product in the sector of water quality monitoring and control and we hope that this wiki facilitates you in making full use of its wide ranging capabilities. Find out more about CM02 [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/About-CM02)
 <p align="center">
 <img src="https://github.com/user-attachments/assets/ee9787cf-b5d2-45a0-bd92-eeac001e2d98" width=30%>
-<img src="https://github.com/user-attachments/assets/74f9ae80-184a-4f5e-911b-d3ba0dd9e606" width=40%>
+<img src="https://github.com/user-attachments/assets/74f9ae80-184a-4f5e-911b-d3ba0dd9e606" width=38%>
 </p>
+
 ### How to use this wiki
 You can navigate around the information in this wiki by the links in the main sidebar on the right side of the screen. Within most sections there are links to subpages.
 
