@@ -4,4 +4,4 @@
 ## [Setup](https://github.com/atlantic-pumps/CM02-wiki/wiki/Setup)
 ## [Senteos Online Portal](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Online-Portal)
 ## [Troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting)
-## [Updates]()
+## [Updates](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updates)
