@@ -58,16 +58,17 @@ Setting up, assigning and removing entities on the Senteos Portal
 1. After logging in to the admin portal, select `Users` on the left.  This will show a list of existing users.
 2. Use the search bar at the top of the page to check if the user is already on the system.
 3. If necessary, add the user by selecting `Add User` in the top right. This will open a form.
+4. Enter the user details.
 4. If the user needs to see devices on more than one site, tick the `Manager` box.
-5. Untick all notifications except those that the user wants.
+5. Untick all notifications except those that the user should receive.
 
 <p align="center">
   <img width=30% src="https://github.com/user-attachments/assets/fb0a6bce-9d7b-45c4-bcb7-3aaef4b3a0ad">
 </p>
 
 > [!NOTE]
-> HOW TO ADSSIGN?
-> A user must login before they can assigned to a site. On the users first login, the portal will be blank until they have been assigned to a site.
+> A user must login before they can be assigned to a site. When a user first logs in, the portal will be blank until they have been assigned to a site.\
+> Users are assigned to sites in the `Add Site` / `Modify Site` pages not the `Add User` / `Modify User` pages
 ### To add a user to a site
 ### To remove a user
 > [!WARNING]
