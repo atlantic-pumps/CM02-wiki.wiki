@@ -73,7 +73,31 @@ These standard setups require the following cards to be inserted into the CM02 m
 ...
 
 # Mechanical installation
-The CM02 enclosures are injection moulded plastic, with pre-drilled and tapped holes for cable glands etc.
+The CM02 enclosure is injection moulded with pre-drilled and tapped holes for cable glands and mounting installation.
+The enclosure should be installed on a vertical surface with the glands on the side and bottom faces.
+
+> [!WARNING]
+> There is a risk of water ingress if the enclosure is mounted in a horizontal position. Only the mount the enclosure in a vertical position.
+
+The lid of the enclosure can be removed by unscrewing the screws in each corner. Each gland aperture can be blanked or glanded. The enclosure is mounted to a surface with 4 screws fitted into the rear of the casing.
+
+| | Location | Fixture | Quantity |
+| :---: | :---: | :---: | :---: |
+| 1 | Enclosure lid |  | 4 |
+| 2 | Core board |  | 3 |
+| 3 | M20 gland aperture | M20x1.5 gland or M20x1.5 plug | 1 |
+| 4 | M16 gland aperture | M16x1.5 gland or M16x1.5 plug | 4 |
+| 5 | M12 gland aperture | M12x1.5 gland or M12x1.5 plug | 3 |
+
+[label screw holes & sizes too?]
+![CM02 Enclosure holes](https://github.com/user-attachments/assets/729f6aca-706e-4f71-b7f9-ae372a4a382d)
+
+
+
+
+# other info...
+* Configurators explained
+* Setting custom rules & custom system setup. Card order for custom system.
 
 > [!NOTE]
 > Useful information that users should know, even when skimming content.
@@ -89,15 +113,3 @@ The CM02 enclosures are injection moulded plastic, with pre-drilled and tapped h
 
 > [!CAUTION]
 > Advises about risks or negative outcomes of certain actions.
-
-[notes & warnings]
-
-The enclosure is designed to be weather proof when mounted in an upright position, with the majority of the gland holes on the bottom of the box, and the 6.5mm hole at the top.  The enclosure should not be mounted on it's back, as rainwater will fill the screw holes and potentially seep into the enclosure.
-
-[label screw holes & sizes too?]
-![CM02 Enclosure holes](https://github.com/user-attachments/assets/729f6aca-706e-4f71-b7f9-ae372a4a382d)
-
-
-# other info...
-* Configurators explained
-* Setting custom rules & custom system setup. Card order for custom system.
