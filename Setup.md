@@ -81,13 +81,13 @@ The enclosure should be installed on a vertical surface with the glands on the s
 
 The lid of the enclosure can be removed by unscrewing the screws in each corner. Each gland aperture can be blanked or glanded. The enclosure is mounted to a surface with 4 screws fitted into the rear of the casing.
 
-| | Location | Fixture | Quantity |
-| :---: | :---: | :---: | :---: |
-| 1 | Enclosure lid |  | 4 |
-| 2 | Core board |  | 3 |
-| 3 | M20 gland aperture | M20x1.5 gland or M20x1.5 plug | 1 |
-| 4 | M16 gland aperture | M16x1.5 gland or M16x1.5 plug | 4 |
-| 5 | M12 gland aperture | M12x1.5 gland or M12x1.5 plug | 3 |
+| | Location | Fixture | Image | Quantity |
+| :---: | :---: | :---: | :---: | :---: |
+| 1 | Enclosure lid |  |  | 4 |
+| 2 | Core board |  |  | 3 |
+| 3 | M20 gland aperture | M20x1.5 gland or M20x1.5 plug |  | 1 |
+| 4 | M16 gland aperture | M16x1.5 gland or M16x1.5 plug |  | 4 |
+| 5 | M12 gland aperture | M12x1.5 gland or M12x1.5 plug |  | 3 |
 
 [label screw holes & sizes too?]
 ![CM02 Enclosure holes](https://github.com/user-attachments/assets/729f6aca-706e-4f71-b7f9-ae372a4a382d)
