@@ -96,6 +96,10 @@ Setting up, assigning and removing entities on the Senteos Portal
 7. Under observation period:
    - If you wish to hide data outside of a set date range, input the desired date range in the `Observe from` and `Observe to` fields. Otherwise leave blank.
 
+<p align="center">
+  <img width=30% src="https://github.com/user-attachments/assets/141d367e-dcb2-44da-9f54-ade16da246d1">
+</p>
+
 ### To remove a device
 1. After logging in to the admin portal, select `Devices` on the left.  This will show a list of existing devices.
 2. Use the search bar at the top of the page to find the device you to be deleted.
