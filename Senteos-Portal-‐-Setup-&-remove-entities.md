@@ -146,7 +146,7 @@ Setting up, assigning and removing entities on the Senteos Portal
 
 
 ### To remove a parameter
-1. After logging in to the admin side, click "Parameters" on the left.  This will give you a list of existing parameters.
-2. Use the search functionality at the top of the page to find the parameter you wish to delete.
-3. Click the parameter you wish to delete, and then click "Delete" in the lower right.
+1. After logging in to the admin portal, select `Parameters` on the left.  This will show a list of existing parameters.
+2. Use the search bar at the top of the page to find the parameter to be deleted.
+3. Select the parameter name and then select `Delete` in the lower right.
 </details>
