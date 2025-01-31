@@ -16,7 +16,7 @@ Setting up, assigning and removing entities on the Senteos Portal
 ### To add a company
 1. After logging in to the admin portal, select `Companies` on the left. This will show a list of existing companies.
 2. Use the search bar at the top of the page to check if the company is already on the system.
-3. If necessary, add the new company by selecting `+ Add Company`.
+3. If necessary, add the new company by selecting `+ Add Company`. This will open a form.
 <p align="center">
   <img width=30% src="https://github.com/user-attachments/assets/2f846242-cc2b-4551-9533-e9eadaa86cc5">
 </p>
@@ -32,7 +32,7 @@ Setting up, assigning and removing entities on the Senteos Portal
 ### To add a site
 1. After logging in to the admin portal, select `Sites` on the left.  This will show a list of existing sites.
 2. Use the search bar at the top of the page to check if the site is already on the system.
-3. If necessary, add the new site you by selecting `Add Site` in the top right.
+3. If necessary, add the new site by selecting `Add Site` in the top right. This will open a form.
 
 <p align="center">
   <img width=30% src="https://github.com/user-attachments/assets/141d367e-dcb2-44da-9f54-ade16da246d1">
@@ -49,7 +49,7 @@ Setting up, assigning and removing entities on the Senteos Portal
 ### To add a user
 1. After logging in to the admin portal, select `Users` on the left.  This will show a list of existing users.
 2. Use the search bar at the top of the page to check if the user is already on the system.
-3. If necessary, add the user by selecting `Add User` in the top right.
+3. If necessary, add the user by selecting `Add User` in the top right. This will open a form.
 4. If the user needs to see devices on more than one site, tick the `Manager` box.
 5. Untick all notifications except those that the user wants.
 
@@ -75,7 +75,7 @@ Setting up, assigning and removing entities on the Senteos Portal
 ### To add a device
 1. After logging in to the admin portal, select `Devices` on the left.  This will show a list of existing devices.
 2. Use the search bar at the top of the page to check if the device is already on the system e.g. `envirohub1000`
-3. If necessary, add the CM01/CM02 you want by selecting `Add Device` in the top right.
+3. If necessary, add the new CM01/CM02 by selecting `Add Device` in the top right. This will open a form.
 
 4. Under `General`: 
    - Enter the Envirohub ID in `System name`. The format is `envirohub` followed by the ID number e.g `envirohub1000`
@@ -97,7 +97,7 @@ Setting up, assigning and removing entities on the Senteos Portal
    - If you wish to hide data outside of a set date range, input the desired date range in the `Observe from` and `Observe to` fields. Otherwise leave blank.
 
 <p align="center">
-  <img width=30% src="https://github.com/user-attachments/assets/141d367e-dcb2-44da-9f54-ade16da246d1">
+  <img width=70% src="https://github.com/user-attachments/assets/066aeeed-ffd4-4a42-8497-84673e67678a">
 </p>
 
 ### To remove a device
@@ -107,12 +107,20 @@ Setting up, assigning and removing entities on the Senteos Portal
 
 ***
 
-# Setup & remove parameters (CM02 only)
+# Setup & remove parameters
+> [!NOTE]
+> This feature is only available for CM02.
 ### To add a parameter
-1. After logging in to the admin side, click "Parameters" on the left.  This will give you a list of existing parameters.
-2. Select "Add Device" in the top right, this will open a form.
-3. Under "Template" select the relevant parameter e.g. pH. If the parameter you want is not available, use "Misc. Analogue Input".
-4. For "Device", select the EnviroHub device ID e.g. envirohub1000
+1. After logging in to the admin portal, select `Parameters` on the left.  This will show a list of existing parameters.
+2. Use the search bar at the top of the page to check if the parameter is already on the system.
+3. If necessary, add the new parameter by selecting `Add Parameter` in the top right. This will open a form.
+4. In the first section:
+   - In `Template`, select the relevant parameter e.g. `pH`. If the parameter required is not available, select `Misc. Analogue Input`.
+   - Enter a `Graph name` to be displayed as the graph title on the portal **[yes?]**
+   - Select the `Device` that this parameter will be assigned to e.g. `envirohub1000`.
+
+
+
 5. For "Identifier", type in the serial number of the parameter, which can be obtained from the EnviroHub Installer app.
 ### To remove a parameter
 1. After logging in to the admin side, click "Parameters" on the left.  This will give you a list of existing parameters.
