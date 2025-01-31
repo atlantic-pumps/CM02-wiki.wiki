@@ -5,13 +5,13 @@ and manage companies, sites, devices and users. They can change some settings su
 1. Go to https://api.senteosengine.com/admin/login
 2. Enter your username and password. This is the same as your Senteos portal login.
 
-A page titled "_XYZ Company Administration_" should be displayed.
+A page titled `"XYZ Company" Administration` should be displayed.
 > This admin login page can also be accessed from within the Senteos Portal via the `Settings` cog on the left side of the screen.
 
-[better image quality]
 <p align="center">
-  <img width=50% src="https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/Senteos/senteos1.JPG">
+  <img width=40% src="https://github.com/user-attachments/assets/801ac6a7-9de3-4c94-a174-8768053bb1cf">
 </p>
+
 
 
 ## How to...
