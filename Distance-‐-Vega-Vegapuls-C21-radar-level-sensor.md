@@ -3,7 +3,7 @@
 | ---: | --- |
 | **Component name** | Vega Vegapuls C21 radar level sensor |
 | **Function** | Distance / Depth measurement |
-| **Component image** | <img src="https://github.com/user-attachments/assets/573ca4ea-a033-406c-8b2b-d96c7f06b477" width=30%>
+| **Component image** | <img src="https://github.com/user-attachments/assets/3712b424-e61b-4eb2-a318-e2f4d836c5cc" width=30%>
 | **CM02 card required** | `CM02-VegapulsC21`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/090bb7a0-045e-4d44-88e6-8d11f4ec4845" width=30%> |
 
