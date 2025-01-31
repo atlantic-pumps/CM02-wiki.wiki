@@ -8,7 +8,7 @@ Setting up, assigning and removing entities on the Senteos Portal
 
 [Setup & remove **devices**](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-%E2%80%90-Setup-&-remove-entities#setup-and-remove-users)
 
-[Setup & remove **parameters**]()
+[Setup & remove **parameters**](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-%E2%80%90-Setup-&-remove-entities#setup--remove-parameters)
 
 ***
 
