@@ -12,8 +12,8 @@
 This will connect an Aqualabo turbidity sensor to the CM02 and give a reading in NTU.
 
 ## Wiring & setup instructions
-> Disconnect power from the CM02 before inserting cards.
-
+> [!WARNING]
+> Disconnect power from the CM02 before inserting cards.\
 > Card must be inserted in correct orientation and location. See [____].
 1. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure.
 2. Select a turbidity card (labelled `Turbidity-A`)
@@ -21,16 +21,17 @@ This will connect an Aqualabo turbidity sensor to the CM02 and give a reading in
 
 | Wire colour | Terminal label|
 | :---: | :---:|
-| Red | Red |
-| Green | Green |
-| White | White |
 | Black | Black |
+| White | White |
+| Green | Green |
+| Red | Red |
 
 4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
 5. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 6. Switch on the CM02.  The Aqualabo turbidity sensor will be automatically detected and will start reading both turbidity and temperature. This will be displayed on the CM02 core board screen and in the app.
 
-[Diagram showing card label]
-[Diagram showing wiring]
+<p align="center">
+  <img width=40% src="https://github.com/user-attachments/assets/1f3752a9-4aba-4f87-82e0-75be652d05e0">
+</p>
+
 [Image showing turbidity readings on screen & app]
-![CM02 Turbidity card wiring](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/turbidity-aqualabo/card.png)
