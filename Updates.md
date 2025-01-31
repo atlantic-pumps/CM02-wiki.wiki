@@ -1,4 +1,4 @@
-> The Updates Log can be found [here]()
+> The Updates Log can be found [here](https://github.com/user-attachments/assets/16edd02a-2861-406b-a998-ee2d5a0e459c)
 
 ## Updating firmware on the core board
 There are three methods of updating the firmware on CM02 main (Core) boards:
