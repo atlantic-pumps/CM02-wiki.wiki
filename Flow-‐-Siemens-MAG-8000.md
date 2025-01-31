@@ -28,8 +28,8 @@ This will connect a Siemens Magflow meter to the CM02. It counts pulses from the
 
 | Flow meter terminal | CM02 FlowP-B terminal|
 | :---: | :---: |
-| 56 | S |
 | 57 | R |
+| 56 | S |
 | Earth/Ground | 0VDC in CM02 (negative of the power supply card) |
 
 5. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
@@ -37,5 +37,7 @@ This will connect a Siemens Magflow meter to the CM02. It counts pulses from the
 [shows flow on screen? This will be displayed on the CM02 core board screen and in the app.]
 
 [Diagram MAG 8000 terminals labelled] [Diagram CM02 flow card terminals labelled]
-![Siemens MAG 8000](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag8000/mag8000.jpg)
-![CM02 FlowP-B Card](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag8000/FlowP-B.jpg)
+<p align="center">
+  <img width=40% src="https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag8000/mag8000.jpg">
+  <img width=40% src="https://github.com/user-attachments/assets/47f5156c-04e5-40e0-97cd-b357fb393377">
+</p>
