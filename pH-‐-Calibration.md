@@ -1,8 +1,10 @@
+> [!NOTE]
 > An Android device with Bluetooth switched-on is required to carry out calibration.
 
 1. Download and install `Envirohub installer` from the Google PlayStore (not yet available on iOS). 
 2. Open the app and allow location permissions. This is necessary to obtain Bluetooth permissions - location data is not collected.
 
+> [!NOTE]
 > The pH sensor to be calibrated must be connected to the CM02 and have been powered on for at least 1 minute.
 4. In the app, press `Search`.  A list of CM02 devices within range should appear, labelled as `EHCM02-XXX` where `XXX` is the serial number of the CM02 device.
 5. Press `Connect`. Wait for up to 15 seconds for all peripheral data to appear on the app.
