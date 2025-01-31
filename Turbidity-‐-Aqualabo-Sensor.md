@@ -5,7 +5,7 @@
 | **Function** | Turbidity measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/3256b76f-9658-4cf8-9663-d84df8c293a9" width=30%>
 | **CM02 card required** | `CM02-Turbidity`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/2f4e353f-6f76-4c44-af35-0806b15413de" width=30%> |
+| CM02 card image | <img src="https://github.com/user-attachments/assets/c764b66d-f923-4343-b9e6-fddc4b00fea7" width=30%> |
 
 ***
 ## Summary
