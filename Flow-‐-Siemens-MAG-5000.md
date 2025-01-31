@@ -42,8 +42,9 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 
 | Flow meter terminal | CM02 FlowP-B terminal|
 | :---: | :---: |
-| 56 | S |
 | 57 | R |
+| 56 | S |
+
 
 5. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 6. Switch on the CM02. The CM02 will automatically detect the sensor is connected. [This will be confirmed...]
@@ -51,5 +52,9 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 The Aqualabo turbidity sensor will be automatically detected and will start reading both turbidity and temperature. This will be displayed on the CM02 core board screen and in the app.
 
 [Diagram MAG 5000 terminals 24 V & 230V labelled] [Diagram CM02 flow card terminals labelled]
+
+<p align="center">
+  <img width=40% src="https://github.com/user-attachments/assets/2f9cf468-2a5a-4bca-8e69-80339f2f37b3">
+</p>
+
 ![Siemens MAG 5000 wiring](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag5000/Mag5000%20terminals.jpg)
-![CM02 FlowP-B Card](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag8000/FlowP-B.jpg)
