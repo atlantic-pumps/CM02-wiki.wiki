@@ -14,49 +14,60 @@ Setting up, assigning and removing entities on the Senteos Portal
 
 # Setup & remove companies
 ### To add a company
-1. After logging in to the admin side, click "Companies" on the left.  This will give you a list of existing companies.
-2. Use the search functionality at the top of the page to check if the company you want is already on the system.
-3. If necessary, add the company you want by clicking "Add Company" in the top right.
+1. After logging in to the admin portal, select `Companies` on the left. This will show a list of existing companies.
+2. Use the search bar at the top of the page to check if the company is already on the system.
+3. If necessary, add the new company by selecting `+ Add Company`.
+<p align="center">
+  <img width=30% src="https://github.com/user-attachments/assets/2f846242-cc2b-4551-9533-e9eadaa86cc5">
+</p>
 
-![Senteos adding company](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/Senteos/senteos2.JPG)
 ### To remove a company
-1. After logging in to the admin side, click "Companies" on the left.  This will give you a list of existing companies.
-2. Use the search functionality at the top of the page to find the company you wish to delete.
-3. Click the company name you wish to delete, and then click "Delete" in the lower right.
+1. After logging in to the admin portal, select `Companies` on the left.  This will show a list of existing companies.
+2. Use the search bar at the top of the page to find the company to be deleted.
+3. Select the company name and then select `Delete` in the lower right.
 
 ***
 
 # Setup & remove sites
 ### To add a site
-1. After logging in to the admin side, click "Sites" on the left.  This will give you a list of existing sites.
-2. Use the search functionality at the top of the page to check if the site you want is already on the system.
-3. If necessary, add the site you want by clicking "Add Site" in the top right.
+1. After logging in to the admin portal, select `Sites` on the left.  This will show a list of existing sites.
+2. Use the search bar at the top of the page to check if the site is already on the system.
+3. If necessary, add the new site you by selecting `Add Site` in the top right.
 
-![Senteos adding site](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/Senteos/senteos3.JPG)
+<p align="center">
+  <img width=30% src="https://github.com/user-attachments/assets/141d367e-dcb2-44da-9f54-ade16da246d1">
+</p>
+
 ### To remove a site
-1. After logging in to the admin side, click "Sites" on the left.  This will give you a list of existing sites.
-2. Use the search functionality at the top of the page to find the site you wish to delete.
-3. Click the site name you wish to delete, and then click "Delete" in the lower right.
+1. After logging in to the admin portal, select `Sites` on the left.  This will show a list of existing sites.
+2. Use the search bar at the top of the page to find the site to be deleted.
+3. Select the site name and then select `Delete` in the lower right.
 
 ***
 
 # Setup and remove users
 ### To add a user
-1. After logging in to the admin side, click "Users" on the left.  This will give you a list of existing users.
-2. Use the search functionality at the top of the page to check if the user is already on the system.
-3. If necessary, add the user by clicking "Add User" in the top right.
-4. If the user needs to see devices on more than one site, tick the "Manager" box.
-5. Untick all notifications except those the user wants.
+1. After logging in to the admin portal, select `Users` on the left.  This will show a list of existing users.
+2. Use the search bar at the top of the page to check if the user is already on the system.
+3. If necessary, add the user by selecting `Add User` in the top right.
+4. If the user needs to see devices on more than one site, tick the `Manager` box.
+5. Untick all notifications except those that the user wants.
+
+<p align="center">
+  <img width=30% src="https://github.com/user-attachments/assets/fb0a6bce-9d7b-45c4-bcb7-3aaef4b3a0ad">
+</p>
+
+> [!NOTE]
+> HOW TO ADSSIGN?
+> A user must login before they can assigned to a site. On the users first login, the portal will be blank until they have been assigned to a site.
 ### To add a user to a site
-1. when a new user is added, they have to have logged in to activate the account, before they can be assigned to sites. So when they first log in, all they see is a blank screen - only then can sites be added for them to view
-2. 
 ### To remove a user
-Once a user has been deleted, the email address associated with the account cannot be used again in the future.
-By default, always remove the user from any sites they are assigned to, but leave the account active.
-Only delete a user account if the email address will not be needed on an account in the future.
-1. After logging in to the admin side, click "Users" on the left.  This will give you a list of existing users.
-2. Use the search functionality at the top of the page to find the user you which to delete.
-3. Click the user you wish to delete, and then click "Delete" in the lower right.
+> [!WARNING]
+> Once a user has been deleted, the email address associated with the account cannot be used again in future.\
+> By default, always remove the user from any sites they are assigned to but leave the account active. Only delete a user account if the email address will not be needed on any future account.
+1. After logging in to the admin portal, select `Users` on the left.  This will show a list of existing users.
+2. Use the search bar at the top of the page to find the user to be deleted.
+3. Select the user name and then select `Delete` in the lower right.
 
 ***
 
