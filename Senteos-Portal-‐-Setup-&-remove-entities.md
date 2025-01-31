@@ -127,10 +127,24 @@ Setting up, assigning and removing entities on the Senteos Portal
    - In `Template`, select the relevant parameter e.g. `pH`. If the parameter required is not available, select `Misc. Analogue Input`.
    - Enter a `Graph name` to be displayed as the graph title on the portal **[yes?]**
    - Select the `Device` that this parameter will be assigned to e.g. `envirohub1000`.
+   - Select the `Data source` of the parameter.
+   - Enter the `Identifier`. This is the serial number of the parameter which can be obtained from the EnviroHub CM02 app.
+
+5. Under `Limits`:
+   -
+   -
+6. Under `Y-axis modifiers`:
+   -
+   -
+7. Under `Miscellaneous':
+   -
+   -
+8. Under `Lamp states`:
+   -
+   -
 
 
 
-5. For "Identifier", type in the serial number of the parameter, which can be obtained from the EnviroHub Installer app.
 ### To remove a parameter
 1. After logging in to the admin side, click "Parameters" on the left.  This will give you a list of existing parameters.
 2. Use the search functionality at the top of the page to find the parameter you wish to delete.
