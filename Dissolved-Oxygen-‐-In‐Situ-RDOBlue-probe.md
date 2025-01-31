@@ -3,9 +3,9 @@
 | ---: | --- |
 | **Component name** | In-Situ RDOBlue probe |
 | **Function** | Dissolved Oxygen measurement |
-| **Component image** | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%>
+| **Component image** | <img src="https://github.com/user-attachments/assets/8a4125e2-63be-4748-a3ef-fb2ddf4d6f42" width=30%>
 | **CM02 card required** | `CM02-RDOBlue`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
+| CM02 card image | <img src="https://github.com/user-attachments/assets/05bb0709-8fcd-4d4f-b636-9cb0c1566c12" width=30%> |
 
 ***
 ## Summary
