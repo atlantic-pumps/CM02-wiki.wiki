@@ -129,21 +129,18 @@ Setting up, assigning and removing entities on the Senteos Portal
    - Select the `Device` that this parameter will be assigned to e.g. `envirohub1000`.
    - Select the `Data source` of the parameter.
    - Enter the `Identifier`. This is the serial number of the parameter which can be obtained from the EnviroHub CM02 app.
-
 5. Under `Limits`:
-   -
-   -
+   -...
+   -...
 6. Under `Y-axis modifiers`:
-   -
-   -
+   -...
+   -...
 7. Under `Miscellaneous':
-   -
-   -
+   -...
+   -...
 8. Under `Lamp states`:
-   -
-   -
-
-
+   -...
+   -...
 
 ### To remove a parameter
 1. After logging in to the admin portal, select `Parameters` on the left.  This will show a list of existing parameters.
