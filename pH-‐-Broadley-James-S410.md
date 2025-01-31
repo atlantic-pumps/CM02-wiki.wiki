@@ -5,7 +5,7 @@
 | **Function** | pH measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/57565133-d120-40c7-b3d1-f98ff88e6a3b" width=30%>
 | **CM02 card required** | `CM02-PH1`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
+| CM02 card image | <img src="https://github.com/user-attachments/assets/b2712201-4be2-421b-862e-4dc926559933" width=30%> |
 
 ***
 wiki_files/Broadley_James_S410_pH_sensor_datasheet.pdf
