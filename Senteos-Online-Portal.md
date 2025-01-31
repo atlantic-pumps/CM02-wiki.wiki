@@ -20,7 +20,9 @@ New to CM02, the portal also allows the remote actuation of systems components s
 ||||
 | Admin | System administrator for management of sites & users on the portal | Assigned to a company |
 
-![Senteos diagram](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/Senteos/senteos.jpg)
+<br>
+<img width=50% src="https://github.com/user-attachments/assets/eada4759-aebc-4484-b155-8571ed653b1d">
+
 
 ## How to log in
 1. Go to https://senteosengine.com/
