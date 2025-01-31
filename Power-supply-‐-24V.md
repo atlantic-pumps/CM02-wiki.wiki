@@ -3,9 +3,10 @@
 | ---: | --- |
 | **Component name** | 24V Power Supply |
 | **Function** | Connect 24DC power supply to CM02 |
-| **Component image** | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%>
+| **Component image** | NA |
 | **CM02 card required** | `CM02-PSU24`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
+| CM02 card image | <img src="https://github.com/user-attachments/assets/730aeba4-9916-4184-9440-940f6eca2bb3" width=30%> |
+
 
 ***
 ## Summary
