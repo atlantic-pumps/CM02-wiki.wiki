@@ -6,7 +6,7 @@ There are 15 card slots for these cards on the core board. By default, the CM02 
 
 | | CM02 Base Unit contents |
 | --- | --- |
-| 1 | CM02 motherboard (core), enclosure, screws, lid seal, etc. |
+| 1 | CM02 core board, enclosure, screws, lid seal, etc. |
 
 No input/output cards are included within this.
 
@@ -14,7 +14,7 @@ No input/output cards are included within this.
 
 | | CM02 Standard Unit contents | Function |
 | --- | --- | --- |
-| 1 | CM02 motherboard (core), enclosure, screws, lid seal, etc. | |
+| 1 | CM02 core board, enclosure, screws, lid seal, etc. | |
 | 2 | `CM02-PSU24` card | 24V DC power supply card |
 | 3 | `CM02-4G-Module` card | Sending data to online Senteos portal |
 | 4 | `CM02-FlowP` card |  Monitoring flow |
