@@ -17,6 +17,8 @@ Setting up, assigning and removing entities on the Senteos Portal
 1. After logging in to the admin portal, select `Companies` on the left. This will show a list of existing companies.
 2. Use the search bar at the top of the page to check if the company is already on the system.
 3. If necessary, add the new company by selecting `+ Add Company`. This will open a form.
+
+
 <p align="center">
   <img width=30% src="https://github.com/user-attachments/assets/2f846242-cc2b-4551-9533-e9eadaa86cc5">
 </p>
@@ -33,6 +35,11 @@ Setting up, assigning and removing entities on the Senteos Portal
 1. After logging in to the admin portal, select `Sites` on the left.  This will show a list of existing sites.
 2. Use the search bar at the top of the page to check if the site is already on the system.
 3. If necessary, add the new site by selecting `Add Site` in the top right. This will open a form.
+4. Assign the site to a `Company` and enter the `Site name`.
+5. Select `Operatives` and `Managers` from the dropdown lists.
+> [!NOTE]
+> A user (operative or manager) cannot be assigned to a site until they have logged in for the first time.
+6. Select `Save` when complete.
 
 <p align="center">
   <img width=30% src="https://github.com/user-attachments/assets/141d367e-dcb2-44da-9f54-ade16da246d1">
