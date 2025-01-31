@@ -54,7 +54,6 @@ The Aqualabo turbidity sensor will be automatically detected and will start read
 [Diagram MAG 5000 terminals 24 V & 230V labelled] [Diagram CM02 flow card terminals labelled]
 
 <p align="center">
+  <img width=40% src="https://github.com/user-attachments/assets/ba45418f-7697-48ef-9308-58481871a0cb">
   <img width=40% src="https://github.com/user-attachments/assets/2f9cf468-2a5a-4bca-8e69-80339f2f37b3">
 </p>
-
-![Siemens MAG 5000 wiring](https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag5000/Mag5000%20terminals.jpg)
