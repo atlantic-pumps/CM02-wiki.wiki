@@ -1,4 +1,7 @@
+>[!NOTE]
 > The Updates Log can be found [here](https://github.com/user-attachments/assets/16edd02a-2861-406b-a998-ee2d5a0e459c)
+
+
 
 ## Updating firmware on the core board
 There are three methods of updating the firmware on CM02 main (Core) boards:
@@ -7,8 +10,9 @@ There are three methods of updating the firmware on CM02 main (Core) boards:
 3. [Using an Atmel-ICE](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updating-firmware#atmel-ice) - in addition to a normal update, this also updates both bootloaders used by the CM02.
 
 ### Via the app
-This method can only be carried out using an Android device with Bluetooth.
-1. Search for "envirohub installer" on PlayStore, then download & install.
+>[!NOTE]
+> This method can only be carried out using an Android device with Bluetooth.
+1. Download and install the `Envirohub Installer` app from the Google PlayStore.
 2. Open the app, it will ask for location permissions, which is necessary to obtain Bluetooth permissions.  We do not collect or track location data.
 3. Ensure the CM02 you wish to update has a 4G card in, and that the CM02 has been powered up for at least 1 minute.
 4. Press "Search" - a list of CM02 devices within range should appear, labelled as "EHCM02-XXX" where XXX is the serial number of the CM02 device.
