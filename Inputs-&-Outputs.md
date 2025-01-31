@@ -26,7 +26,7 @@ No input/output cards are included within this.
 ***
 
 # List of Inputs / Outputs available
-Find your requirement / component in the list below for more information on the setup and card requirements.
+Follow the links in the list below for more information on the setup and card requirements for the input / output you would like to control.
 > [!NOTE]
 > A power supply card is required.\
 A 4G module card is required for remote control or monitoring. Bluetooth connectivity for local communication with the app is included within the core board.
