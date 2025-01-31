@@ -48,7 +48,7 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 | Turbidity | [Aqualabo](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Aqualabo-Sensor) |  NTU|
 | Turbidity | Phathom S40-SWW | NTU |
 |Total Suspended Solids | Phathom S40-SWW | mg/l |
-| pH | Broadley James | pH |
+| pH | [Broadley James](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410) | pH |
 | Dissolved oxygen | [In-Situ RDOBlue probe](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dissolved-Oxygen-%E2%80%90-In%E2%80%90Situ-RDOBlue-probe) | DO Concentration, DO saturation |
 | Redox | Khrone ORP 1590 probe | ORP, mV |
 | Distance / Depth | [Vega Vegapuls C21 radar level sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/Distance-%E2%80%90-Vega-Vegapuls-C21-radar-level-sensor) | mm | 
