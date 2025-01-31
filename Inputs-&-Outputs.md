@@ -59,7 +59,7 @@ Note: Total Suspended Solids is measured via Turbidity. Lab analysis of a sample
 
 | Function | Component |
 | --- | --- |
-| Power supply | [24V supply]() |
+| Power supply | [24V supply](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V) |
 | Connectivity | [4G module](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G) |
 
 > [!NOTE]
