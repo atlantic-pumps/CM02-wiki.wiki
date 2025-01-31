@@ -3,7 +3,7 @@
 | ---: | --- |
 | **Component name** | S410 Broadley James pH probe |
 | **Function** | pH measurement |
-| **Component image** | <img src="https://github.com/user-attachments/assets/57565133-d120-40c7-b3d1-f98ff88e6a3b" width=30%>
+| **Component image** | <img src="https://github.com/user-attachments/assets/2b1c5a81-3190-46e9-90ab-e39b96a55956" width=30%>
 | **CM02 card required** | `CM02-PH1`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/b2712201-4be2-421b-862e-4dc926559933" width=30%> |
 
