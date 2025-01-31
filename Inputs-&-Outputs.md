@@ -46,8 +46,8 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 | Flow | [Siemens Magflow 8000](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-8000) | m3/h, l/s |
 | Flow | [Any mechanical flowmeter](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Any-mechanical-flowmeter) | m3/h, l/s |
 | Turbidity | [Aqualabo](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Aqualabo-Sensor) |  NTU|
-| Turbidity | Phathom S40-SWW | NTU |
-|Total Suspended Solids | [Phathom S40-SWW](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW) | mg/l |
+| Turbidity | [Phathom S40-SWW](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW) | NTU |
+|Total Suspended Solids | Phathom S40-SWW | mg/l |
 | pH | [Broadley James](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410) | pH |
 | Dissolved oxygen | [In-Situ RDOBlue probe](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dissolved-Oxygen-%E2%80%90-In%E2%80%90Situ-RDOBlue-probe) | DO Concentration, DO saturation |
 | Redox | Khrone ORP 1590 probe | ORP, mV |
