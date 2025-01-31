@@ -17,6 +17,7 @@ Setting up, assigning and removing entities on the Senteos Portal
 1. After logging in to the admin portal, select `Companies` on the left. This will show a list of existing companies.
 2. Use the search bar at the top of the page to check if the company is already on the system.
 3. If necessary, add the new company by selecting `+ Add Company`. This will open a form.
+4. Enter the company details and select `Save`.
 
 
 <p align="center">
