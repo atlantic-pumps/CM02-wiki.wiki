@@ -1,11 +1,11 @@
 ***
 |||
 | ---: | --- |
-| **Component name** | Khrone ORP 1590 probe |
+| **Component name** | Khrone SMARTPAT ORP 1590 probe |
 | **Function** | Redox measurement |
-| **Component image** | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%>
+| **Component image** | <img src="https://github.com/user-attachments/assets/43cd7522-1c4e-4687-9e78-7befffdd5370" width=30%>
 | **CM02 card required** | `CM02-ORP1590`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
+| CM02 card image | <img src="https://github.com/user-attachments/assets/64f036a4-adbd-4762-89bc-5371d7b5e2a9" width=30%> |
 
 ***
 ## Summary
