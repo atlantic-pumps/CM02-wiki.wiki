@@ -35,7 +35,7 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 
 | Function | Component |
 | --- | --- |
-| Dosing on/off | Stenner 85MP5 or other fixed dose rate pump|
+| Dosing on/off | [Stenner 85MP5 or other fixed dose rate pump](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dosing-%E2%80%90-On-Off)|
 | Contactor on/off | [Generic actuator control e.g. pump](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-%E2%80%90-on-off) |
 
 ## Measurement
