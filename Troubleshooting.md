@@ -1,10 +1,13 @@
-# Setup
-* Cannot find inputs / outputs
+# CM02
+* Cannot detect inputs / outputs
 * USB cannot connect
 * App cannot connect
 
-Senteos
-* Portal shows offline
+
+# Senteos
+* Portal shows device is offline
 * Data not uploading / incorrect
 * Blank home screen (user not added to site)
 * Cannot login
+* Device location / info incorrect
+* Data query: pH spikes, out of limits, water measured turbid when clear
