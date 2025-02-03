@@ -16,15 +16,17 @@ This will connect an In-Situ RDOBlue probe to the CM02 and give readings of diss
 > Disconnect power from the CM02 before inserting cards.\
 > Card must be inserted in correct orientation and location. See [____].
 1. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure.
-2. Select a turbidity card (labelled `---`)
+2. Select a turbidity card (labelled `CM02-RDOBlue`)
 3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
-| Wire colour | Terminal label|
+| Wire colour | `CM02-RDOBlue` Terminal|
 | :---: | :---:|
-| -- | -- |
-| -- | -- |
+| Black | Black |
+| Blue | Blue |
+| Green | Green |
+| Red | Red |
 
-4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
+4. Cut off the unused earth cable and ensure it cannot cause shorting. It has no purpose in this application.
 5. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 6. Switch on the CM02.  The In-Situ dissolved oxygen sensor will be automatically detected and will start reading -- -- . This will be displayed on the CM02 core board screen and in the app.
 
