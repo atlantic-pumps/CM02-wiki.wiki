@@ -3,9 +3,10 @@
 | ---: | --- |
 | **Component name** | Aqualabo turbidity sensor |
 | **Function** | Turbidity measurement |
-| **Component image** | <img src="https://github.com/user-attachments/assets/3256b76f-9658-4cf8-9663-d84df8c293a9" width=30%>
-| **CM02 card required** | `CM02-Turbidity`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/c764b66d-f923-4343-b9e6-fddc4b00fea7" width=30%> |
+| **Component image** | <img src="https://github.com/user-attachments/assets/e2b16203-3eba-4c6d-be91-f7148e9bcc06" width=30%>
+| **CM02 card required** | `CM02-Valve24DC`|
+| CM02 card image | <img src="https://github.com/user-attachments/assets/64e8041b-7cdd-4d0f-b6ad-3a8ff9acf9fd" width=30%> |
+
 
 ***
 ## Summary
