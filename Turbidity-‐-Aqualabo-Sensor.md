@@ -19,7 +19,7 @@ This will connect an Aqualabo turbidity sensor to the CM02 and give a reading in
 2. Select a turbidity card (labelled `Turbidity-A`)
 3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
-| Wire colour | Terminal label |
+| Wire colour | `Turbidity-A` Terminals|
 | :---: | :---:|
 | Black | Black |
 | White | White |
