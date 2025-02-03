@@ -20,8 +20,6 @@ The required dose rate is sent to the card, and the card outputs calculates the 
 2. Select a turbidity card (labelled `CM02-Dose85MP5`)
 3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
-[wiring pump]
-
 | Connection | `CM02-Dose85MP5` Terminals |
 | :---: | :---:|
 | 0V pump relay 1 | 0V 1 |
