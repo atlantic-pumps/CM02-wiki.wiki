@@ -83,8 +83,9 @@ The lid of the enclosure can be removed by unscrewing the screws in each corner.
 
 | | Location | Fixture | Image | Quantity |
 | :---: | :---: | :---: | :---: | :---: |
-| 1 | Enclosure lid |  |  | 4 |
-| 2 | Core board |  |  | 3 |
+| 1 | Enclosure lid | M4x20mm countersunk, threadforming screw |  | 4 |
+| 2 | Core board mounting holes| M3x6mm pan head, thread forming screw |  | 3 |
+| 3 | Rear mounting holes| M4x10mm pan head thread forming screw|  | 4 | 
 | 3 | M20 gland aperture | M20x1.5 gland or M20x1.5 plug |  | 1 |
 | 4 | M16 gland aperture | M16x1.5 gland or M16x1.5 plug |  | 4 |
 | 5 | M12 gland aperture | M12x1.5 gland or M12x1.5 plug |  | 3 |
@@ -98,18 +99,3 @@ The lid of the enclosure can be removed by unscrewing the screws in each corner.
 # other info...
 * Configurators explained
 * Setting custom rules & custom system setup. Card order for custom system.
-
-> [!NOTE]
-> Useful information that users should know, even when skimming content.
-
-> [!TIP]
-> Helpful advice for doing things better or more easily.
-
-> [!IMPORTANT]
-> Key information users need to know to achieve their goal.
-
-> [!WARNING]
-> Urgent info that needs immediate user attention to avoid problems.
-
-> [!CAUTION]
-> Advises about risks or negative outcomes of certain actions.
