@@ -10,10 +10,12 @@
 ***
 ## Summary
 This will provide a 4G network connection for the CM02 so that data can be transmitted to and received from the Senteos online portal.\
-This requires a SIM card with a minimum monthly data limit of 500MB.
+This requires a SIM card with a minimum monthly data limit of 500MB.\
+The antennas can be upgraded for areas with poor signal.
 
 ### Electrical specification
 * EM radiation details please see FCC ID 2AJYU-8PYA007
+* The antennas use IPEX connections.
 
 ## Wiring & setup instructions
 > [!WARNING] 
