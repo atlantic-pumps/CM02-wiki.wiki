@@ -28,7 +28,8 @@ This will connect an Aqualabo turbidity sensor to the CM02 and give a reading in
 
 4. Cut off all other unused wire colours and insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
 5. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-6. Switch on the CM02.  The Aqualabo turbidity sensor will be automatically detected and will start reading both turbidity and temperature. This will be displayed on the CM02 core board screen and in the app.
+6. Switch on the CM02.\
+The turbidity card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 <p align="center">
   <img width=40% src="https://github.com/user-attachments/assets/1f3752a9-4aba-4f87-82e0-75be652d05e0">
