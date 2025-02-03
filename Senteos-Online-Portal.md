@@ -30,7 +30,16 @@ New to CM02, the portal also allows the remote actuation of systems components s
 
 If you are having trouble logging in, please contact your company's system administrator or Atlantic Pumps.
 
-## How to use the portal
+# How to use the portal
+## Dashboard display
+[Labelled view of dashboard]
+Each site that a user has access to is listed on the main dashboard. The location of each site is shown on the map. Headline live values of readings are shown.
+### 
+
+## Site display
+[Labelled view of site]
+###
+
 [Open a site]
 [What is displayed]
 [What the user can do]
