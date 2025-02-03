@@ -35,6 +35,8 @@ Total suspended solids is also measured via turbidity. Lab analysis of a sample 
 6. Switch on the CM02.  The Phathom turbidity sensor will be automatically detected and will start reading -- --. This will be displayed on the CM02 core board screen and in the app.
 [Will it?}
 
+### Calibration
+No calibration is required.
 [Diagram showing card label]
 [Diagram showing wiring]
 [Image showing turbidity readings on screen & app]
