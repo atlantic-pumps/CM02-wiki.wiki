@@ -2,14 +2,16 @@
 |||
 | ---: | --- |
 | **Component name** | Phathom S40-SWW quadbeam turbidity sensor |
-| **Function** | Turbidity measurement |
+| **Function** | Turbidity (& TSS) measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/4c293eca-db50-486c-98e1-73ad019393ab" width=30%>
 | **CM02 card required** | `CM02-Phathom`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/30e0c8f1-294f-43e4-be03-83239ddf904a" width=30%> |
 
 ***
 ## Summary
-This card will connect a Phathom S40-SWW quadbeam turbidity sensor to the CM02 and give a reading in NTU.
+This card will connect a Phathom S40-SWW quadbeam turbidity sensor to the CM02 and give a reading in NTU.\
+Total suspended solids is also measured via turbidity. Lab analysis of a sample can determine the multiplier relationship between NTU and milligrams per litre (mg/l) for a specific application. This multiplier is then added onto the Senteos portal so that the readings measured in NTU are displayed in mg/l.
+
 > This sensor is incompatible with the Envirohub Monitoring Unit (MU) range. Please use the Aqualabo Turbidity sensor for this application.
 
 ## Wiring & setup instructions
