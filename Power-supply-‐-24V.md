@@ -10,8 +10,13 @@
 
 ***
 ## Summary
-This card allows a 24V DC power supply to be connected to the CM02.\
-In most cases this will also work on 12V DC but please confirm this with Atlantic Pumps for your application.
+This card allows a 24V DC power supply to be connected to supply the CM02 and other connected cards with 24V DC and 3.3V DC.\
+Overcurrent protection is included and the card will shutoff in case of overload. The fuse will auto-reset once the overload condition is removed.
+
+### Electrical specification
+* Input 24V DC +/- 5%
+* Onboard e-fuse limits current to 1.8A continuous, up to 7A for a maximum of 25ms. 
+* Output "24V" voltage is typically 0.4V to 0.9V lower than input voltage. This is because of the rectification which allows positive and negative supply to be connected either way around.
 
 > [!NOTE]
 > A power supply card is required for the CM02 to function.
@@ -24,10 +29,10 @@ In most cases this will also work on 12V DC but please confirm this with Atlanti
 2. Select a turbidity card (labelled `CM02-PSU24`)
 3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
-| Wire colour | `CM02-PSU24` Terminals |
+| Connection | `CM02-PSU24` Terminals |
 | :---: | :---:|
-| -- | -- |
-| -- | -- |
+| 24V DC | 24V |
+| 0V | - |
 
 4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
 5. Insert the --- card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
