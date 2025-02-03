@@ -31,4 +31,5 @@ This card counts pulses from the flow meter. The default scaling is 100 litres (
 6. Switch on the CM02. The CM02 will automatically detect the sensor is connected. [This will be confirmed...]
 [shows flow on screen? This will be displayed on the CM02 core board screen and in the app.]
 
+No calibration is required.\
 [Diagram CM02 flow card terminals labelled]
