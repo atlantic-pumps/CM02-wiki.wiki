@@ -18,7 +18,10 @@ Each input/output card is identified by the card name printed onto the circuit b
 2. Insert the cards required for the application into the main board. Refer to the information below on the position in which to install each card.
 
 Note: Cards must installed in the correct orientation. The CM02 will not be damaged if a card is inserted incorrectly, but it will not function correctly until corrected.
-3. Configure the system type via USB or the smartphone app. 
+3. Configure the system type via the installer app.
+
+## Setup via the App
+....
 
 ## Setup via USB
 1. [Connect power?] Connect a USB cable between a laptop and the USB-C port on the main CM02 board, below the screen.
@@ -31,8 +34,7 @@ Note: Cards must installed in the correct orientation. The CM02 will not be dama
 <img src="https://github.com/user-attachments/assets/27b79ef7-222d-48e6-855c-1cf93971db53" width=50%>
 </p>
 
-## Setup via the App
-....
+
 
 # Standard setup configurations
 These standard setups require the following cards to be inserted into the CM02 main board. They must be inserted in the order listed, moving anticlockwise around the board starting at the top left corner. Card slots can be left empty between cards as long as the order is maintained.
