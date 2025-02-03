@@ -6,7 +6,7 @@ There are 15 card slots for these cards on the core board. By default, the CM02 
 
 | | CM02 Base Unit contents |
 | --- | --- |
-| 1 | CM02 core board, enclosure, screws, lid seal, etc. |
+| 1 | CM02 core board, enclosure, screws, lid seal, 1x M16 gland, 1x M20 plug, 3x M16 plug, 3x M12 plug |
 
 No input/output cards are included within this.
 
