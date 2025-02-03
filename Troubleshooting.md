@@ -2,6 +2,7 @@
 * Cannot detect inputs / outputs
 * USB cannot connect
 * App cannot connect
+# Screen doesn't work. Lid sensor covered.
 
 
 # Senteos
