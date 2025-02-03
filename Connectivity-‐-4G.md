@@ -30,6 +30,5 @@ The 4G card is supplied as two PCBs: the base includes a SIM card slot and the u
 4. Reroute other cables through other glands if necessary to maintain distance between them and the 4G antenna to prevent interference. 
 5. Switch on the CM02.  The  sensor will be automatically detected and will start reading -- -- . This will be displayed on the CM02 core board screen and in the app.
 
-[Diagram showing card label]
-[Diagram showing wiring]
+[Diagram showing slot 12 & orientation]
 [Image showing -- readings on screen & app]
