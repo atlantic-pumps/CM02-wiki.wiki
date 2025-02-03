@@ -28,8 +28,8 @@ This will connect an In-Situ RDOBlue probe to the CM02 and give readings of diss
 
 4. Cut off the unused earth cable and ensure it cannot cause shorting. It has no purpose in this application.
 5. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-6. Switch on the CM02.  The In-Situ dissolved oxygen sensor will be automatically detected and will start reading -- -- . This will be displayed on the CM02 core board screen and in the app.
-
+6. Switch on the CM02.\
+The dissolved oxygen card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 ### Calibration
 No calibration is required.
 
