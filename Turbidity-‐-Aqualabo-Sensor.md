@@ -19,7 +19,7 @@ This will connect an Aqualabo turbidity sensor to the CM02 and give a reading in
 2. Select a turbidity card (labelled `Turbidity-A`)
 3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
-| Wire colour | Terminal label|
+| Wire colour | Terminal label |
 | :---: | :---:|
 | Black | Black |
 | White | White |
@@ -33,5 +33,8 @@ This will connect an Aqualabo turbidity sensor to the CM02 and give a reading in
 <p align="center">
   <img width=40% src="https://github.com/user-attachments/assets/1f3752a9-4aba-4f87-82e0-75be652d05e0">
 </p>
+
+### Cable extension
+The cable supplied with the Aqualabo turbidity sensor may not be long enough for the application and the cable recommended for any extension is EN50575. This will contain wire colour identification that matches the colours used in the sensor cable. This is preferable over H07 cable to avoid confusion with non-matching colours.
 
 [Image showing turbidity readings on screen & app]
