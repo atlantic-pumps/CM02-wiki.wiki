@@ -37,6 +37,7 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 | --- | --- |
 | Dosing on/off | [Stenner 85MP5 or other fixed dose rate pump](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dosing-%E2%80%90-On-Off)|
 | Contactor on/off | [Generic actuator control e.g. pump](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-%E2%80%90-on-off) |
+| Valve open/close | [Any 24VDC actuated valve]() |
 
 ## Measurement
 
@@ -61,6 +62,7 @@ Note: Total Suspended Solids is measured via Turbidity. Lab analysis of a sample
 | --- | --- |
 | Power supply | [24V supply](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V) |
 | Connectivity | [4G module](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G) |
+| Control touchscreen | [PanelPilot SGD70-A touchscreen]() |
 
 > [!NOTE]
 > 24V power supply card may function with 12V in most cases. Please contact Atlantic Pumps to confirm for your specific application.
