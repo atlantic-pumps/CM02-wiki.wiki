@@ -125,7 +125,7 @@ Setting up, assigning and removing entities on the Senteos Portal
 3. If necessary, add the new parameter by selecting `Add Parameter` in the top right. This will open a form.
 4. Under `Template`, select the relevant parameter. This will auto-populate the required fields. If the parameter required is not available, select `Misc. Analogue Input`.\
 5. In the first section, for any fields not already populated:
-   - Enter a `Graph name` to be displayed as the graph title on the portal **[yes?]**
+   - Enter a `Graph name` to be displayed as the graph title on the portal
    - Select the `Device` that this parameter will be assigned to e.g. `envirohub1000`.
    - Select the `Data source` of the parameter.
    - Enter the `Identifier`. This is the serial number of the parameter which can be obtained from the EnviroHub CM02 app.
