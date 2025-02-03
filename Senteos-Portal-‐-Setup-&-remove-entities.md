@@ -123,8 +123,9 @@ Setting up, assigning and removing entities on the Senteos Portal
 1. After logging in to the admin portal, select `Parameters` on the left.  This will show a list of existing parameters.
 2. Use the search bar at the top of the page to check if the parameter is already on the system.
 3. If necessary, add the new parameter by selecting `Add Parameter` in the top right. This will open a form.
-4. In the first section:
-   - In `Template`, select the relevant parameter e.g. `pH`. If the parameter required is not available, select `Misc. Analogue Input`.
+4. Under `Template`, select the relevant parameter. This will auto-populate the required fields. If the parameter required is not available, select `Misc. Analogue Input`.
+Au
+5. In the first section:
    - Enter a `Graph name` to be displayed as the graph title on the portal **[yes?]**
    - Select the `Device` that this parameter will be assigned to e.g. `envirohub1000`.
    - Select the `Data source` of the parameter.
