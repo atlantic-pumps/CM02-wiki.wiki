@@ -4,6 +4,7 @@
 * App cannot connect
 # Screen doesn't work. Lid sensor covered.
 # Bad 4G signal. Upgrade antennas.
+# Calibration. Only pH sensor can be calibrated. Others either work or don't
 
 # Senteos
 * Portal shows device is offline
