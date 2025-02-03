@@ -49,6 +49,7 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 [shows flow on screen? ]
 The Aqualabo turbidity sensor will be automatically detected and will start reading both turbidity and temperature. This will be displayed on the CM02 core board screen and in the app.\
 
+### Calibration
 No calibration is required.\
 [Diagram MAG 5000 terminals 24 V & 230V labelled] [Diagram CM02 flow card terminals labelled]
 
