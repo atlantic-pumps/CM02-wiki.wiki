@@ -21,14 +21,15 @@ This will connect a Siemens Magflow meter to the CM02. It counts pulses from the
 > Card must be inserted in correct orientation and location. See [____].\
 >Flow per pulse on the flowmeter must match the value used in the CM02.
 1. Feed the signal cable from flow meter through the appropriate gland in the CM02 enclosure.
-2. Select a flow card (labelled `FlowP-B`)
-3. Connect the wires from the flow meter sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+3. Connect the wires from the flow meter sensor into the terminals on the `FlowP-B` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 | Flow meter terminal | CM02 FlowP-B terminal|
 | :---: | :---: |
 | 57 | R |
 | 56 | S |
-| Earth/Ground | 0VDC in CM02 (negative of the power supply card) |
+| Earth | 0VDC on `CM02-PSU24` card |
+
+> Installing the earth into the 0VDC of the `CM02-PSU24` card is an undesirable method and will be resolved in a future update.
 
 5. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 6. Switch on the CM02.\
