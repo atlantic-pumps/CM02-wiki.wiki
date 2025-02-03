@@ -10,20 +10,28 @@
 ***
 ## Summary
 This will provide a 0V contact relay output for items such as generators, AC contactors etc.. It also provides one input for feedback, e.g. overload trip.\
-The switched output current is up to 2.0A 250V AC / 30V DC. The input can accept voltages of 3-30V DC and is high impedance pulled down. A low current 24V output is provided so that switches and 0V contacts can be connected between the two terminals.
+The maximum switched output is 2.0A 250V AC / 30V DC. The input can accept voltages of 3-30V DC and is high impedance pulled down. A low current 24V output is provided so that switches and 0V contacts can be connected between the two terminals.
+
+### Electrical specification
+* Input: 3 – 30V DC +/- 5%
+* Input sink current: up to 3mA
+* Output current: up to 2.0A
+* Both input terminals feature clamp diodes to limit damage when incorrectly connected.
 
 ## Wiring & setup instructions
 > [!WARNING]
 > Disconnect power from the CM02 before inserting cards.\
 > Card must be inserted in correct orientation and location. See [____].
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
-2. Select a turbidity card (labelled `---`)
+2. Select a turbidity card (labelled `CM02-SwitchOR`)
 3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
-| Wire colour | Terminal label|
+| Connections | `CM02-SwitchOR` Terminals |
 | :---: | :---:|
-| -- | -- |
-| -- | -- |
+| Positive | NO |
+| Negative | COM |
+| Feedback input | Return |
+|  | Source|
 
 4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
 5. Insert the --- card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
