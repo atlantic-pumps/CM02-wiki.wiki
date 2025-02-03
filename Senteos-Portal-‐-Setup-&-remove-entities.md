@@ -91,7 +91,6 @@ Setting up, assigning and removing entities on the Senteos Portal
    - Enter an optional `Display name` to be displayed instead of the system name [**yes?]
    - Select the `Site`
    - `System overview documents` such as PFDs can be uploaded if available.
-   - `Gateway ID` **[...?]**
 
 5. Under `Characteristics`:
    - Select the `Device type` as CM01 or CM02.
