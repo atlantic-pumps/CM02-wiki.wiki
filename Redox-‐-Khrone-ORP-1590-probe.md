@@ -21,8 +21,9 @@ This will connect a _Khrone ORP 1590_ probe to the CM02 and give the ORP reading
 
 | Wire colour | Terminal label|
 | :---: | :---:|
-| -- | -- |
-| -- | -- |
+| White | White |
+| Clear | Clr |
+| Green Yellow | Green Yellow|
 
 4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
 5. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
