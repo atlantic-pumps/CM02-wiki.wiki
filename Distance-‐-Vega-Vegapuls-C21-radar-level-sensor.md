@@ -22,8 +22,9 @@ This will connect a _Vega Vegapuls C21 radar level sensor_ to the CM02 and give 
 
 | Wire colour | `CM02-VegapulsC21` Terminals |
 | :---: | :---:|
-| -- | -- |
-| -- | -- |
+| Blue | Blue |
+| Brown | Brn |
+| Black | Blk |
 
 4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
 5. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
