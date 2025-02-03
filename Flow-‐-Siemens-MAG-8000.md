@@ -32,7 +32,8 @@ This will connect a Siemens Magflow meter to the CM02. It counts pulses from the
 
 5. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 6. Switch on the CM02. The CM02 will automatically detect the sensor is connected. [This will be confirmed...]
-[shows flow on screen? This will be displayed on the CM02 core board screen and in the app.]\
+[shows flow on screen? This will be displayed on the CM02 core board screen and in the app.]
+
 No calibration is required.\
 
 
