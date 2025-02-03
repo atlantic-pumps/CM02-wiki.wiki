@@ -27,7 +27,8 @@ This will connect a _Khrone ORP 1590_ probe to the CM02 and give the ORP reading
 
 4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
 5. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-6. Switch on the CM02.  The sensor will be automatically detected and will start reading -- -- . This will be displayed on the CM02 core board screen and in the app.
+6. Switch on the CM02.\
+The redox card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 ### Calibration
 No calibration is required.
