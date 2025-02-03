@@ -13,7 +13,7 @@ This card will connect a Phathom S40-SWW quadbeam turbidity sensor to the CM02 a
 Total suspended solids is also measured via turbidity. Lab analysis of a sample can determine the multiplier relationship between NTU and milligrams per litre (mg/l) for a specific application. This multiplier is then added onto the Senteos portal so that the readings measured in NTU are displayed in mg/l.
 
 > [!NOTE]
-> This sensor is dimensionally incompatible with the Envirohub Monitoring Unit (MU) range. Please use the Aqualabo Turbidity sensor for this application.
+> This sensor is dimensionally incompatible with the Envirohub Monitoring Unit (MU) range. Please use the [Aqualabo Turbidity sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Aqualabo-Sensor) for this application.
 
 ## Wiring & setup instructions
 > [!WARNING]
