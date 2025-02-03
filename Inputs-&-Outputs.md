@@ -1,6 +1,6 @@
 Each input and output connected to the CM02 requires an input/output card. In general, these are specific to the manufacturer and model of the component to minimise additional setup by the operator.
 
-There are 15 card slots for these cards on the core board. By default, the CM02 is supplied as either a Base Unit or a Standard Unit:
+There are 15 card slots for these cards on the core board. By default, the CM02 is supplied as either a Base Unit or a Standard Unit. The status screen & bluetooth connectivity are included within the core board.
 
 [core board functions]
 
