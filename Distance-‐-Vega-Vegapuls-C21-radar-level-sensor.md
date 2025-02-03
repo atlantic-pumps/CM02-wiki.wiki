@@ -30,6 +30,9 @@ This will connect a _Vega Vegapuls C21 radar level sensor_ to the CM02 and give 
 5. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 6. Switch on the CM02.  The sensor will be automatically detected and will start reading -- -- . This will be displayed on the CM02 core board screen and in the app.
 
+### Calibration
+No calibration is required.
+
 [Diagram showing card label]
 [Diagram showing wiring]
 [Image showing readings on screen & app]
