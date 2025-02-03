@@ -11,12 +11,12 @@
 ***
 ## Summary
 This card allows a 24V DC power supply to be connected to supply the CM02 and other connected cards with 24V DC and 3.3V DC.\
-Overcurrent protection is included and the card will shutoff in case of overload. The fuse will auto-reset once the overload condition is removed.
+Reverse voltage rectification is included. Overcurrent protection is also included so the card will shutoff in case of overload with an auto-reset once the overload condition is removed.
 
 ### Electrical specification
 * Input 24V DC +/- 5%
 * Onboard e-fuse limits current to 1.8A continuous, up to 7A for a maximum of 25ms. 
-* Output "24V" voltage is typically 0.4V to 0.9V lower than input voltage. This is because of the rectification which allows positive and negative supply to be connected either way around.
+* Output voltage is typically 0.4V - 0.9V lower than input voltage due to voltage loss through rectification.
 
 > [!NOTE]
 > A power supply card is required for the CM02 to function.
