@@ -22,10 +22,10 @@ The required dose rate is sent to the card, and the card outputs calculates the 
 
 [wiring pump]
 
-| Wire colour | `CM02-Dose85MP5` Terminals |
+| Connection | `CM02-Dose85MP5` Terminals |
 | :---: | :---:|
-| -- | -- |
-| -- | -- |
+| 0V pump relay 1 | 0V 1 |
+| 0V pump relay 2 | 0V 2 |
 
 4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
 5. Insert the --- card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
