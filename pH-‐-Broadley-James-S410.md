@@ -34,7 +34,7 @@ The pH sensor will be automatically detected and will start reading ---- . This 
 [Photo of core / sheath on coaxial cable]
 [Diagram CM02 pH card terminals labelled]
 
-## pH calibration
+## Calibration
 
 > [!NOTE]
 > An Android device with Bluetooth switched-on is required to carry out calibration.
