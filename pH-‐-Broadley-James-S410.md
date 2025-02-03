@@ -17,7 +17,7 @@ This will connect a Broadley James pH sensor to the CM02.
 > Card must be inserted in correct orientation and location. See [____].
 
 1. Feed the signal cable from the pH sensor through the appropriate gland in the CM02 enclosure.
-2. Select a pH card (labelled `---`)
+2. Select a pH card (labelled `CM02-PH1`)
 3. The pH sensor uses coaxial cable. Connect the core and sheath into the corresponding terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 | pH sensor wire | `CM02-PH1` terminals|
