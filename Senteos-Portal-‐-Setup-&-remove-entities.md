@@ -123,25 +123,28 @@ Setting up, assigning and removing entities on the Senteos Portal
 1. After logging in to the admin portal, select `Parameters` on the left.  This will show a list of existing parameters.
 2. Use the search bar at the top of the page to check if the parameter is already on the system.
 3. If necessary, add the new parameter by selecting `Add Parameter` in the top right. This will open a form.
-4. Under `Template`, select the relevant parameter. This will auto-populate the required fields. If the parameter required is not available, select `Misc. Analogue Input`.
-Au
-5. In the first section:
+4. Under `Template`, select the relevant parameter. This will auto-populate the required fields. If the parameter required is not available, select `Misc. Analogue Input`.\
+5. In the first section, for any fields not already populated:
    - Enter a `Graph name` to be displayed as the graph title on the portal **[yes?]**
    - Select the `Device` that this parameter will be assigned to e.g. `envirohub1000`.
    - Select the `Data source` of the parameter.
    - Enter the `Identifier`. This is the serial number of the parameter which can be obtained from the EnviroHub CM02 app.
+
+The following sections are optional.
+
 5. Under `Limits`:
-   -...
-   -...
+   - Set the soft limits, hard limits and `Target` to be shown on the portal. Warnings will be triggered when the parameter exceeds these bounds.
 6. Under `Y-axis modifiers`:
-   -...
-   -...
-7. Under `Miscellaneous':
-   -...
-   -...
-8. Under `Lamp states`:
-   -...
-   -...
+   - Add a y-axis offset and multiplier.
+      - To convert NTU to TSS,  a multiplier is included so that values measured & uploaded in NTU are converted to mg/litre. 
+      - To convert distance to tank depth, the offset is set to the distance when the tank is empty and the multiplier set to '-1'.
+7. Under `Miscellaneous`:
+   - Select `Show graph` to display the parameter on a graph.
+   - Select `Step chart` to change the line graph to plot discrete values instead of interpolating.
+   - Select `Show maximum`, `Show mininum` and `Show average` to display the maximum, minimum and average values over the time period displayed on the graph.
+   - Select `Show lamp` to display a lamp icon that illuminates in different colours dependent upon set conditions such as when a value is exceeded.
+8. If `Show lamp` has been selected, under `Lamp states`:
+   - Select `Add another lamp state` and input the condition and colour that the lamp should show when that condition is met.
 
 ### To remove a parameter
 1. After logging in to the admin portal, select `Parameters` on the left.  This will show a list of existing parameters.
