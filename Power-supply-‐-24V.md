@@ -10,18 +10,21 @@
 
 ***
 ## Summary
-This card allows a 24V DC power supply to be connected to the CM02.
-
+This card allows a 24V DC power supply to be connected to the CM02.\
 In most cases this will also work on 12V DC but please confirm this with Atlantic Pumps for your application.
-## Wiring & setup instructions
-> Disconnect power from the CM02 before inserting cards.
 
+> [!NOTE]
+> A power supply card is required for the CM02 to function.
+
+## Wiring & setup instructions
+> [!WARNING]
+> Disconnect power from the CM02 before inserting cards.\
 > Card must be inserted in correct orientation and location. See [____].
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
-2. Select a turbidity card (labelled `---`)
+2. Select a turbidity card (labelled `CM02-PSU24`)
 3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
-| Wire colour | Terminal label|
+| Wire colour | `CM02-PSU24` Terminals |
 | :---: | :---:|
 | -- | -- |
 | -- | -- |
