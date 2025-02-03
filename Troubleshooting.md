@@ -3,7 +3,7 @@
 * USB cannot connect
 * App cannot connect
 # Screen doesn't work. Lid sensor covered.
-
+# Bad 4G signal. Upgrade antennas.
 
 # Senteos
 * Portal shows device is offline
