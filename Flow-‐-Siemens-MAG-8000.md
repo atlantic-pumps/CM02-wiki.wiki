@@ -34,6 +34,7 @@ This will connect a Siemens Magflow meter to the CM02. It counts pulses from the
 6. Switch on the CM02. The CM02 will automatically detect the sensor is connected. [This will be confirmed...]
 [shows flow on screen? This will be displayed on the CM02 core board screen and in the app.]
 
+### Calibration
 No calibration is required.\
 
 
