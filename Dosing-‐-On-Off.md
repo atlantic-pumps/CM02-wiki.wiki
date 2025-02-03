@@ -4,24 +4,25 @@
 | **Component name** | Stenner 85MP5 or other fixed dose rate pump |
 | **Function** | Dosing pump on/off |
 | **Component image** | <img src="https://github.com/user-attachments/assets/c7507650-3f75-44e1-bbf1-e9507d154723" width=30%>
-| **CM02 card required** | `CM02-Dose85MP5`|
+| **CM02 card required** | `CM02-Dose85MP5` |
 | CM02 card image | <img src="https://github.com/user-attachments/assets/6d072903-6181-4891-b64c-1bc7a962c02b" width=30%> |
 
 ***
 ## Summary
-This provides two 0V outputs for controlling solid state relays which in turn control Stenner 85MP5 pumps. The required dose rate is sent to the card, and the card outputs calculates the required duty cycle for each three minute period to achieve the desired dose rate.
+This provides two 0V outputs for controlling solid state relays which in turn control Stenner 85MP5 pumps. The relays should be wired with positive permanently applied.\
+The required dose rate is sent to the card, and the card outputs calculates the required duty cycle for each three minute period to achieve the desired dose rate.
 
 ## Wiring & setup instructions
 > [!WARNING] 
 > Disconnect power from the CM02 before inserting cards.\
 > Card must be inserted in correct orientation and location. See [____].
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
-2. Select a turbidity card (labelled `---`)
+2. Select a turbidity card (labelled `CM02-Dose85MP5`)
 3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 [wiring pump]
 
-| Wire colour | Terminal label|
+| Wire colour | `CM02-Dose85MP5` Terminals |
 | :---: | :---:|
 | -- | -- |
 | -- | -- |
