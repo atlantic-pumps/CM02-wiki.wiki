@@ -62,7 +62,7 @@ Note: Total Suspended Solids is measured via Turbidity. Lab analysis of a sample
 | :---: | :---: |
 | Power supply | [24V supply](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V) |
 | Connectivity | [4G module](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G) |
-| Control touchscreen | [PanelPilot touchscreen]() |
+| Control touchscreen | [PanelPilot touchscreen](https://github.com/atlantic-pumps/CM02-wiki/wiki/PanelPilot-Touchscreen-SGD70%E2%80%90A) |
 
 > [!NOTE]
 > 24V power supply card may function with 12V in most cases. Please contact Atlantic Pumps to confirm for your specific application.
