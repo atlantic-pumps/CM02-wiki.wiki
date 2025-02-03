@@ -37,4 +37,7 @@ This will connect an Aqualabo turbidity sensor to the CM02 and give a reading in
 ### Cable extension
 The cable supplied with the Aqualabo turbidity sensor may not be long enough for the application and the cable recommended for any extension is EN50575. This will contain wire colour identification that matches the colours used in the sensor cable. This is preferable over H07 cable to avoid confusion with non-matching colours.
 
+### Calibration
+No calibration is required.
+
 [Image showing turbidity readings on screen & app]
