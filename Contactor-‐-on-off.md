@@ -3,13 +3,14 @@
 | ---: | --- |
 | **Component name** | Generic actuator e.g. pump|
 | **Function** | Actuator on/off |
-| **Component image** | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%>
+| **Component image** | NA
 | **CM02 card required** | `CM02-SwitchOR`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/d29e3945-fdf0-4cee-8ed1-017ffbf1d60a" width=30%> |
 
 ***
 ## Summary
-This will provide a relay 0V contact.
+This will provide a 0V contact relay output for items such as generators, AC contactors etc.. It also provides one input for feedback, e.g. overload trip.\
+The switched output current is up to 2.0A 250V AC / 30V DC. The input can accept voltages of 3-30V DC and is high impedance pulled down. A low current 24V output is provided so that switches and 0V contacts can be connected between the two terminals.
 
 ## Wiring & setup instructions
 > [!WARNING]
