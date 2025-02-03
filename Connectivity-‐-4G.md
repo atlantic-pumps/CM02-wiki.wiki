@@ -3,31 +3,30 @@
 | ---: | --- |
 | **Component name** | 4G Module |
 | **Function** | 4G Network connection |
-| **Component image** | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%>
+| **Component image** | <img src="https://github.com/user-attachments/assets/362873f3-01e9-4537-882d-90c509e583a9" width=10%>
 | **CM02 card required** | `CM02-4G-Module`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/16edd02a-2861-406b-a998-ee2d5a0e459c" width=30%> |
 
 ***
 ## Summary
-This will provide a 4G network connection to the CM02 so that data can be transmitted to and received from the Senteos online portal.
-
+This will provide a 4G network connection for the CM02 so that data can be transmitted to and received from the Senteos online portal.\
 This requires a SIM card with a minimum monthly data limit of 500MB.
+
+### Electrical specification
+* EM radiation details please see FCC ID 2AJYU-8PYA007
+
 ## Wiring & setup instructions
 > [!WARNING] 
 > Disconnect power from the CM02 before inserting cards. \
-> Card must be inserted in correct orientation and location. See [____].
-1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
-2. Select a turbidity card (labelled `---`)
-3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+> Antennas must be connected to the card before powering on.\
+> Card must be inserted in **slot 12** with the USB slot towards the bottom of the enclosure. See [____].
 
-| Wire colour | Terminal label|
-| :---: | :---:|
-| -- | -- |
-| -- | -- |
-
-4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
-5. Insert the --- card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-6. Switch on the CM02.  The  sensor will be automatically detected and will start reading -- -- . This will be displayed on the CM02 core board screen and in the app.
+The 4G card is supplied as two PCBs: the base includes a SIM card slot and the upper comes with two PCB antennas.
+1. Stack the two PCBs if not already connected. The orientation must be correct - edges of the PCB cards should align.
+2. Insert a SIM card into the `CM02-4G-Module` card.
+3. Insert the card into slot 12 on the board. This slot allocation is required to allow clearance for the double stacked PCB.
+4. Reroute other cables through other glands if necessary to maintain distance between them and the 4G antenna to prevent interference. 
+5. Switch on the CM02.  The  sensor will be automatically detected and will start reading -- -- . This will be displayed on the CM02 core board screen and in the app.
 
 [Diagram showing card label]
 [Diagram showing wiring]
