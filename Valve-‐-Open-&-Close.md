@@ -10,22 +10,35 @@
 
 ***
 ## Summary
-This will connect an Aqualabo turbidity sensor to the CM02 and give a reading in NTU.
+This will connect a wide range of 24VDC actuated valves to be controlled by the CM02.\
+
+### Electrical specification
+* Up to 24VDC 1.5A can be supplied via this card.
+* A separate 24VDC supply is required direct to this card.
 
 ## Wiring & setup instructions
 > [!WARNING]
 > Disconnect power from the CM02 before inserting cards.\
 > Card must be inserted in correct orientation and location. See [____].
-1. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure.
-2. Select a turbidity card (labelled `Turbidity`)
-3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+1. Feed the cable from the valve through the appropriate gland in the CM02 enclosure.
+2. Connect the wires from the valve into the terminals on the `CM02-Valve24DC` card. Use a small flathead screwdriver to depress the orange tab on each terminal as the wires are inserted.\
 
-| Wire colour | `Turbidity` Terminals|
+
+> [!NOTE]
+> This card is compatible with a wide range of valves, each requiring different supplies & signals to actuate.Refer to the valve datasheet for wiring requirements. \ 
+24VDC supply to the valve may or may not be required. NO/NC connections to trigger the actuation may need to be positive or negative supply.
+
+
+| Connection | `CM02-Valve24DC` Terminals |
 | :---: | :---:|
-| Black | Black |
-| White | White |
-| Green | Green |
-| Red | Red |
+| +24VDC supply |  +in 24VDC supply |
+| 0VDC |  -in 24VDC supply |
+| +V | + |
+| 0V | - |
+| `Open` or `Close` | NO |
+| `Open` or `Close` | NC |
+| 'Fully Open` | FO |
+| `Fully Closed` | FC |
 
 4. Cut off all other unused wire colours and insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
 5. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
