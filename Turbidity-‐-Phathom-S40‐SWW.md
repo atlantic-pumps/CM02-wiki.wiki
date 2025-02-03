@@ -23,12 +23,14 @@ Total suspended solids is also measured via turbidity. Lab analysis of a sample 
 2. Select a turbidity card (labelled `CM02-Phathom`)
 3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
-| Wire colour | Terminal label|
+| Wire colour | `CM02-Phathom` Terminal label|
 | :---: | :---:|
-| -- | -- |
-| -- | -- |
+| Blue | Blue |
+| Green | Green |
+| Yellow | Yellow |
+| Black | Black |
 
-4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
+4. Cut off all other coloured wires that are unused and ensure they cannot cause shorting.
 5. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 6. Switch on the CM02.  The Phathom turbidity sensor will be automatically detected and will start reading -- --. This will be displayed on the CM02 core board screen and in the app.
 [Will it?}
