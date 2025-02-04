@@ -33,7 +33,66 @@ If you are having trouble logging in, please contact your company's system admin
 # How to use the portal
 ## Dashboard display
 [Labelled view of dashboard]
-Each site that a user has access to is listed on the main dashboard. The location of each site is shown on the map. Headline live values of readings are shown.
+The dashboard is the homepage of the Senteos portal. All devices that a user is authorised to view are listed here alongside a summary of their status, the site they are assigned to and live, water quality parameters. Select a device to view all data associated with it.
+
+Sidebar\
+1. Dashboard homepage
+2. Sites
+3. Devices
+4. Admin portal
+5. User profile settings
+
+Dashboard\
+1. Device locations
+2. Devices summary
+3. Device list
+4. Search bar
+5. Device status - online/offline. A device is considered offline if data has not been received for over 5 minutes.
+6. System name
+7. Device site
+8. Live flow parameters
+9. Customise list view
+
+The device page displays each parameter monitored by that device such as pH, dissolved oxygen or total flow.
+
+The time period for which data is displayed can be selected using the shortcuts for `Last Week`, `Last Month` or `Last Year` or specified via the calendar view. To select a one day view, select the same date twice.
+
+For a parameter with a set target and limits, these are shown on the graph. The blue line is the target, the yellow line is the soft limit and the red line is the hard limit. Notifications will be triggered when the parameter exceeds the bounds of these limits.
+
+Each parameter view can be formatted in the admin portal to modify the data that is shown such as lamps, maximum/minimum and graphs.
+
+Use the `Export Report` and `Export CSV` button to export data from the device. The date range of the data exported will match that currently shown in on the device page.
+[Labelled view of device page]
+
+Device page\
+1. Device name
+2. System name
+3. Site
+4. Export report
+5. Export csv
+6. Device status - online / offline
+7. Device location
+8. Device data
+9. Parameter data. Hard limits are shown in red, soft limits are shown in yellow. The target value is shown in blue.
+10. Modify date range displayed
+11. Customise parameter data view
+
+
+### Site page
+The `Sites` tab in the sidebar allows a site to be selected to view all info about all devices on that site on a single page.
+
+Site page\
+1. Device name
+2. System name
+3. Site
+4. Export report
+5. Export csv
+6. Device status - online / offline
+7. Device location
+8. Device data
+9. Parameter data. Hard limits are shown in red, soft limits are shown in yellow. The target value is shown in blue.
+10. Modify date range displayed
+11. Customise parameter data view
 ### 
 
 ## Site display
