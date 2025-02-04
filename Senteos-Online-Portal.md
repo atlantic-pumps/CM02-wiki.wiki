@@ -36,11 +36,11 @@ If you are having trouble logging in, please contact your company's system admin
 The dashboard is the homepage of the Senteos portal. All devices that a user is authorised to view are listed here alongside a summary of their status, the site they are assigned to and live, water quality parameters. Select a device to view all data associated with it.
 
 Sidebar\
-1. Dashboard homepage
-2. Sites
-3. Devices
-4. Admin portal
-5. User profile settings
+1. Dashboard homepage. A summary with a list of all devices
+2. Sites. List of all sites
+3. Devices. List of all devices
+4. Admin portal. 
+5. User profile settings. Update username, phone number and password.
 
 Dashboard\
 1. Device locations
@@ -49,7 +49,7 @@ Dashboard\
 4. Search bar
 5. Device status - online/offline. A device is considered offline if data has not been received for over 5 minutes.
 6. System name
-7. Device site
+7. Device site name
 8. Live flow parameters
 9. Customise list view
 
@@ -67,7 +67,7 @@ Use the `Export Report` and `Export CSV` button to export data from the device. 
 Device page\
 1. Device name
 2. System name
-3. Site
+3. Site name
 4. Export report
 5. Export csv
 6. Device status - online / offline
@@ -79,18 +79,15 @@ Device page\
 
 
 ### Site page
-The `Sites` tab in the sidebar allows a site to be selected to view all info about all devices on that site on a single page.
+The `Sites` tab in the sidebar allows a site to be selected to view all data from a site on a single page. This allows a simple overview of water quality at all monitoring points on the site.
+
+Data is displayed similarly to the device page. Data from multiple devices is collected together by parameter.
 
 Site page\
-1. Device name
-2. System name
-3. Site
-4. Export report
-5. Export csv
-6. Device status - online / offline
-7. Device location
-8. Device data
-9. Parameter data. Hard limits are shown in red, soft limits are shown in yellow. The target value is shown in blue.
+1. Site name
+2. Site location
+3. Site data
+4. Parameter data. 
 10. Modify date range displayed
 11. Customise parameter data view
 ### 
