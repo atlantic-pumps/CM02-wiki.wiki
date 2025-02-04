@@ -37,8 +37,16 @@ The dashboard is the homepage of the Senteos portal. All devices that a user is 
 ![Senteos_homepage_labelled_med](https://github.com/user-attachments/assets/04b49a53-7bd7-40cc-97f5-80baf71a27d0)
 
 |Label|Feature||Label|Feature|
-|---|---|---|---|---|
-|1.|Dashboard homepage.||2.|Dashboard homepage.|
+|:---:|---|---|:---:|---|
+|1.|Dashboard tab||9.|Search bar|
+|2.|Sites tab||10.|Device status|
+|3.|Devices tab||11.|Device name|
+|4.|Admin portal||12.|System name|
+|5.|User profile settings||13.|Site name|
+|6.|Devices summary||14.|Live flow parameters|
+|7.|Device locations||15.|Customise list view|
+|8.|Device list||||
+
 
 Sidebar\
 1. Dashboard homepage. A summary with a list of all devices
@@ -48,15 +56,15 @@ Sidebar\
 5. User profile settings. Update username, phone number and password.
 
 Dashboard\
-1. Device locations
-2. Devices summary
-3. Device list
-4. Search bar
-5. Device status - online/offline. A device is considered offline if data has not been received for over 5 minutes.
-6. System name
+1. 
+2. 
+3. 
+4. 
+5.  - online/offline. A device is considered offline if data has not been received for over 5 minutes.
+6. 
 7. Device site name
-8. Live flow parameters
-9. Customise list view
+8. 
+9. 
 
 The device page displays each parameter monitored by that device such as pH, dissolved oxygen or total flow.
 
