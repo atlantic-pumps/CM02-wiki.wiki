@@ -42,6 +42,7 @@ The device page displays all data related to a specific device. Each parameter m
 * The data shown alongside each graph such as lamps and maximum/minimums can be modified by the admin user in the settings for that parameter in the admin portal.
 * The time period for which data is displayed can be modified by selecting the shortcuts for `Last Week`, `Last Month` or `Last Year`, or by selecting dates in the calendar view. To select a viewing period of one day, select the same date twice.
 * Use the `Export Report` and `Export CSV` button to export data for download. The date range of the data exported will match that currently set for the displayed data.
+* The device status indicates whether the device is online. Any device that has not reported data for over **[5 minutes]** is marked as offline.
 
 ![Senteos_devicepage_labelled_med](https://github.com/user-attachments/assets/9b8731bf-3b5e-4393-9171-f57bb9bc9ddf)
 
