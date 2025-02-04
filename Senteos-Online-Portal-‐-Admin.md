@@ -1,5 +1,5 @@
 An admin user of the Senteos Online Portal has access rights to the management of the portal for their company. This user type is able to add, remove 
-and manage companies, sites, devices and users. They can change some settings such as configuring button controls for pump dose rates and resetting cumulative flowrates to zero.
+and manage companies, sites, devices and users as well as modify other settings such as configuring action buttons.
 
 ## User types
 | Stakeholders | Description | Assigned to |
