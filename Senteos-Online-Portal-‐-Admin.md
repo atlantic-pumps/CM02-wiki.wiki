@@ -2,7 +2,14 @@ An admin user of the Senteos Online Portal has access rights to the management o
 and manage companies, sites, devices and users as well as modify other settings such as configuring action buttons.
 
 ## User types
-| Stakeholders | Description | Assigned to |
+The following user types are available within the Senteos portal:
+
+<img width=50% src="https://github.com/user-attachments/assets/eada4759-aebc-4484-b155-8571ed653b1d">
+
+<br> <br>
+
+
+| User type | Description | Assigned to |
 | --- | --- | --- |
 | Companies | E.g Tarmac | NA |
 | Sites | E.g. Tarmac Tunstead | Assigned to a company |
@@ -13,10 +20,6 @@ and manage companies, sites, devices and users as well as modify other settings 
 | Actions (CM02 only) | Configurable switches and inputs e.g. to change dose rates | Assigned to a device |
 ||||
 | Admin | System administrator for management of sites & users on the portal | Assigned to a company |
-
-<br>
-<img width=50% src="https://github.com/user-attachments/assets/eada4759-aebc-4484-b155-8571ed653b1d">
-
 
 ## Log in as an admin
 1. Go to https://api.senteosengine.com/admin/login
