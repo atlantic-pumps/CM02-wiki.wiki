@@ -55,10 +55,8 @@ The device page displays all data related to a specific device. Each parameter m
 |5.|Export csv||11.|Customise parameter data view|
 |6.|Device status|||
 
-## Site display
-The `Sites` tab in the sidebar allows a site to be selected to view all data from a site on a single page. This allows a simple overview of water quality at all monitoring points on the site.
-
-Data is displayed similarly to the device page. Data from multiple devices is collected together by parameter.
+## Site page
+The sites page is found via the `Sites` tab in the left sidebar. Selecting a site from the list will display all data from that site on a single page. This allows a simple and quick overview of all monitoring points on the site, with data from multiple devices collected together by parameter.
 
 ![Senteos_sitepage_labelled_med](https://github.com/user-attachments/assets/73c2a05d-6d43-4474-874f-89f6728677fc)
 
