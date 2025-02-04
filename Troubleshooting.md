@@ -23,6 +23,6 @@ Actions buttons are shown at the top of a device page (if any have been configur
 ### Editing an action
 All entities - companies, sites, users, devices, parameters & actions - can be edited in the admin portal by the admin user.
 ### Create custom action
-Instructions on range of standard actions are available [here]().
+Instructions on range of standard actions are available [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Online-Portal-%E2%80%90-Admin#how-to).
 
 If you have requirement for an action that is not listed here, please contact Atlantic Pumps.
