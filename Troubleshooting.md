@@ -9,10 +9,20 @@
 # Senteos
 * Portal shows device is offline
 * Data not uploading / incorrect
-* Blank home screen (user not added to site)
-* Cannot login
+### User dashboard is blank
+When a user logs in for the first time, their dashboard view will be blank until they are assigned to a site.
+> At this stage, a user cannot be assigned to a site before they have logged in.
+### Cannot add a user to a site
+A user cannot be added to a site until they have logged into the Senteos portal for the first time.
+### Cannot login
+Please contact your company administrator or Atlantic Pumps.
 * Device location / info incorrect
 * Data query: pH spikes, out of limits, water measured turbid when clear
-* Action is greyed out
-* how to edit an action
-* Create custom action
+### Action button is greyed out
+Actions buttons are shown at the top of a device page (if any have been configured for that device). Only users assigned to the action in the admin portal are able to trigger the action. Action buttons will appear greyed out for unauthorised users.
+### Editing an action
+All entities - companies, sites, users, devices, parameters & actions - can be edited in the admin portal by the admin user.
+### Create custom action
+Instructions on range of standard actions are available [here]().
+
+If you have requirement for an action that is not listed here, please contact Atlantic Pumps.
