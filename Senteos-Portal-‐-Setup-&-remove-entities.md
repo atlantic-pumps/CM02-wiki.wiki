@@ -69,7 +69,6 @@ Setting up, assigning and removing entities on the Senteos Portal. All entities 
 > [!NOTE]
 > A user must login before they can be assigned to a site. When a user first logs in, the portal will be blank until they have been assigned to a site.\
 > Users are assigned to sites in the `Add Site` / `Modify Site` pages not the `Add User` / `Modify User` pages
-### To add a user to a site
 ### To remove a user
 > [!WARNING]
 > Once a user has been deleted, the email address associated with the account cannot be used again in future.\
