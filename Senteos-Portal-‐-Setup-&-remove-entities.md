@@ -1,4 +1,4 @@
-Setting up, assigning and removing entities on the Senteos Portal
+Setting up, assigning and removing entities on the Senteos Portal. All entities can be edited after creation.
 
 [Setup & remove **companies**](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-%E2%80%90-Setup-&-remove-entities#setup--remove-companies)
 
