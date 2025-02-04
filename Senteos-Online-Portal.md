@@ -66,33 +66,22 @@ The device page displays all data related to a specific device. Each parameter m
 |5.|Export csv||11.|Customise parameter data view|
 |6.|Device status|||
 
-
-Device page\
-1. Device name
-2. System name
-3. Site name
-4. Export report
-5. Export csv
-6. Device status - online / offline
-7. Device location
-8. Device data
-9. Parameter data. Hard limits are shown in red, soft limits are shown in yellow. The target value is shown in blue.
-10. Modify date range displayed
-11. Customise parameter data view
-
-
 ### Site page
 The `Sites` tab in the sidebar allows a site to be selected to view all data from a site on a single page. This allows a simple overview of water quality at all monitoring points on the site.
 
 Data is displayed similarly to the device page. Data from multiple devices is collected together by parameter.
 
-Site page\
-1. Site name
-2. Site location
-3. Site data
-4. Parameter data. 
-10. Modify date range displayed
-11. Customise parameter data view
+![Senteos_sitepage_labelled_med](https://github.com/user-attachments/assets/73c2a05d-6d43-4474-874f-89f6728677fc)
+
+|Label|Feature|
+|:---:|---|
+|1.|Site name|
+|2.|Site location|
+|3.|Site data|
+|4.|Parameter data|
+|5.|Modify date range|
+|6.|Customise parameter view|
+
 ### 
 
 ## Site display
