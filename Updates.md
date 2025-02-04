@@ -45,7 +45,11 @@ To update the bootloaders as well as the firmware, an Atmel-ICE is required.
 6. Check that the version displayed on the CM02 screen (or on the app) is the correct version and then switch off the device once more to reinsert the cards.
 7. Reinsert all cards and power the device back up.  The update is now complete.
 
-[diagram SD card location on core board][diagram firmware screen]
+<p align="center">
+<img src="https://github.com/user-attachments/assets/21f6c9fb-a36d-4426-9a8b-b95963f8118f" width=50%>
+</p>
+
+[diagram firmware screen]
 
 ### Firmware update via Atmel-ICE
 1. Remove all cards from the CM02 apart from the power supply card.
@@ -58,6 +62,8 @@ To update the bootloaders as well as the firmware, an Atmel-ICE is required.
 9. Check that the firmware version displayed on the CM02 screen or in the app is now as expected. Then switch off the device once more to reinsert the cards.
 10. Reinsert all cards and switch on the device.  The update is now complete.
 
-![10pin_labelled_med](https://github.com/user-attachments/assets/f95511e0-67a2-408d-b4b8-56058116cb05)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f95511e0-67a2-408d-b4b8-56058116cb05" width=50%>
+</p>
 
 [diagram firmware screen]
