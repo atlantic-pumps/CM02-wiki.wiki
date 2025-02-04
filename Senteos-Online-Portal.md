@@ -16,6 +16,8 @@ If you are having trouble logging in, please see the [troubleshooting guide](htt
 ![Senteos login](https://github.com/user-attachments/assets/071de42b-199f-490a-9367-9a67338916fe)
 
 
+***
+
 # How to use the portal
 ## Dashboard display
 The dashboard is the homepage of the Senteos portal. All devices that a user is authorised to view are listed here alongside a summary of their status, the site they are assigned to and live, water quality parameters. Select a device to view all data associated with it.
