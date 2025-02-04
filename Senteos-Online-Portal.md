@@ -42,18 +42,18 @@ The device page displays all data related to a specific device. Each parameter m
 * The data shown alongside each graph such as lamps and maximum/minimums can be modified by the admin user in the settings for that parameter in the admin portal.
 * The time period for which data is displayed can be modified by selecting the shortcuts for `Last Week`, `Last Month` or `Last Year`, or by selecting dates in the calendar view. To select a viewing period of one day, select the same date twice.
 * Use the `Export Report` and `Export CSV` button to export data for download. The date range of the data exported will match that currently set for the displayed data.
-* The device status indicates whether the device is online. Any device that has not reported data for over **[5 minutes]** is marked as offline.
+* The device status indicates whether the device is online. An online device will upload data to the portal every 60 seconds. Any device that has not reported data for over **[5 minutes]** is marked as offline.
 
-![Senteos_devicepage_labelled_med](https://github.com/user-attachments/assets/9b8731bf-3b5e-4393-9171-f57bb9bc9ddf)
+![Senteos_devicepage_labelled_med](https://github.com/user-attachments/assets/799c8f5f-f14d-4fd2-8432-475e28de9516)
 
 |Label|Feature||Label|Feature|
 |:---:|---|---|:---:|---|
-|1.|Device name||7.|Device location|
-|2.|System name||8.|Device data|
-|3.|Site name||9.|Parameter data|
-|4.|Export report||10.|Modify date range|
-|5.|Export csv||11.|Customise parameter data view|
-|6.|Device status|||
+|1.|Device name||7.|Action buttons|
+|2.|System name||8.|Device location|
+|3.|Site name||9.|Device data|
+|4.|Export report||10.|Parameter data|
+|5.|Export csv||11.|Modify date range|
+|6.|Device status||12.|Customise parameter data view|
 
 ## Site page
 The sites page is found via the `Sites` tab in the left sidebar. Selecting a site from the list will display all data from that site on a single page. This allows a simple and quick overview of all monitoring points on the site, with data from multiple devices collected together by parameter.
