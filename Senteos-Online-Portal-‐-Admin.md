@@ -1,6 +1,23 @@
 An admin user of the Senteos Online Portal has access rights to the management of the portal for their company. This user type is able to add, remove 
 and manage companies, sites, devices and users. They can change some settings such as configuring button controls for pump dose rates and resetting cumulative flowrates to zero.
 
+## User types
+| Stakeholders | Description | Assigned to |
+| --- | --- | --- |
+| Companies | E.g Tarmac | NA |
+| Sites | E.g. Tarmac Tunstead | Assigned to a company |
+| Users (manager) | Can view data from several sites | Assigned to several sites |
+| Users (standard) | Can view data from a single site | Assigned to a single site | 
+| Devices | PLC monitors such as CM01 and CM02 | Assigned to a site |
+| Parameters | Measured variables such as pH | Assigned to a device |
+| Actions (CM02 only) | Configurable switches and inputs e.g. to change dose rates | Assigned to a device |
+||||
+| Admin | System administrator for management of sites & users on the portal | Assigned to a company |
+
+<br>
+<img width=50% src="https://github.com/user-attachments/assets/eada4759-aebc-4484-b155-8571ed653b1d">
+
+
 ## Log in as an admin
 1. Go to https://api.senteosengine.com/admin/login
 2. Enter your username and password. This is the same as your Senteos portal login.
