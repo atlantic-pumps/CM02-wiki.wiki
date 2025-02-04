@@ -48,18 +48,13 @@ The dashboard is the homepage of the Senteos portal. All devices that a user is 
 |8.|Device list||||
 
 ## Device page
+The device page displays all data related to a specific device. Each parameter monitored by the device is displayed as data values or as a graph over a user-selected time period, along with any target values or limits set by the admin user. Live and historical data can be reviewed and exported for download.
 
+* Targets and limits are plotted as dashed lines on graphs: blue represents the target, yellow represents a soft limit and red represents a hard limit. Notifications will be triggered when the parameter exceeds the bounds of these limits.
+* The data shown alongside each graph such as lamps and maximum/minimums can be modified by the admin user in the settings for that parameter in the admin portal.
+* The time period for which data is displayed can be modified by selecting the shortcuts for `Last Week`, `Last Month` or `Last Year`, or by selecting dates in the calendar view. To select a viewing period of one day, select the same date twice.
+* Use the `Export Report` and `Export CSV` button to export data for download. The date range of the data exported will match that currently set for the displayed data.
 
-The device page displays each parameter monitored by that device such as pH, dissolved oxygen or total flow.
-
-The time period for which data is displayed can be selected using the shortcuts for `Last Week`, `Last Month` or `Last Year` or specified via the calendar view. To select a one day view, select the same date twice.
-
-For a parameter with a set target and limits, these are shown on the graph. The blue line is the target, the yellow line is the soft limit and the red line is the hard limit. Notifications will be triggered when the parameter exceeds the bounds of these limits.
-
-Each parameter view can be formatted in the admin portal to modify the data that is shown such as lamps, maximum/minimum and graphs.
-
-Use the `Export Report` and `Export CSV` button to export data from the device. The date range of the data exported will match that currently shown in on the device page.
-[Labelled view of device page]
 ![Senteos_devicepage_labelled_med](https://github.com/user-attachments/assets/9b8731bf-3b5e-4393-9171-f57bb9bc9ddf)
 
 |Label|Feature||Label|Feature|
