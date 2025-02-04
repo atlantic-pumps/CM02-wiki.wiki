@@ -15,3 +15,4 @@
 * Data query: pH spikes, out of limits, water measured turbid when clear
 * Action is greyed out
 * how to edit an action
+* Create custom action
