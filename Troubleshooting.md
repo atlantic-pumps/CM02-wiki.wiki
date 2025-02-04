@@ -6,7 +6,7 @@ A list of common queries is provided below. If you are unable to your issue in t
 [App cannot connect]()\
 [Core board screen doesn't work]()\
 [Poor signal]()\
-[Sensor is not calibrated]()
+[Sensor is not calibrated]()\
 
 ### Cannot detect inputs / outputs
 ### USB cannot connect
@@ -22,15 +22,15 @@ All other sensor types used are factory-calibrated and do not require recalibrat
 [Check if sensor broken...]
 
 # Senteos
-[Portal shows device is offline]()
-[Data not uploading / incorrect]()
-[User dashboard is blank]()
-[Cannot add a user to a site]()
-[Cannot login]()
-[Device location / info incorrect]()
-[Data measured is incorrect]()
-[Action button is greyed out]()
-[Editing an action]()
+[Portal shows device is offline]()\
+[Data not uploading / incorrect]()\
+[User dashboard is blank]()\
+[Cannot add a user to a site]()\
+[Cannot login]()\
+[Device location / info incorrect]()\
+[Data measured is incorrect]()\
+[Action button is greyed out]()\
+[Editing an action]()\
 [Create custom action]()
 
 ### Portal shows device is offline
