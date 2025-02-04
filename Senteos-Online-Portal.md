@@ -10,8 +10,11 @@ New to CM02, the portal also allows the remote actuation of systems components s
 ## How to log in
 1. Go to https://senteosengine.com/
 2. Enter your username and password.
+If you are having trouble logging in, please see troubleshooting guides contact your company's system administrator or Atlantic Pumps.
 
-If you are having trouble logging in, please contact your company's system administrator or Atlantic Pumps.
+
+![Senteos login](https://github.com/user-attachments/assets/071de42b-199f-490a-9367-9a67338916fe)
+
 
 # How to use the portal
 ## Dashboard display
