@@ -1,17 +1,23 @@
+Regular updates are released to the hardware and firmware of the CM02 and the software of the Senteos portal.
+
+The process to update firmware on the CM02 must be initiated by the user and is found below. Please contact Atlantic Pumps with enquiries regarding hardware upgrades. The Senteos will update automatically for all users.
 >[!NOTE]
 > The Updates Log can be found [here](https://github.com/user-attachments/assets/16edd02a-2861-406b-a998-ee2d5a0e459c)
 
-[Intro. What are updates released for? Who does the updates? How often? How notified?]
+## Firmware updates
+The recommended method to update the firmware on the CM02 core board is via the Envirohub Installer app. This can be completed without opening the enclosure of the CM02.
 
-## Updating firmware on the core board
-There are three methods of updating the firmware on CM02 main (Core) boards:
-1. [Via the app](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updating-firmware#via-the-app) - this is the standard method.
-2. [Via SD card](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updating-firmware#via-sd-card) - for instance if the CM02 does not have a 4G card, or does not have a working SIM card.
-3. [Using an Atmel-ICE](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updating-firmware#atmel-ice) - in addition to a normal update, this also updates both bootloaders used by the CM02.
+For instances where this is not possible, such as the CM02 does not have a 4G card or working SIM card, firmware can also be updated via SD card.
 
-### Via the app
+To update the bootloaders as well as the firmware, an Atmel-ICE is required.
+
+1. [Firmware update via the app](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updating-firmware#firmware-update-via-the-app)
+2. [Firmware update via the SD card](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updating-firmware#firmware-update-via-sd-card)
+3. [Firmware update via the Atmel-ICE](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updating-firmware#firmware-update-via-atmel-ice)
+
+### Firmware update via the app
 >[!NOTE]
-> This method can only be carried out using an Android device with Bluetooth.
+> This method requires an Android device with Bluetooth.
 1. Download and install the `Envirohub Installer` app from the Google PlayStore.
 2. Open the app. It will ask for location permissions which are necessary to obtain Bluetooth permissions.  Location data is not tracked or recorded.
 3. Check the CM02 to be updated has a 4G card inserted and wait until the CM02 has been powered up for at least 1 minute before continuing.
@@ -29,7 +35,8 @@ There are three methods of updating the firmware on CM02 main (Core) boards:
 
 [diagram app screens][diagram firmware screen]
 
-### Via SD card
+### Firmware update via SD card
+
 1. Request the firmware file from Atlantic Pumps. Email design@atlantic-pumps.com
 2. Switch off the CM02, slide the metal SD card cover to the right and remove the SD card.
 3. Insert the SD card into a computer and move the firmware file onto it.  The firmware file must be named `CORE.bin`.
@@ -40,7 +47,7 @@ There are three methods of updating the firmware on CM02 main (Core) boards:
 
 [diagram SD card location on core board][diagram firmware screen]
 
-### Atmel-ICE
+### Firmware update via Atmel-ICE
 1. Remove all cards from the CM02 apart from the power supply card.
 2. Connect the `SAM` port on the Atmel-ICE to the 10 pin header on the CM02 core board (to the right of the USB connector).
 3. Connect the Atmel-ICE to your computer using a micro USB-B lead which is capable of transferring data (not a charging only lead).
