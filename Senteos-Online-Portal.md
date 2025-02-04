@@ -47,7 +47,7 @@ The dashboard is the homepage of the Senteos portal. All devices that a user is 
 |7.|Device locations||15.|Customise list view|
 |8.|Device list||||
 
-## Device page
+## Device display
 The device page displays all data related to a specific device. Each parameter monitored by the device is displayed as data values or as a graph over a user-selected time period, along with any target values or limits set by the admin user. Live and historical data can be reviewed and exported for download.
 
 * Targets and limits are plotted as dashed lines on graphs: blue represents the target, yellow represents a soft limit and red represents a hard limit. Notifications will be triggered when the parameter exceeds the bounds of these limits.
@@ -66,7 +66,7 @@ The device page displays all data related to a specific device. Each parameter m
 |5.|Export csv||11.|Customise parameter data view|
 |6.|Device status|||
 
-### Site page
+### Site display
 The `Sites` tab in the sidebar allows a site to be selected to view all data from a site on a single page. This allows a simple overview of water quality at all monitoring points on the site.
 
 Data is displayed similarly to the device page. Data from multiple devices is collected together by parameter.
@@ -81,14 +81,3 @@ Data is displayed similarly to the device page. Data from multiple devices is co
 |4.|Parameter data|
 |5.|Modify date range|
 |6.|Customise parameter view|
-
-### 
-
-## Site display
-[Labelled view of site]
-###
-
-[Open a site]
-[What is displayed]
-[What the user can do]
-[Customisation]
