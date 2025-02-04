@@ -55,7 +55,7 @@ The device page displays all data related to a specific device. Each parameter m
 |5.|Export csv||11.|Customise parameter data view|
 |6.|Device status|||
 
-### Site display
+## Site display
 The `Sites` tab in the sidebar allows a site to be selected to view all data from a site on a single page. This allows a simple overview of water quality at all monitoring points on the site.
 
 Data is displayed similarly to the device page. Data from multiple devices is collected together by parameter.
