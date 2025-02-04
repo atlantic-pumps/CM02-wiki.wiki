@@ -2,7 +2,9 @@
 * Cannot detect inputs / outputs
 * USB cannot connect
 * App cannot connect
-* Screen doesn't work. Lid sensor covered.
+### Core board screen doesn't work.
+The core board includes a lid sensor that will switch off the screen when the enclosure lid is fitted. This is located between card slots 11 & 12. Check that no wires are obstructing this sensor and causing the screen to remain switched off when the lid is removed.
+
 * Bad 4G signal. Upgrade antennas.
 * Calibration. Only pH sensor can be calibrated. Others either work or don't
 
