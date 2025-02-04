@@ -1,6 +1,6 @@
 Regular updates are released to the hardware and firmware of the CM02 and the software of the Senteos portal.
 
-The process to update firmware on the CM02 must be initiated by the user and is found below. Please contact Atlantic Pumps with enquiries regarding hardware upgrades. The Senteos will update automatically for all users.
+The process to update firmware on the CM02 must be initiated by the user and is found below. Please contact Atlantic Pumps with enquiries regarding hardware upgrades. The Senteos portal will update automatically for all users.
 >[!NOTE]
 > The Updates Log can be found [here](https://github.com/user-attachments/assets/16edd02a-2861-406b-a998-ee2d5a0e459c)
 
