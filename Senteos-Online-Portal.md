@@ -34,7 +34,7 @@ If you are having trouble logging in, please contact your company's system admin
 ## Dashboard display
 The dashboard is the homepage of the Senteos portal. All devices that a user is authorised to view are listed here alongside a summary of their status, the site they are assigned to and live, water quality parameters. Select a device to view all data associated with it.
 
-![Senteos_homepage_labelled_med](https://github.com/user-attachments/assets/04b49a53-7bd7-40cc-97f5-80baf71a27d0)
+![Senteos_homepage_labelled_med](https://github.com/user-attachments/assets/3882e7bc-9095-4d01-9244-0f39a2702f54)
 
 |Label|Feature||Label|Feature|
 |:---:|---|---|:---:|---|
@@ -47,24 +47,8 @@ The dashboard is the homepage of the Senteos portal. All devices that a user is 
 |7.|Device locations||15.|Customise list view|
 |8.|Device list||||
 
+## Device page
 
-Sidebar\
-1. Dashboard homepage. A summary with a list of all devices
-2. Sites. List of all sites
-3. Devices. List of all devices
-4. Admin portal. 
-5. User profile settings. Update username, phone number and password.
-
-Dashboard\
-1. 
-2. 
-3. 
-4. 
-5.  - online/offline. A device is considered offline if data has not been received for over 5 minutes.
-6. 
-7. Device site name
-8. 
-9. 
 
 The device page displays each parameter monitored by that device such as pH, dissolved oxygen or total flow.
 
@@ -76,6 +60,17 @@ Each parameter view can be formatted in the admin portal to modify the data that
 
 Use the `Export Report` and `Export CSV` button to export data from the device. The date range of the data exported will match that currently shown in on the device page.
 [Labelled view of device page]
+![Senteos_devicepage_labelled_med](https://github.com/user-attachments/assets/9b8731bf-3b5e-4393-9171-f57bb9bc9ddf)
+
+|Label|Feature||Label|Feature|
+|:---:|---|---|:---:|---|
+|1.|Device name||7.|Device location|
+|2.|System name||8.|Device data|
+|3.|Site name||9.|Parameter data|
+|4.|Export report||10.|Modify date range|
+|5.|Export csv||11.|Customise parameter data view|
+|6.|Device status|||
+
 
 Device page\
 1. Device name
