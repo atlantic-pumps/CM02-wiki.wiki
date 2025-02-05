@@ -67,6 +67,44 @@ Note: Total Suspended Solids is measured via Turbidity. Lab analysis of a sample
 > [!NOTE]
 > 24V power supply card may function with 12V in most cases. Please contact Atlantic Pumps to confirm for your specific application.
 
-
 ### Not found the card / component you require?
 Please contact Atlantic Pumps.
+
+
+# Standard setup configurations
+These standard setups require the following cards to be inserted into the CM02 main board. They must be inserted in the order listed, moving anticlockwise around the board starting at the top left corner. Card slots can be left empty between cards as long as the order is maintained.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/d6ed141e-4448-4548-bccd-eb60400b7958" width=50%>
+</p>
+
+## Envirohub HL150
+| Order | CM02 Card | Function |
+| :---: | :---: | :---: |
+|1|`Phathom-B`|Turbidity 1|
+|2|`Phathom-B`|Turbidity 2|
+|3|`Phathom-B`|Turbidity 3|
+|4|`SwitchOR-A`|Relay output pump 1|
+|5|`SwitchOR-A`|Relay output pump 2|
+|6|`SwitchOR-A`|Relay output pump 3|
+|7|`SwitchOR-A`|Relay output solenoid valve|
+|8|`PanelPilot-A`|Touchscreen|
+|9|`PSU24-C`|24V DC power supply|
+|10|`4G Module`| 4G connectivity |
+
+## Envirohub TU02
+| Order | CM02 Card | Function |
+| :---: | :---: | :---: |
+|1|`PH1-A`|pH|
+|2|`FlowP-B`|Flowrate|
+|3|`Switch-A`|Selector switch input|
+|4|`SwitchOR-A`|Pump output and floatswitch input|
+|5|`SwitchOR-A`|Solenoid output|
+|6|`Dose85MP5-A`|2x Dosing pumps|
+|7|`SwitchOR-A`|Agitator output|
+|8|`PSU24-C`|24V DC power supply|
+|9|`4G Module`| 4G connectivity |
+
+## [Other standard setups]
+...\
+...
