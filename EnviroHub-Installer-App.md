@@ -19,9 +19,9 @@ The app can be found on the Google Play Store by searching for `EnviroHub Instal
 
 ## Connect to a device
 The CM02 must be switched on.
-1. Connect power to the CM02. Open the EnviroHub CM02 Installer app and switch on bluetooth.
-2. Select `Search`.
-3. A list of nearby devices will be displayed. Select `Connect` next to the appropriate device.
+1. Connect power to the CM02. Open the EnviroHub CM02 Installer app and switch on bluetooth. Location permissions may be requested which are necessary to obtain Bluetooth permissions.  Location data is not tracked or recorded.
+2. Select `Search`. A list of nearby CM02 devices will be displayed, labelled as `EHCM02-XXX` where `XXX` is the serial number of the CM02 device.
+3. Select `Connect` and wait for up to 15 seconds for all peripheral data to appear on the screen.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/99b74d64-230a-401e-9fcd-93b4ec587659" width=50%>
@@ -101,19 +101,16 @@ For instances where this is not possible, such as the CM02 does not have a 4G ca
 
 >[!NOTE]
 > This method requires an Android device with Bluetooth and a 4G module installed in the CM02.
-1. Download and install the `Envirohub Installer` app from the Google PlayStore.
-2. Open the app. It will ask for location permissions which are necessary to obtain Bluetooth permissions.  Location data is not tracked or recorded.
-3. Check the CM02 to be updated has a 4G card inserted and wait until the CM02 has been powered up for at least 1 minute before continuing.
-4. Select `Search`.  A list of CM02 devices within range should appear, labelled as `EHCM02-XXX` where `XXX` is the serial number of the CM02 device.
-5. Select `Connect` and wait for up to 15 seconds for all peripheral data to appear on the screen.
-6. Select the arrow to the right of `Firmware Version` and wait approximately 10 seconds for the `Latest firmware version` to display.
+1. Connect power to the CM02 and wait at least 1 minute before continuing.
+2. Select `Search`.  A list of CM02 devices within range should appear, labelled as `EHCM02-XXX` where `XXX` is the serial number of the CM02 device.
+3. Select `Connect` and wait for up to 15 seconds for all peripheral data to appear on the screen.
+4. Select `Firmware Version`.
+6. Select the arrow to the right of `Firmware Version` and wait up to 10 seconds for the `Latest firmware version` to display.
 7. If the latest firmware version is newer than the current firmware version, an `Update` button will appear. 
 >[!IMPORTANT]
 > Do not press the `Update` button immediately. Wait at least 10 seconds after the `Update` button appears before selecting it.
-8. Select `Update`. The app will not show any feedback, but the CM02 screen will display `Updating`.
-9. Once the new firmware download is complete (approx 1 minute), the CM02 screen will display `Restart`.  Disconnect power from the CM02.
-10. Remove all cards from the CM02 apart from the power supply and 4G cards, then power the device back up.
-11. Check that the new firmware version is displaying on the CM02 screen and then switch off the device once more to reinsert the cards.
-12. Reinsert all cards and switch on the device.  The update is now complete.
+8. Select `Update`. The app will not show any feedback, but the CM02 core board screen will display `Updating`.
+9. The download should be complete after approximately 1 minute. The CM02 screen will restart.
+The update is now complete.
 
 [diagram app screens][diagram firmware screen]
