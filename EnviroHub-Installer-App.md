@@ -63,7 +63,7 @@ To modify or create a new state machine:
       -`Limit` will limit the output to a minimum or maximum value.
    - Select `Submit` to create the rule.
 5. To create a condition, select `Conditions` then select `Add condition`.
-   - Under `Peripheral serial`, enter the 5 digit reference number for the output to be set. This can be found on the device homepage as the prefix to each parameter e.g. 00263.
+   - Under `Peripheral serial`, enter the 5 digit reference number for the input to be compared against the condition. This can be found on the device homepage as the prefix to each parameter e.g. 00263. If the input is to be time elapsed, enter 0.
    - Set the `Operator` and `Setpoint`.
    - Set the state to transition to if the condition is `True`.
    - If the condition is to be an AND or OR statement, select this option.
@@ -87,11 +87,6 @@ The CM02 will check that all the required cards are inserted. Once all cards are
 All parameter inputs & outputs from cards inserted into the CM02 are listed here. This replicates the information displayed on the core board screen. The displayed name for the parameters can be edited via the pencil icon.
 
 If a pH sensor is connected, the calibration process can be started by selecting `Calibrate`.
-* Homescreen. Device name. Firmware version. Supply voltage. LTE signal category. Time. 
-* Configurators. All shown. Will check for cards required. If all found, wipes all setup data and creates new setup. If not found, reports error (app does nto yet.)
-* Firmware update
-* check updated newest version.
-* how to disconnect.
 
 ## Firmware updates
 Regular updates are released to the hardware and firmware of the CM02 and the software of the Senteos portal.
@@ -105,7 +100,7 @@ The recommended method to update the firmware on the CM02 core board is via the 
 For instances where this is not possible, such as the CM02 does not have a 4G card or working SIM card, firmware can also be updated via SD card. A third option exists using an Atmel-ICE to update the bootloaders as well as the firmware. Click here for instructions on these alternative methods.
 
 >[!NOTE]
-> This method requires an Android device with Bluetooth.
+> This method requires an Android device with Bluetooth and a 4G module installed in the CM02.
 1. Download and install the `Envirohub Installer` app from the Google PlayStore.
 2. Open the app. It will ask for location permissions which are necessary to obtain Bluetooth permissions.  Location data is not tracked or recorded.
 3. Check the CM02 to be updated has a 4G card inserted and wait until the CM02 has been powered up for at least 1 minute before continuing.
