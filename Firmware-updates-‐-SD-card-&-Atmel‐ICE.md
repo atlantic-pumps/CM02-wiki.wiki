@@ -2,7 +2,7 @@
 > The recommended method to update the CM02 firmware is via the EnviroHub Installer app. Click [here]() for instructions on this.
 
 1. [Firmware update via SD card](https://github.com/atlantic-pumps/CM02-wiki/wiki/Firmware-updates-%E2%80%90-SD-card-&-Atmel%E2%80%90ICE#firmware-update-via-sd-card)
-2. [Firmware update via Atmel-ICE](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updating-firmware#firmware-update-via-atmel-ice)
+2. [Firmware update via Atmel-ICE](https://github.com/atlantic-pumps/CM02-wiki/wiki/Firmware-updates-%E2%80%90-SD-card-&-Atmel%E2%80%90ICE#firmware-update-via-atmel-ice)
 
 ### Firmware update via SD card
 
