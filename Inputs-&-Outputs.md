@@ -1,28 +1,20 @@
-The Envirohub CM02 is a fully modular PLC. It consists of a main board with core firmware into which removeable 'cards' are inserted. Each card contains the required control electronics for a specific input or output component such as a pH sensor, 4G connectivity or a pump. In general, cards are specific to the manufacturer and model of the input/output component so the correct card must be used.
+The EnviroHub CM02 is a fully modular PLC. It consists of a core board in an enclosure into which removeable 'cards' are inserted. Each card contains the required control electronics for a specific input or output component such as a pH sensor, 4G connectivity or a pump. A system can be quickly modified by adding additional cards to connect other components and custom configurations can be created on the EnviroHub Installer app.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/95aa68dd-9c76-4c7d-8a01-d84ff4c54595" width=50%>
 </p>
 
-A range of default system setups are provided which cover the majority of use cases. Each of these default systems uses a set list of cards.
-The CM02 can also be setup with a customised list of cards and operating rules to adapt to other system requirements.
-
-Please refer to the Inputs / Outputs section for information on individual cards and system components.
-
-Each input and output connected to the CM02 requires an input/output card. In general, these are specific to the manufacturer and model of the component to minimise additional setup by the operator.
-
-There are 15 card slots for these cards on the core board. By default, the CM02 is supplied as either a Base Unit or a Standard Unit. The status screen & bluetooth connectivity are included within the core board.
-
-[core board functions]
-
+There are 15 card slots on the CM02 core board for these removeable cards. By default, the CM02 is supplied as either a Base Unit or a Standard Unit.
+### Base unit
+The base unit includes only the core board and the enclosure. Bluetooth and the core board display screen are included within this but cannot function without a power supply card.
 | | CM02 Base Unit contents |
 | --- | --- |
 | 1 | CM02 core board, enclosure, screws, lid seal, 1x M16 gland, 7x aperture plugs|
 
-No input/output cards are included within this.
-
 [Diagram base unit contents]
 
+### Standard unit
+The standard unit includes all the required cards to monitor flow, turbidity and pH remotely plus the core board and enclosure.
 | | CM02 Standard Unit contents | Function |
 | --- | --- | --- |
 | 1 | CM02 core board, enclosure, screws, lid seal, 1x M16 gland, 7x aperture plugs | |
@@ -37,6 +29,9 @@ No input/output cards are included within this.
 ***
 
 # List of Inputs / Outputs available
+The status screen & bluetooth connectivity are included within the core board.
+In general, cards are specific to the manufacturer and model of the input/output component to automate the setup processes so the correct card must be used.
+
 Follow the links in the list below for more information on the setup and card requirements for the input / output you would like to control.
 > [!NOTE]
 > A power supply card is required.\
@@ -81,6 +76,9 @@ Please contact Atlantic Pumps.
 
 # Standard setup configurations
 These standard setups require the following cards to be inserted into the CM02 main board. They must be inserted in the order listed, moving anticlockwise around the board starting at the top left corner. Card slots can be left empty between cards as long as the order is maintained.
+
+
+A range of default system setups are provided which cover the majority of use cases. Each of these default systems uses a set list of cards.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/d6ed141e-4448-4548-bccd-eb60400b7958" width=50%>
