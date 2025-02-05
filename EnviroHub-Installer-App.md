@@ -44,13 +44,28 @@ A state machine has a number of states in which outputs and variables are set to
 The standard configurators in the EnviroHub Installer app are a shortcut that avoids the need to create a state machine manually. If the system is not a standard setup, an existing state machine can be modified or a new state machine created. For advanced systems, multiple state machines can be created on a single device and will run in parrallel. Cases where this may be useful include if a single CM02 is controlling two systems simultaneously.
 
 > [!WARNING]
-> Care must be taken when creating state machines, states, rules & conditions to ensure that the logic will function as intended. The state machine setup process must be considered dumb as it will not verify if conflicts exist between rules or conditions.
+> Care must be taken when creating state machines, states, rules & conditions to ensure that the logic will function as intended. The state machine setup process must be considered dumb as it will not verify for errors or conflicts in rules and conditions.
 
 To modify or create a new state machine:
 1. Select `State Machines`. This displays a list of all state machines currently running on the device. These state machines can be renamed using the pencil icon.
 2. Select an existing state machine or select `Add state machine`. This displays a list of all states within that state machine. These state can be renamed using the pencil icon.
 3. A state machine requires a minimum of two states. Select an existing state to modify it or select `Add state`. This displays a summary of the state name and and state machine name, and options for `Rules` and `Conditions`. A rule sets an output whilst in that state and a condition triggers a transition to a different state when the condition is met.
-4. Select `Rules` then select `Add rule`. 
+4. To create a rule, select `Rules` then select `Add rule`.
+   - Under `Output peripheral serial`, enter the 5 digit reference number for the output to be set. This can be found on the device homepage as the prefix to each parameter e.g. 00263.
+   - Rule type can be set to `Set`, `Map`, `PID` and `Limit`
+      -`Set` will set the output to a value.
+      -`Map` will apply linear interpolation from an input to an output within specified ranges.
+      -`PID` will apply PID control to the output based upon an input and a target value.
+      -`Limit` will limit the output to a minimum or maximum value.
+   - Select `Submit` to create the rule.
+5. To create a condition, select `Conditions` then select `Add condition`.
+   - Under `Peripheral serial`, enter the 5 digit reference number for the output to be set. This can be found on the device homepage as the prefix to each parameter e.g. 00263.
+   - Set the `Operator` and `Setpoint`.
+   - Set the state to transition to if the condition is `True`.
+   - If the condition is to be an AND or OR statement, select this option.
+   - Select `Submit`.
+6. If the condition is to be an AND or OR statement, create another condition. The AND / OR previously selected will apply to this subsequent condition.
+
 
 ## Configurators
 Configurators are used to configure the CM02 device to a preset system type such as an EnviroHub HL150 or TU02.
