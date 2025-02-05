@@ -92,3 +92,5 @@ If a pH sensor is connected, the calibration process can be started by selecting
 * Firmware update
 * check updated newest version.
 * how to disconnect.
+
+## Firmware updates
