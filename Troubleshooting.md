@@ -53,3 +53,11 @@ All entities - companies, sites, users, devices, parameters & actions - can be e
 ### S10. Create custom action
 Instructions on range of standard actions are available [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Online-Portal-%E2%80%90-Admin#how-to).\
 If you have requirement for an action that is not listed here, please contact Atlantic Pumps.
+*can't see my device
+* can't see my site
+*4G No signal. Poor. 
+No data senteos. Card broken / unl=plugged. If sensor, card but wrong value. 
+Contact supplier’s admin.
+CM02 location wrong. No GPS so do not tick GPD auto updates. Update CM02 location everytime.
+
+pH probe dry. Reports same value continuously. 
