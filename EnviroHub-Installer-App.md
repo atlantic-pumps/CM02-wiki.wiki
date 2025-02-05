@@ -27,6 +27,8 @@ The CM02 must be switched on.
 <img src="https://github.com/user-attachments/assets/99b74d64-230a-401e-9fcd-93b4ec587659" width=50%>
 </p>
 
+Restart the app to connect to a new device.
+
 ## Device homescreen
 The device homescreen is displayed once the app is connected to a specific CM02 device.
 
