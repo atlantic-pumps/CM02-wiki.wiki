@@ -1,3 +1,14 @@
+The Envirohub CM02 is a fully modular PLC. It consists of a main board with core firmware into which removeable 'cards' are inserted. Each card contains the required control electronics for a specific input or output component such as a pH sensor, 4G connectivity or a pump. In general, cards are specific to the manufacturer and model of the input/output component so the correct card must be used.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/95aa68dd-9c76-4c7d-8a01-d84ff4c54595" width=50%>
+</p>
+
+A range of default system setups are provided which cover the majority of use cases. Each of these default systems uses a set list of cards.
+The CM02 can also be setup with a customised list of cards and operating rules to adapt to other system requirements.
+
+Please refer to the Inputs / Outputs section for information on individual cards and system components.
+
 Each input and output connected to the CM02 requires an input/output card. In general, these are specific to the manufacturer and model of the component to minimise additional setup by the operator.
 
 There are 15 card slots for these cards on the core board. By default, the CM02 is supplied as either a Base Unit or a Standard Unit. The status screen & bluetooth connectivity are included within the core board.
