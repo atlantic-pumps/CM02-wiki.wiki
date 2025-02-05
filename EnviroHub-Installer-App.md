@@ -96,21 +96,17 @@ If a pH sensor is connected, the calibration process can be started by selecting
 ## Firmware updates
 Regular updates are released to the hardware and firmware of the CM02 and the software of the Senteos portal.
 
-The process to update firmware on the CM02 must be initiated by the user and is found below. Please contact Atlantic Pumps with enquiries regarding hardware upgrades. The Senteos portal will update automatically for all users.
+The process to update firmware on the CM02 must be initiated by the user and is found below. The Senteos portal will update automatically for all users.
 >[!NOTE]
 > The Updates Log can be found [here](https://github.com/user-attachments/assets/16edd02a-2861-406b-a998-ee2d5a0e459c)
 
 The recommended method to update the firmware on the CM02 core board is via the Envirohub Installer app. This can be completed without opening the enclosure of the CM02.
 
-For instances where this is not possible, such as the CM02 does not have a 4G card or working SIM card, firmware can also be updated via SD card.
+For instances where this is not possible, such as the CM02 does not have a 4G card or working SIM card, firmware can also be updated via SD card. A third option exists using an Atmel-ICE to update the bootloaders as well as the firmware. Follow the links below for the alternative methods.
 
-To update the bootloaders as well as the firmware, an Atmel-ICE is required.
+[Firmware update via SD card](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updating-firmware#firmware-update-via-sd-card)
+[Firmware update via Atmel-ICE](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updating-firmware#firmware-update-via-atmel-ice)
 
-1. [Firmware update via the app](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updating-firmware#firmware-update-via-the-app)
-2. [Firmware update via the SD card](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updating-firmware#firmware-update-via-sd-card)
-3. [Firmware update via the Atmel-ICE](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updating-firmware#firmware-update-via-atmel-ice)
-
-### Firmware update via the app
 >[!NOTE]
 > This method requires an Android device with Bluetooth.
 1. Download and install the `Envirohub Installer` app from the Google PlayStore.
