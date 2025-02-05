@@ -65,6 +65,7 @@ To modify or create a new state machine:
    - If the condition is to be an AND or OR statement, select this option.
    - Select `Submit`.
 6. If the condition is to be an AND or OR statement, create another condition. The AND / OR previously selected will apply to this subsequent condition.
+7. Add further rules and conditions as required. The state machine is now complete and active.
 
 
 ## Configurators
