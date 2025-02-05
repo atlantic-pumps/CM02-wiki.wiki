@@ -34,6 +34,7 @@ S9. [Editing an action]()\
 S10. [Create custom action]()
 
 ### S1. Portal shows device is offline
+jammed up
 ### S2. Data not uploading / incorrect
 ### S3. User dashboard is blank
 When a user logs in for the first time, their dashboard view will be blank until they are assigned to a site.
