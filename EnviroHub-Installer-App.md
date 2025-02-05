@@ -35,7 +35,7 @@ The device homescreen is displayed once the app is connected to a specific CM02 
 3. `State machines` [....]
 4. `Configurators` Select this to configure the CM02 to a standard setup. Refer to...
 5. `LTE APN` 
-6. Card parameters. Any parameter inputs & outputs from cards inserted into the CM02 are listed here. 
+6. Card parameters. Any parameter inputs & outputs from cards inserted into the CM02 are listed here. The 5 digit prefix number is the serial identifier required to create custom state machines.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/16afa437-6793-48ee-9086-5c03d8a0f312" width=30%>
