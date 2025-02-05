@@ -112,7 +112,3 @@ These standard setups require the following cards to be inserted into the CM02 m
 |7|`SwitchOR-A`|Agitator output|
 |8|`PSU24-C`|24V DC power supply|
 |9|`4G Module`| 4G connectivity |
-
-## [Other standard setups]
-...\
-...
