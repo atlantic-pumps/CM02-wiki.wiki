@@ -97,7 +97,7 @@ The process to update firmware on the CM02 must be initiated by the user and is 
 
 The recommended method to update the firmware on the CM02 core board is via the Envirohub Installer app. This can be completed without opening the enclosure of the CM02.
 
-For instances where this is not possible, such as the CM02 does not have a 4G card or working SIM card, firmware can also be updated via SD card. A third option exists using an Atmel-ICE to update the bootloaders as well as the firmware. Click here for instructions on these alternative methods.
+For instances where this is not possible, such as the CM02 does not have a 4G card or working SIM card, firmware can also be updated via SD card. A third option exists using an Atmel-ICE to update the bootloaders as well as the firmware. Click [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Firmware-updates-via-SD-card-&-Atmel%E2%80%90ICE) for instructions on these alternative methods.
 
 >[!NOTE]
 > This method requires an Android device with Bluetooth and a 4G module installed in the CM02.
