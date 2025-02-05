@@ -9,7 +9,7 @@
 
 ***
 ## Summary
-This will connect a PanelPilot display to the CM02. The display can be used to display current system states and readings to the user and send inputs to the CM02 via the touchscreen. The display can be customised with features such as buttons, readings, images, control sequences & password protection.\
+This will connect a PanelPilot display to the CM02. The display can be used to display current system states and readings to the user and send inputs to the CM02 via the touchscreen. The display can be customised with features such as buttons, readings, images, control sequences & password protection.
 
 > [!NOTE]
 > Displays require programming by Atlantic Pumps before installation. PanelPilot displays are not ready to use from the factory.
@@ -36,7 +36,7 @@ This will connect a PanelPilot display to the CM02. The display can be used to d
 4. Cut off all unused wires to prevent shorting.
 5. Insert the card into a card slot on the CM02 core board with the cable terminals towards the nearest, outer edge of the enclosure.
 6. Switch on the CM02.\
-The screen card will be automatically detected. To confirm this, the installer app will display the new connection on the home screen and the core board screen will add this to the cycling display of status updates.
+The screen card will be automatically detected. To confirm this, the EnviroHub Installer app will display the new connection on the home screen and the core board screen will add this to the cycling display of status updates.
 
 
 <p align="center">
