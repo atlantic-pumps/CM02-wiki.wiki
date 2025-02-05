@@ -1,29 +1,22 @@
-# Setup process
+The EnviroHub Installer app is the recommended method to configure a CM02. Where this option is not possible, configuration via USB-C is an alternative option.
+
 > [!WARNING]
 > Disconnect power whilst installing cards
 
-Each input/output card is identified by the card name printed onto the circuit board.
+If the required cards are not already installed in the CM02 core board:
 1. Remove the cover of the CM02 enclosure.
-2. Insert the cards required for the application into the main board. Refer to the information below on the position in which to install each card.
+2. Insert the cards required for the application into the core board. 
 
-Note: Cards must installed in the correct orientation. The CM02 will not be damaged if a card is inserted incorrectly, but it will not function correctly until corrected.
-3. Configure the system type via the installer app.
+> [!Note]
+> Cards can be installed in any card slot (apart from the [4G module]()) but must orientated correctly. The terminals on the card should be directed towards the nearest edge of the enclosure. The CM02 will not be damaged if a card is inserted incorrectly but the card will not function.
 
-## Setup via the App
-....
-
-## Setup via USB
-1. [Connect power?] Connect a USB cable between a laptop and the USB-C port on the main CM02 board, below the screen.
-2. Open a serial terminal programme capable of serial communication with 8 bits, no parity, one stop bit (for example the Arduino IDE serial monitor).
-3. In the serial monitor, type `help` and press `Enter`.  The available commands will be displayed, including the available configurator options such as `configure hl150`.
-4. Type the required command (e.g. `configure hl150`) and press `Enter`.  If the CM02 cannot find the required inputs and outputs this will displayed. Otherwise will complete setup as necessary
-[Success message?]
+If the required cards are already installed in the CM02 core board:
+1. Connect power to the CM02.
+2. Connect a USB cable between a laptop and the USB-C port on the CM02 core board located below the screen.
+3. Open a serial terminal programme such as the Arduino IDE serial monitor. Set the serial communication to 8 bits, no parity with one stop bit if not already set.
+4. In the serial monitor, type `help` and press `Enter`.  The available commands will be displayed, including the available system types that can be configured such as `configure hl150`.
+4. Type the required command (e.g. `configure hl150`) and press `Enter`.  The device will check that all required cards are installed. Once confirmed, all settings on the CM02 will be reset and the device will be configured to the new system type. A confirmation message will be displayed. If not all required cards are installed, an error message will be displayed.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/27b79ef7-222d-48e6-855c-1cf93971db53" width=50%>
 </p>
-
-
-# other info...
-* Configurators explained
-* Setting custom rules & custom system setup. Card order for custom system.
