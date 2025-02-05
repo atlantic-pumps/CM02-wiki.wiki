@@ -7,7 +7,10 @@ It is not intended as a means for end users to view monitored parameters. This s
 
 The app can be found on the Google Play Store by searching for `Envirohub Installer`. 
 
-![Envirohub Installer](https://github.com/user-attachments/assets/f9c92c82-e346-4408-989e-08882bcfbe5c)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f9c92c82-e346-4408-989e-08882bcfbe5c" width=40%>
+</p>
+
 
 * How to download
 * Homescreen. Device name. Firmware version. Supply voltage. LTE signal category. Time. 
