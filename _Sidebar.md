@@ -1,5 +1,5 @@
 ## [Home](https://github.com/atlantic-pumps/CM02-wiki/wiki)
-## [Connecting Inputs / Outputs](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs)
+## [Connecting Inputs & Outputs](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs)
 ## [Mechanical Installation]()
 ## [EnviroHub Installer app](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App)
 ## [Senteos Online Portal](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Online-Portal)
