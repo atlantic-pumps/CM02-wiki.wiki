@@ -37,6 +37,21 @@ The device homescreen is displayed once the app is connected to a specific CM02 
 <img src="https://github.com/user-attachments/assets/16afa437-6793-48ee-9086-5c03d8a0f312" width=30%>
 </p>
 
+## State machines
+A state machine is used to control any CM02 that updates system outputs based upon a system input. Systems that do not control outputs such as an EnviroHub Monitoring Unit do not require a state machine.
+
+A state machine has a number of states in which outputs and variables are set to certain values, and conditions that trigger the transition between states.\
+The standard configurators in the EnviroHub Installer app are a shortcut that avoids the need to create a state machine manually. If the system is not a standard setup, an existing state machine can be modified or a new state machine created. For advanced systems, multiple state machines can be created on a single device and will run in parrallel. Cases where this may be useful include if a single CM02 is controlling two systems simultaneously.
+
+> [!WARNING]
+> Care must be taken when creating state machines, states, rules & conditions to ensure that the logic will function as intended. The state machine setup process must be considered dumb as it will not verify if conflicts exist between rules or conditions.
+
+To modify or create a new state machine:
+1. Select `State Machines`. This displays a list of all state machines currently running on the device. These state machines can be renamed using the pencil icon.
+2. Select an existing state machine or select `Add state machine`. This displays a list of all states within that state machine. These state can be renamed using the pencil icon.
+3. A state machine requires a minimum of two states. Select an existing state to modify it or select `Add state`. This displays a summary of the state name and and state machine name, and options for `Rules` and `Conditions`. A rule sets an output whilst in that state and a condition triggers a transition to a different state when the condition is met.
+4. Select `Rules` then select `Add rule`. 
+
 ## Configurators
 Configurators are used to configure the CM02 device to a preset system type such as an EnviroHub HL150 or TU02.
 
