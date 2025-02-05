@@ -70,10 +70,6 @@ Note: Total Suspended Solids is measured via Turbidity. Lab analysis of a sample
 | Connectivity | [4G module](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G) |
 | Control touchscreen | [PanelPilot touchscreen](https://github.com/atlantic-pumps/CM02-wiki/wiki/PanelPilot-Touchscreen-SGD70%E2%80%90A) |
 
-### Not found the card / component you require?
-Please contact Atlantic Pumps.
-
-
 # Standard setup configurations
 These standard setups require the following cards to be inserted into the CM02 main board. They must be inserted in the order listed, moving anticlockwise around the board starting at the top left corner. Card slots can be left empty between cards as long as the order is maintained.
 
