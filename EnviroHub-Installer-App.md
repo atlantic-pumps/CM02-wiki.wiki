@@ -5,7 +5,7 @@ Currently the Envirohub Installer app is only available on Android. An iOS versi
 <img src="https://github.com/user-attachments/assets/bfa6941a-28b3-4db6-a76e-8b85f2aabb61" width=40%>
 </p>
 
-The Envirohub Installer app allows a mobile device to connect to a CM02 via Bluetooth. This is intended for use by installers and maintenance technicians to update firmware, calibrate probes and view the live status of inputs and outputs.
+The Envirohub Installer app allows a mobile device to connect to a CM02 via Bluetooth. This is intended for use by installers and maintenance technicians as the primary method to configure systems, update firmware and calibrate probes.
 
 It is not intended as a means for end users to view monitored parameters. This should be done via the [Senteos online portal]().
 
