@@ -28,7 +28,7 @@ The standard unit includes all the required cards to monitor flow, turbidity and
 
 ***
 
-# List of Inputs / Outputs available
+# Available Inputs & Outputs
 The status screen & bluetooth connectivity are included within the core board.
 In general, cards are specific to the manufacturer and model of the input/output component to automate the setup processes so the correct card must be used.
 
