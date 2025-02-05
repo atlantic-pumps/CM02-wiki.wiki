@@ -25,7 +25,7 @@ This wiki is updated regularly as new firmware and hardware is released. If you 
 ### [Troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting)
 ### [Updates]()
 
-
+# About the EnviroHub CM02
 The Envirohub CM02 is at the forefront of industrial PLC control with specialised capabilities for the remote monitoring and control of water quality, treatment and discharge.
 It offers a simple and hassle-free solution for environmental protection related to water.
 
