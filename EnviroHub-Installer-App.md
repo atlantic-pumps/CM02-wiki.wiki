@@ -86,7 +86,7 @@ The CM02 will check that all the required cards are inserted. Once all cards are
 ## Card parameters
 All parameter inputs & outputs from cards inserted into the CM02 are listed here. This replicates the information displayed on the core board screen. The displayed name for the parameters can be edited via the pencil icon.
 
-If a pH sensor is connected, the calibration process can be started by selecting `Calibrate`. Refer to the instructions [here]() for more information.
+If a pH sensor is connected, the calibration process can be started by selecting `Calibrate`. Refer to the instructions [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410#calibration) for more information.
 
 ## Firmware updates
 Regular updates are released to the hardware and firmware of the CM02 and the software of the Senteos portal.
