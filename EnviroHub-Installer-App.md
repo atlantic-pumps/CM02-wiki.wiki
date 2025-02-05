@@ -11,7 +11,12 @@ It is not intended as a means for end users to view monitored parameters. This s
 
 The app can be found on the Google Play Store by searching for `EnviroHub Installer`. 
 
-
+## How to...
+### [Connect to a device]()
+### [Device homescreen]()
+### [State machines]()
+### [Configurators]()
+### [Card parameters]()
 
 ## Connect to a device
 The CM02 must be switched on.
