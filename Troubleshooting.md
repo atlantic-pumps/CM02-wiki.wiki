@@ -1,7 +1,9 @@
-A list of common queries is provided below. If you are unable to find your issue in the list, please contact Atlantic Pumps and we will be happy to assist.
+A list of common queries is provided below. If you are unable to find your issue in the list, please contact the provider of your EnviroHub equipment.
 
-[1. CM02 troubleshooting]()\
-[2. Senteos Portal troubleshooting]()
+1. [CM02 troubleshooting]()
+2. [Senteos Portal troubleshooting]()
+
+***
 
 # CM02
 C1. [Cannot detect inputs / outputs]()\
@@ -10,6 +12,14 @@ C3. [App cannot connect]()\
 C4. [Core board screen doesn't work]()\
 C5. [Poor signal]()\
 C6. [Sensor is not calibrated]()\
+Turbidity not measuring correctly
+Flow not measuring correctly
+pH not measuring correctly
+Total suspended solids (TSS) not measuring correctly
+Dissolved oxygen or redox not measuring correctly
+Depth / Distance not measuring correctly
+
+
 
 ### Turbidity not measuring correctly
 * Is the water dirty? If the sensor is measuring high turbidity, check the water clarity to confirm this is an incorrect reading before troubleshooting.
