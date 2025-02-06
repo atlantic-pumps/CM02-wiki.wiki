@@ -37,7 +37,7 @@ Once logged in, you can proceed to adding an "Action" which will trigger dose ra
 [image actions setup window]
 
 ## Editing the dose rate action
-[How to edit an action that is created]
+To edit the dose rate action, select `Actions` on the Senteos portal admin homepage and select the dose rate to be edited. Update settings required and select `Save`.
 
 ## Triggering the dose rate action
 Once the dose rate action has been created, this action will be shown in the `Actions` window of the Senteos Portal admin. The action will have the name that was assigned in the setup.
