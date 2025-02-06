@@ -24,7 +24,7 @@ A list of common queries is provided below. If you are unable to find your issue
 
 ### C1. CM02 will not switch on
 * Is the power supply switched on?
-* Is the power supply card installed correctly? The card should be orientated with the terminals directed towards the nearest edge of the enclosure. Refer to the [power supply card]() page for the wiring instructions. 
+* Is the power supply card installed correctly? The card should be orientated with the terminals directed towards the nearest edge of the enclosure. Refer to the [power supply card](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#peripherals) page for the wiring instructions. 
 
 ### C2. Cannot detect inputs / outputs
 * Is the CM02 switched on?
