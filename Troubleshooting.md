@@ -36,9 +36,13 @@ C6. [Sensor is not calibrated]()\
 * Is the CM02 switched on? [confirmed?] See 'CM02 will not switch on'
 * Is the lid sensor obstructed? The core board includes a lid sensor that will switch off the screen when the enclosure lid is closed to save power. This is located between card slots 11 & 12. Check that no wires are obstructing this sensor and causing the screen to remain switched off when the lid is removed.
 
-### C5. CM02 has poor network connection
-Confirm the 4G signal strength in the EnviroHub Installer. Signal strength is shown on the device homepage once the app is connected to a device. 
-* Is the signal coverage poor? If the SIM card provider is known, 
+### C5. CM02 has poor / no network connection 
+* Is a 4G module card installed? This is required for a 4G connection.
+* Is the 4G module card installed correctly? Check the installation instructions on the [4G module card page]. The card must be installed in card slot 12 on the core board with the USB directed towards the bottom edge of the enclosure. Cables should not be routed across / near the antennas to avoid signal interference.
+* Is a SIM card installed in the 4G module card?
+Confirm the 4G signal strength in the EnviroHub Installer. Signal strength is shown on the device homepage under parameters once the app is connected to a device. 
+* Is the signal coverage poor? If the SIM card provider is known, check their coverage map. The SIM card can be exchanged for a different provider
+Upgrade the antennas on the 4G module card. 
 
 Upgrade antennas...
 ### C6. Sensor is not calibrated
