@@ -31,5 +31,4 @@ The required dose rate is sent to the card, and the card outputs calculates the 
 5. Insert the card into the card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 6. Switch on the CM02.  The card will be automatically detected and the status of each 0V output will start displaying on the CM02 core board screen and in the app.
 
-[Diagram showing card label]
-[Diagram showing wiring]
+[Diagram showing card wiring]
