@@ -12,7 +12,7 @@ You can navigate around the information in this wiki by the links in the main si
 
 You can also search for specific pages by the `Find a page...` search bar inside the `Pages` dropdown towards the top right of the screen.
 
-This wiki is updated regularly as new firmware and hardware is released. If you have any issues with finding the information you require or you find an error, please contact Atlantic Pumps. We will happily assist you further and are always looking to improve the information provided here.
+This wiki is updated regularly as new firmware and hardware is released. If you have any issues with finding the information you require or you find an error, please contact your EnviroHub equipment provider or Atlantic Pumps. We will happily assist you further and are always looking to improve the information provided here.
 
 ***
 # Contents
