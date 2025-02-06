@@ -12,7 +12,7 @@ C3. [USB cannot connect]()\
 C4. [App cannot connect]()\
 C5. [Core board screen doesn't work]()\
 C6. [Poor signal]()\
-C7. [Sensor is not calibrated]()
+C7. [Sensor is not calibrated]()\
 C8. [Turbidity not measuring correctly]()\
 C9. [Flow not measuring correctly]()\
 C10. [pH not measuring correctly]()\
