@@ -89,6 +89,7 @@ S10. [Create custom action]()
 * Does the CM02 have a good 4G connection? A poor network connection will prevent data uploading to the Senteos portal and the device will be shown as offline. See [CM02 has poor / no network connection]() for further advice.
 * Is there an electrical short in the enclosure? Check for exposed wires. Cut off spare wires in multicore cable and insulate any exposed wires.
 ### S2. Data not uploading / incorrect
+
 ### S3. User dashboard is blank
 When a user logs in for the first time, their dashboard view will be blank until they are assigned to a site.
 > At this stage, a user cannot be assigned to a site before they have logged in.
