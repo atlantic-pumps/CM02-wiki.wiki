@@ -77,7 +77,7 @@ Upgrade the antennas for a compatible replacement. IPEX connectors are used.
 ### C11. Total suspended solids (TSS) not measuring correctly
 * Has the water sample been analysed in a lab? TSS is measured via turbidity. A lab analysis is required to determine the multiplier that maps NTU measured onto milligrams per litre.
 * Is the multiplier set correctly on the Senteos portal? This value is set by the Senteos portal admin of your company or of your CM02 provider. Refer to the instructions on [parameter setup](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-%E2%80%90-Setup-&-remove-entities#setup--remove-parameters).\
-Refer to the [turbidity troubleshooting]() for further advice.
+Refer to the [turbidity troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c8-turbidity-not-measuring-correctly) for further advice.
 
 ### C12. Dissolved oxygen or redox not measuring correctly
 * Is the probe tip installed correctly? The sensor should be fully submerged and the tip should protrude into the pipe cross-section to prevent air bubbles collecting.
