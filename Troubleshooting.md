@@ -6,74 +6,30 @@ A list of common queries is provided below. If you are unable to find your issue
 ***
 
 # CM02
-C1. [Cannot detect inputs / outputs]()\
-C2. [USB cannot connect]()\
-C3. [App cannot connect]()\
-C4. [Core board screen doesn't work]()\
-C5. [Poor signal]()\
-C6. [Sensor is not calibrated]()\
-Turbidity not measuring correctly
-Flow not measuring correctly
-pH not measuring correctly
-Total suspended solids (TSS) not measuring correctly
-Dissolved oxygen or redox not measuring correctly
-Depth / Distance not measuring correctly
+C1. [CM02 will not switch on]()\
+C2. [Cannot detect inputs / outputs]()\
+C3. [USB cannot connect]()\
+C4. [App cannot connect]()\
+C5. [Core board screen doesn't work]()\
+C6. [Poor signal]()\
+C7. [Sensor is not calibrated]()
+C8. [Turbidity not measuring correctly]()\
+C9. [Flow not measuring correctly]()\
+C10. [pH not measuring correctly]()\
+C11. [Total suspended solids (TSS) not measuring correctly]()\
+C12. [Dissolved oxygen or redox not measuring correctly]()\
+C13. [Depth / Distance not measuring correctly]()\
 
+### C1. CM02 will not switch on
+* Is the power supply switched on?
+* Is the power supply card installed correctly? The card should be orientated with the terminals directed towards the nearest edge of the enclosure. Refer to the [power supply card]() page for the wiring instructions. 
 
-
-### Turbidity not measuring correctly
-* Is the water dirty? If the sensor is measuring high turbidity, check the water clarity to confirm this is an incorrect reading before troubleshooting.
-* Is the sensor dirty? Remove the sensor from the installation and clean the sensor window.
-* Is the sensor installed correctly? The sensor tip must be fully submerged and if installed in a pipe, the tip should protrude into the pipe cross-section to prevent air bubbles collecting.
-* Is the sensor faulty? Remove the sensor from the installation, clean the sensor window and submerge in clean water. The sensor reading should drop to below 100 NTU.
-* Is the CM02 card faulty? Install a replacement card. 
-
-### Flow not measuring correctly
-* Is the pulse per volume on the flowmeter set correctly? This must match the expected pulse per volume on the CM02. The default value on the CM02 is ....
-* Is the flowmeter full of water? The flowmeter will read incorrectly in a partially filled pipeline. The flowmeter should be installed in a location where continual, full submersion is guaranteed.
-* Is the flowmeter installed correctly? Typically flowmeters require straight pipe length upstream equal to five pipe diameters and downstream of 3 pipe diameters. Siemens MAG flowmeter may operate correctly with less.
-
-### pH not measuring correctly
-* Is there a reason for the pH to be high / low? The reading may be correct. Check if there is a reason for the pH to be this value such as recent water pollution.
-* Is the sensor installed correctly? The sensor tip must be fully submerged and if installed in a pipe, the tip should protrude into the pipe cross-section to prevent air bubbles collecting. The optimum installation angle is 5 degrees from horizontal to prolong the life of the sensor but it will function at any angle steeper than this.
-* Has the sensor dried out? This will likely be indicated by a pH reading that does not change. The sensor tip of a pH probe must be kept wet because a sensor will stop functioning if it dries out. A dry sensor might be revived by soaking the pH sensor in clean water for 1 hour. If not, the sensor must be replaced.
-* Is the probe calibrated? Follow the [pH sensor calibration instructions]().
-
-### Total suspended solids (TSS) not measuring correctly
-* Has the water sample been analysed in a lab? TSS is measured via turbidity. A lab analysis is required to determine the multiplier that maps NTU measured onto milligrams per litre.
-* Is the multiplier set correctly on the Senteos portal? This value is set by the Senteos portal admin of your company or of your CM02 provider. Refer to the instructions on [parameter setup]().
-Refer to the [turbidity troubleshooting]() for further advice.
-
-### Dissolved oxygen or redox not measuring correctly
-* Is the probe tip installed correctly? The sensor should be fully submerged and the tip should protrude into the pipe cross-section to prevent air bubbles collecting.
-
-### Depth / Distance not measuring correctly
-* Is the sensor free from obstructions?
-* For depth measurement, is the Senteos portal setup correctly? A basic distance measurement is converted to a depth measurement with an offset and a multiplier. This value is set by the Senteos portal admin of your company or of your CM02 provider. Refer to the instructions on [parameter setup]().
-
-### C1. Cannot detect inputs / outputs
+### C2. Cannot detect inputs / outputs
 * Is the CM02 switched on?
 * Is the input / output wired correctly? Refer to the relevant [CM02 card pages]() for wiring instructions.
 * Is the card installed correctly? The card must be installed in the correct orientation with the terminals directed towards the nearest edge of the enclosure. Some cards must also be installed in specific card slots - refer to the relevant [CM02 card pages]() for instructions.
 
-### C2. USB cannot connect for firmware update
-* Is the CM02 switched on?
-* Is the serial monitor set to the correct COM output? On a Windows PC, use `Device Manager` to identify the correct COM port. Under `View` select `Show hidden devices` and expand the `Ports (COM & LPT)` dropdown. Disconnect the USB cable from your PC then reconnect and identify the COM port that was disconnected.
-
-### C3. App cannot connect
-* Is bluetooth enabled on the mobile device?
-* Is the CM02 switched on? [confirmed?] See 'CM02 will not switch on'
-* Are all cards and wires installed correctly in the CM02 core board? Remove the enclosure lid and check for causes of electrical shorts. A short may cause the CM02 to continually restart in an attempt to clear the fault and prevent a bluetooth connection from being established.
-
-### CM02 will not switch on
-* Is the power supply switched on?
-* Is the power supply card installed correctly? The card should be orientated with the terminals directed towards the nearest edge of the enclosure. Refer to the [power supply card]() page for the wiring instructions. 
-
-### C4. Core board screen doesn't work
-* Is the CM02 switched on? [confirmed?] See 'CM02 will not switch on'
-* Is the lid sensor obstructed? The core board includes a lid sensor that will switch off the screen when the enclosure lid is closed to save power. This is located between card slots 11 & 12. Check that no wires are obstructing this sensor and causing the screen to remain switched off when the lid is removed.
-
-### C5. CM02 has poor / no network connection 
+### C3. CM02 has poor / no network connection 
 * Is a 4G module card installed? This is required for a 4G connection.
 * Is the 4G module card installed correctly? Check the installation instructions on the [4G module card page]. The card must be installed in card slot 12 on the core board with the USB directed towards the bottom edge of the enclosure. Cables should not be routed across / near the antennas to avoid signal interference.
 * Is a SIM card installed in the 4G module card?
@@ -81,9 +37,53 @@ Confirm the 4G signal strength in the EnviroHub Installer. Signal strength is sh
 * Is the signal coverage poor? If the SIM card provider is known, check their coverage map. The SIM card can be exchanged for a different provider
 Upgrade the antennas for a compatible replacement. IPEX connectors are used. 
 
-### C6. Sensor is not calibrated
+### C4. App cannot connect
+* Is bluetooth enabled on the mobile device?
+* Is the CM02 switched on? [confirmed?] See 'CM02 will not switch on'
+* Are all cards and wires installed correctly in the CM02 core board? Remove the enclosure lid and check for causes of electrical shorts. A short may cause the CM02 to continually restart in an attempt to clear the fault and prevent a bluetooth connection from being established.
+
+### C5. USB cannot connect for firmware update
+* Is the CM02 switched on?
+* Is the serial monitor set to the correct COM output? On a Windows PC, use `Device Manager` to identify the correct COM port. Under `View` select `Show hidden devices` and expand the `Ports (COM & LPT)` dropdown. Disconnect the USB cable from your PC then reconnect and identify the COM port that was disconnected.
+
+### C6. Core board screen doesn't work
+* Is the CM02 switched on? [confirmed?] See 'CM02 will not switch on'
+* Is the lid sensor obstructed? The core board includes a lid sensor that will switch off the screen when the enclosure lid is closed to save power. This is located between card slots 11 & 12. Check that no wires are obstructing this sensor and causing the screen to remain switched off when the lid is removed.
+
+### C7. Sensor is not calibrated
 * Can the sensor be calibrated? The only sensor types used with the CM02 that can be calibrated are pH probes and the Phathom turbidity sensor. pH probes may require periodic recalibration - refer to the instructions on [pH sensor calibration](). The Phathom turbidity sensor is calibrated on dispatch from Atlantic Pumps and should not require recalibration.  No other sensor type can be recalibrated during their product life.
 * Is the CM02 card faulty? Replace the CM02 card.
+
+### C8. Turbidity not measuring correctly
+* Is the water dirty? If the sensor is measuring high turbidity, check the water clarity to confirm this is an incorrect reading before troubleshooting.
+* Is the sensor dirty? Remove the sensor from the installation and clean the sensor window.
+* Is the sensor installed correctly? The sensor tip must be fully submerged and if installed in a pipe, the tip should protrude into the pipe cross-section to prevent air bubbles collecting.
+* Is the sensor faulty? Remove the sensor from the installation, clean the sensor window and submerge in clean water. The sensor reading should drop to below 100 NTU.
+* Is the CM02 card faulty? Install a replacement card. 
+
+### C9. Flow not measuring correctly
+* Is the pulse per volume on the flowmeter set correctly? This must match the expected pulse per volume on the CM02. The default value on the CM02 is ....
+* Is the flowmeter full of water? The flowmeter will read incorrectly in a partially filled pipeline. The flowmeter should be installed in a location where continual, full submersion is guaranteed.
+* Is the flowmeter installed correctly? Typically flowmeters require straight pipe length upstream equal to five pipe diameters and downstream of 3 pipe diameters. Siemens MAG flowmeter may operate correctly with less.
+
+### C10. pH not measuring correctly
+* Is there a reason for the pH to be high / low? The reading may be correct. Check if there is a reason for the pH to be this value such as recent water pollution.
+* Is the sensor installed correctly? The sensor tip must be fully submerged and if installed in a pipe, the tip should protrude into the pipe cross-section to prevent air bubbles collecting. The optimum installation angle is 5 degrees from horizontal to prolong the life of the sensor but it will function at any angle steeper than this.
+* Has the sensor dried out? This will likely be indicated by a pH reading that does not change. The sensor tip of a pH probe must be kept wet because a sensor will stop functioning if it dries out. A dry sensor might be revived by soaking the pH sensor in clean water for 1 hour. If not, the sensor must be replaced.
+* Is the probe calibrated? Follow the [pH sensor calibration instructions]().
+
+### C11. Total suspended solids (TSS) not measuring correctly
+* Has the water sample been analysed in a lab? TSS is measured via turbidity. A lab analysis is required to determine the multiplier that maps NTU measured onto milligrams per litre.
+* Is the multiplier set correctly on the Senteos portal? This value is set by the Senteos portal admin of your company or of your CM02 provider. Refer to the instructions on [parameter setup]().
+Refer to the [turbidity troubleshooting]() for further advice.
+
+### C12. Dissolved oxygen or redox not measuring correctly
+* Is the probe tip installed correctly? The sensor should be fully submerged and the tip should protrude into the pipe cross-section to prevent air bubbles collecting.
+
+### C13. Depth / Distance not measuring correctly
+* Is the sensor free from obstructions?
+* For depth measurement, is the Senteos portal setup correctly? A basic distance measurement is converted to a depth measurement with an offset and a multiplier. This value is set by the Senteos portal admin of your company or of your CM02 provider. Refer to the instructions on [parameter setup]().
+
 
 # Senteos
 For unresolved issues with the Senteos Portal, please contact the Senteos Portal admin user at your company or the provider of your EnviroHub equipment.
@@ -99,29 +99,38 @@ S8. [Action button is greyed out]()\
 S9. [Editing an action]()\
 S10. [Create custom action]()
 
-### S1. Portal shows device is offline
+### S1. Cannot login
+Contact the Senteos Portal admin user at your company or the provider of your EnviroHub equipment.
+
+### S2. Portal shows device is offline
 * Is the CM02 switched on?
 * Does the CM02 have a good 4G connection? A poor network connection will prevent data uploading to the Senteos portal and the device will be shown as offline. See [CM02 has poor / no network connection]() for further advice.
 * Is there an electrical short in the enclosure? Check for exposed wires. Cut off spare wires in multicore cable and insulate any exposed wires.
-### S2. Data not uploading / incorrect
+
+### S3. Data not uploading / incorrect
 * Is the sensor wired correctly to the CM02 card?
 * Is the CM02 card installed correctly?\
 See details on the specific flow parameter for further advice
-### S3. User dashboard is blank
+
+### S4. User dashboard is blank
 Is this the first time the user has logged in? When a user logs in for the first time, their dashboard view will be blank until they are assigned to a site.
 > At this stage, a user cannot be assigned to a site before they have logged in.
-### S4. Cannot add a user to a site
+
+### S5. Cannot add a user to a site
 Has the user logged in before? A user cannot be added to a site until they have logged into the Senteos portal for the first time.
-### S5. Cannot login
-Contact the Senteos Portal admin user at your company or the provider of your EnviroHub equipment.
-### S6. Device location incorrect
-Is the device location set correctly in the Senteos Portal device settings? The CM02 does not have GPS. The option for `GPS Automatic Updates` must be unticked and the location manually inputted with what3words or longitude and latitude.
-### S7. Data measured is incorrect
-Refer to troubleshooting for the specific parameter.
-### S8. Action button is greyed out
-Actions buttons are shown at the top of a device page (if any have been configured for that device). Only users assigned to the action in the admin portal are able to trigger the action. Action buttons will appear greyed out for unauthorised users.
-### S9. Settings for a company, site, user, device, parameter or actions are incorrect 
+
+### S6. Settings for a company, site, user, device, parameter or actions are incorrect 
 All entities - companies, sites, users, devices, parameters & actions - can be edited in the admin portal by the admin user.
-### A device is missing from the portal
+
+### S7. A device is missing from the portal
 * Is the device assigned to the correct site? If the device is assigned to the incorrect site then it will not display on the dashboard. This setting can be changed by the admin user at your company or the provider of your EnviroHub equipment.
 * Is the user account assigned to the correct site? If the user account is not assigned to the same site as the device then it will not display on the user dashboard. This setting can be changed by the admin user at your company or the provider of your EnviroHub equipment.
+
+### S8. Device location incorrect
+Is the device location set correctly in the Senteos Portal device settings? The CM02 does not have GPS. The option for `GPS Automatic Updates` must be unticked and the location manually inputted with what3words or longitude and latitude.
+
+### S9. Data measured is incorrect
+Refer to troubleshooting for the specific parameter.
+
+### S10. Action button is greyed out
+Actions buttons are shown at the top of a device page (if any have been configured for that device). Only users assigned to the action in the admin portal are able to trigger the action. Action buttons will appear greyed out for unauthorised users.
