@@ -72,7 +72,7 @@ Upgrade the antennas for a compatible replacement. IPEX connectors are used.
 * Is there a reason for the pH to be high / low? The reading may be correct. Check if there is a reason for the pH to be this value such as recent water pollution.
 * Is the sensor installed correctly? The sensor tip must be fully submerged and if installed in a pipe, the tip should protrude into the pipe cross-section to prevent air bubbles collecting. The optimum installation angle is 5 degrees from horizontal to prolong the life of the sensor but it will function at any angle steeper than this.
 * Has the sensor dried out? This will likely be indicated by a pH reading that does not change. The sensor tip of a pH probe must be kept wet because a sensor will stop functioning if it dries out. A dry sensor might be revived by soaking the pH sensor in clean water for 1 hour. If not, the sensor must be replaced.
-* Is the probe calibrated? Follow the [pH sensor calibration instructions]().
+* Is the probe calibrated? Refer to the [pH sensor calibration instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410#calibration).
 
 ### C11. Total suspended solids (TSS) not measuring correctly
 * Has the water sample been analysed in a lab? TSS is measured via turbidity. A lab analysis is required to determine the multiplier that maps NTU measured onto milligrams per litre.
