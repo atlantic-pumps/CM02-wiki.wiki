@@ -32,10 +32,10 @@ The maximum switched output is 2.0A 250V AC / 30V DC. The input can accept volta
 | Feedback input | Return |
 | Output signal | Source|
 
-4. Cut off and insulate any exposed wires to prevent shorting.
+3. Cut off all other wires that are unused and ensure they cannot cause shorting.
 > [!NOTE]
 > Actuator cards including the `CM02-SwitchOR` must be inserted in the correct position on the core board. This is to for the CM02 to identify the correct output where more than one of the same card is installed. Refer to the card locations for [standard configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#standard-setup-configurations).
-5. Insert the card into the card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-6. Switch on the CM02.  The card will be automatically detected and the status of the input and output terminals be displayed on the CM02 core board screen and in the app.
+4. Insert the card into the card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+5. Switch on the CM02.  The card will be automatically detected and the status of the input and output terminals be displayed on the CM02 core board screen and in the app.
 
 [Diagram showing wiring]
