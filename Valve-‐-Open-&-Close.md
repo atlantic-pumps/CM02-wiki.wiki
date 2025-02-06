@@ -48,7 +48,4 @@ NC (normally closed) should be connected to the default state that the valve sho
 6. Switch on the CM02.\
 The valve card will be automatically detected. To confirm this, the app will display the new valve on the home screen and the core board screen will add this valve to the cycling display of status updates.
 
-### Calibration
-No calibration is required.
-
 [Image showing valve connected on screen & app]
