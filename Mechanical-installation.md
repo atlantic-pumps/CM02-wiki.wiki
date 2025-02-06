@@ -18,3 +18,5 @@ The lid of the enclosure is removed by unscrewing the four screws in the front o
 | 5 | M12 gland aperture | M12x1.5 gland or M12x1.5 plug | 3 |
 
 [Diagram enclosure labelled holes]
+
+As of spring 2025, a conformal coating is applied to CM02 PCBs for water-resistance.
