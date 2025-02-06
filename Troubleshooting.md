@@ -1,7 +1,7 @@
 A list of common queries is provided below. If you are unable to find your issue in the list, please contact the provider of your EnviroHub equipment.
 
 1. [CM02 troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#cm02)
-2. [Senteos Portal troubleshooting]()
+2. [Senteos Portal troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#senteos)
 
 ***
 
