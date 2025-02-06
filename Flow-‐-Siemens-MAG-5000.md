@@ -49,7 +49,6 @@ The CM02 will automatically detect the sensor card is inserted. To confirm this,
 
 ### Calibration
 No calibration is required.\
-[Diagram MAG 5000 terminals 24 V & 230V labelled] [Diagram CM02 flow card terminals labelled]
 
 <p align="center">
   <img width=40% src="https://github.com/user-attachments/assets/ba45418f-7697-48ef-9308-58481871a0cb">
