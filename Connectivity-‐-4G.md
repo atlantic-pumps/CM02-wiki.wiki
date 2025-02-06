@@ -20,15 +20,15 @@ The antennas can be upgraded for areas with poor signal.
 ## Wiring & setup instructions
 > [!WARNING] 
 > Disconnect power from the CM02 before inserting cards. \
-> Antennas must be connected to the card before powering on.\
-> Card must be inserted in **slot 12** with the USB slot towards the bottom of the enclosure. See [____].
+> This card must be inserted in **slot 12** with the USB slot towards the bottom of the enclosure. 
 
 The 4G card is supplied as two PCBs: the base includes a SIM card slot and the upper comes with two PCB antennas.
-1. Stack the two PCBs if not already connected. The orientation must be correct - edges of the PCB cards should align.
+1. Stack the two PCBs if not already connected and connect the antennas. The orientation must be correct - edges of the PCB cards should align.
 2. Insert a SIM card into the `CM02-4G-Module` card.
 3. Insert the card into slot 12 on the board. This slot allocation is required to allow clearance for the double stacked PCB.
 4. Reroute other cables through other glands if necessary to maintain distance between them and the 4G antenna to prevent interference. 
-5. Switch on the CM02.  The  sensor will be automatically detected and will start reading -- -- . This will be displayed on the CM02 core board screen and in the app.
+5. Switch on the CM02.  The card will be automatically detected and the device will attempt to establish a data connection to the Senteos portal.
 
+[Diagram sim card location on 4G module]
 [Diagram showing slot 12 & orientation]
 [Image showing -- readings on screen & app]
