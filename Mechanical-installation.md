@@ -1,12 +1,14 @@
 # Mechanical installation
-The CM02 is mounted in an enclosure pre-drilled and tapped holes for installation and cable glands.
+The CM02 is mounted in an enclosure with pre-drilled and tapped holes for mechanical installation and electrical cable routing.
 
-The enclosure must be installed on a vertical surface and attached by four screws into the rear of the enclosure. The enclosure should be orientated with the glands located on the side and bottom faces.
+The enclosure must be installed on a vertical surface and attached by four screws into the rear of the enclosure. The enclosure should be orientated with the glands located on the side and bottom faces. The lid of the enclosure is removed by unscrewing the four screws in the front of the lid. Each gland aperture can be plugged or glanded.
+
+A CM02 enclosure will be supplied with one M16 gland and all other apertures plugged.
 
 > [!WARNING]
 > Only mount the enclosure in a vertical position to avoid the risk of water ingress. 
 
-The lid of the enclosure is removed by unscrewing the four screws in the front of the lid. Each gland aperture can be plugged or glanded. A CM02 enclosure will be supplied with one M16 gland and all other apertures plugged.
+
 
 | | Location | Fixture | Quantity |
 | :---: | :---: | :---: | :---: |
