@@ -91,16 +91,11 @@ All parameter inputs & outputs from cards inserted into the CM02 are listed here
 If a pH sensor is connected, the calibration process can be started by selecting `Calibrate`. Refer to the instructions [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410#calibration) for more information.
 
 ## Firmware updates
-Regular updates are released to the hardware and firmware of the CM02 and the software of the Senteos portal.
+Regular updates are released to the firmware of the CM02. The current firmware version can be found on the device homepage of the Envirohub Installer app or on the screen of the CM02 core board.
 
-The process to update firmware on the CM02 must be initiated by the user and is found below. The Senteos portal will update automatically for all users.
->[!NOTE]
-> The Updates Log can be found [here](https://github.com/user-attachments/assets/16edd02a-2861-406b-a998-ee2d5a0e459c)
+The recommended method to update the firmware on a CM02 core board is via the Envirohub Installer app. This can be completed without opening the enclosure of the CM02. For instances where this is not possible, such as the CM02 does not have a 4G card or working SIM card, firmware can also be updated via SD card. A third option exists using an Atmel-ICE to update the bootloaders as well as the firmware. Click [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Firmware-updates-via-SD-card-&-Atmel%E2%80%90ICE) for instructions on these alternative methods.
 
-The recommended method to update the firmware on the CM02 core board is via the Envirohub Installer app. This can be completed without opening the enclosure of the CM02.
-
-For instances where this is not possible, such as the CM02 does not have a 4G card or working SIM card, firmware can also be updated via SD card. A third option exists using an Atmel-ICE to update the bootloaders as well as the firmware. Click [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Firmware-updates-via-SD-card-&-Atmel%E2%80%90ICE) for instructions on these alternative methods.
-
+### Update via the app
 >[!NOTE]
 > This method requires an Android device with Bluetooth and a 4G module installed in the CM02.
 1. Connect power to the CM02 and wait at least 1 minute before continuing.
@@ -114,5 +109,8 @@ For instances where this is not possible, such as the CM02 does not have a 4G ca
 8. Select `Update`. The app will not show any feedback, but the CM02 core board screen will display `Updating`.
 9. The download should be complete after approximately 1 minute. The CM02 screen will restart.
 The update is now complete.
+
+### Updates Log
+The updates log for the CM02 and the Senteos portal can be found [here](https://github.com/user-attachments/assets/16edd02a-2861-406b-a998-ee2d5a0e459c).
 
 [diagram app screens][diagram firmware screen]
