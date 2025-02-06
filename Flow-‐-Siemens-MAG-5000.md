@@ -34,16 +34,15 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 | Earth/Ground | Earth/Ground |
 
 2. Feed the signal cable from flow meter through the appropriate gland in the CM02 enclosure.
-3. Select a flow card (labelled `FlowP-B`)
-4. Connect the wires from the flow meter sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+3. Connect the wires from the flow meter sensor into the terminals on the `FlowP-B` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 | Flow meter terminal | CM02 FlowP-B terminal|
 | :---: | :---: |
 | 57 | R |
 | 56 | S |
 
-
-5. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+4. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+5. Cut off all other coloured wires that are unused and ensure they cannot cause shorting.
 6. Switch on the CM02.\
 The CM02 will automatically detect the sensor card is inserted. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
