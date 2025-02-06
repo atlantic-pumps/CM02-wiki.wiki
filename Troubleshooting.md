@@ -24,10 +24,17 @@ C6. [Sensor is not calibrated]()\
 * Is the serial monitor set to the correct COM output? On a Windows PC, use `Device Manager` to identify the correct COM port. Under `View` select `Show hidden devices` and expand the `Ports (COM & LPT)` dropdown. Disconnect the USB cable from your PC then reconnect and identify the COM port that was disconnected.
 
 ### C3. App cannot connect
-* Is bluetooth enabled on your mobile device?
-* 
-### C4. Core board screen doesn't work.
-The core board includes a lid sensor that will switch off the screen when the enclosure lid is fitted. This is located between card slots 11 & 12. Check that no wires are obstructing this sensor and causing the screen to remain switched off when the lid is removed.
+* Is bluetooth enabled on the mobile device?
+* Is the CM02 switched on? [confirmed?] See 'CM02 will not switch on'
+* Are all cards and wires installed correctly in the CM02 core board? Remove the enclosure lid and check for causes of electrical shorts. A short may cause the CM02 to continually restart in an attempt to clear the fault and prevent a bluetooth connection from being established.
+
+### CM02 will not switch on
+* Is the power supply switched on?
+* Is the power supply card installed correctly? Remove the enclosure lid of the CM02. The card should be orientated the terminals directed towards the nearest edge of the enclosure. Refer to the [power supply card]() page for the wiring instructions. 
+
+### C4. Core board screen doesn't work
+* Is the CM02 switched on? [confirmed?] See 'CM02 will not switch on'
+* Is the lid sensor obstructed? The core board includes a lid sensor that will switch off the screen when the enclosure lid is closed to save power. This is located between card slots 11 & 12. Check that no wires are obstructing this sensor and causing the screen to remain switched off when the lid is removed.
 
 ### C5. Poor signal
 * Upgrade antennas...
