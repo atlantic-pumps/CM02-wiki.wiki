@@ -53,7 +53,7 @@ Upgrade the antennas for a compatible replacement. IPEX connectors are used.
 * Is the lid sensor obstructed? The core board includes a lid sensor that will switch off the screen when the enclosure lid is closed to save power. This is located between card slots 11 & 12. Check that no wires are obstructing this sensor and causing the screen to remain switched off when the lid is removed.
 
 ### C7. Sensor is not calibrated
-* Can the sensor be calibrated? The only sensor types used with the CM02 that can be calibrated are pH probes and the Phathom turbidity sensor. pH probes may require periodic recalibration - refer to the instructions on [pH sensor calibration](). The Phathom turbidity sensor is calibrated on dispatch from Atlantic Pumps and should not require recalibration.  No other sensor type can be recalibrated during their product life.
+* Can the sensor be calibrated? The only sensor types used with the CM02 that can be calibrated are pH probes and the Phathom turbidity sensor. pH probes may require periodic recalibration - refer to the instructions on [pH sensor calibration](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410#calibration). The Phathom turbidity sensor is calibrated on dispatch from Atlantic Pumps and should not require recalibration.  No other sensor type can be recalibrated during their product life.
 * Is the CM02 card faulty? Replace the CM02 card.
 
 ### C8. Turbidity not measuring correctly
