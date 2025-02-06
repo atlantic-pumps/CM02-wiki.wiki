@@ -85,6 +85,19 @@ A range of default system setups are provided which cover the majority of use ca
 <img src="https://github.com/user-attachments/assets/d6ed141e-4448-4548-bccd-eb60400b7958" width=50%>
 </p>
 
+## Envirohub TU02
+| Order | CM02 Card | Function |
+| :---: | :---: | :---: |
+|1|`PH1-A`|pH|
+|2|`FlowP-B`|Flowrate|
+|3|`Switch-A`|Selector switch input|
+|4|`SwitchOR-A`|Pump output and floatswitch input|
+|5|`SwitchOR-A`|Solenoid output|
+|6|`Dose85MP5-A`|2x Dosing pumps|
+|7|`SwitchOR-A`|Agitator output|
+|8|`PSU24-C`|24V DC power supply|
+|9|`4G Module`| 4G connectivity |
+
 ## Envirohub HL150
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
@@ -98,16 +111,3 @@ A range of default system setups are provided which cover the majority of use ca
 |8|`PanelPilot-A`|Touchscreen|
 |9|`PSU24-C`|24V DC power supply|
 |10|`4G Module`| 4G connectivity |
-
-## Envirohub TU02
-| Order | CM02 Card | Function |
-| :---: | :---: | :---: |
-|1|`PH1-A`|pH|
-|2|`FlowP-B`|Flowrate|
-|3|`Switch-A`|Selector switch input|
-|4|`SwitchOR-A`|Pump output and floatswitch input|
-|5|`SwitchOR-A`|Solenoid output|
-|6|`Dose85MP5-A`|2x Dosing pumps|
-|7|`SwitchOR-A`|Agitator output|
-|8|`PSU24-C`|24V DC power supply|
-|9|`4G Module`| 4G connectivity |
