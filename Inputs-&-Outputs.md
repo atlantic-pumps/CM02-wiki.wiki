@@ -27,7 +27,7 @@ The standard unit includes all the required cards to monitor flow, turbidity and
 [diagram standard unit contents]
 
 > [!TIP]
-> Use the EnrvioHub Installer app to view live data from a CM02 and configure system types.
+> Use the [EnviroHub Installer app](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App) to view live data from a CM02 and configure system types.
 
 ***
 
