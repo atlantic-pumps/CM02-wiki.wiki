@@ -39,4 +39,3 @@ The maximum switched output is 2.0A 250V AC / 30V DC. The input can accept volta
 6. Switch on the CM02.  The card will be automatically detected and the status of the input and output terminals be displayed on the CM02 core board screen and in the app.
 
 [Diagram showing wiring]
-[Image showing -- readings on screen & app]
