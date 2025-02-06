@@ -15,7 +15,13 @@ C6. [Sensor is not calibrated]()\
 * Is the sensor faulty? Remove the sensor from the installation, clean the sensor window and submerge in clean water. The sensor reading should drop to below 100 NTU.
 * Is the CM02 card faulty? Install a replacement card. 
 
-### 
+### Flow not measuring correctly
+
+### pH not measuring correctly
+
+### Total suspended solids not measuring correctly
+
+### Dissolved oxygen, 
 
 
 ### C1. Cannot detect inputs / outputs
