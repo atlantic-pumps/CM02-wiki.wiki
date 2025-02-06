@@ -73,6 +73,8 @@ Upgrade the antennas for a compatible replacement. IPEX connectors are used.
 * Is the CM02 card faulty? Replace the CM02 card.
 
 # Senteos
+For unresolved issues with the Senteos Portal, please contact the Senteos Portal admin user at your company or the provider of your EnviroHub equipment.
+
 S1. [Portal shows device is offline]()\
 S2. [Data not uploading / incorrect]()\
 S3. [User dashboard is blank]()\
@@ -89,25 +91,27 @@ S10. [Create custom action]()
 * Does the CM02 have a good 4G connection? A poor network connection will prevent data uploading to the Senteos portal and the device will be shown as offline. See [CM02 has poor / no network connection]() for further advice.
 * Is there an electrical short in the enclosure? Check for exposed wires. Cut off spare wires in multicore cable and insulate any exposed wires.
 ### S2. Data not uploading / incorrect
-
+* Is the sensor wired correctly to the CM02 card?
+* Is the CM02 card installed correctly?\
+See details on the specific flow parameter for further advice
 ### S3. User dashboard is blank
-When a user logs in for the first time, their dashboard view will be blank until they are assigned to a site.
+Is this the first time the user has logged in? When a user logs in for the first time, their dashboard view will be blank until they are assigned to a site.
 > At this stage, a user cannot be assigned to a site before they have logged in.
 ### S4. Cannot add a user to a site
-A user cannot be added to a site until they have logged into the Senteos portal for the first time.
+Has the user logged in before? A user cannot be added to a site until they have logged into the Senteos portal for the first time.
 ### S5. Cannot login
-Please contact your company administrator or Atlantic Pumps.
-### S6. Device location / info incorrect
+Contact the Senteos Portal admin user at your company or the provider of your EnviroHub equipment.
+### S6. Device location incorrect
+Is the device location set correctly in the Senteos Portal device settings? The CM02 does not have GPS. The option for `GPS Automatic Updates` must be unticked and the location manually inputted with what3words or longitude and latitude.
 ### S7. Data measured is incorrect
-For example, a measured parameter shows sharp spikes or the value is shown as out of limits when it is not.
+Refer to troubleshooting for the specific parameter.
 ### S8. Action button is greyed out
 Actions buttons are shown at the top of a device page (if any have been configured for that device). Only users assigned to the action in the admin portal are able to trigger the action. Action buttons will appear greyed out for unauthorised users.
-### S9. Editing an action
+### S9. Settings for a company, site, user, device, parameter or actions are incorrect 
 All entities - companies, sites, users, devices, parameters & actions - can be edited in the admin portal by the admin user.
-### S10. Create custom action
-Instructions on range of standard actions are available [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Online-Portal-%E2%80%90-Admin#how-to).\
-If you have requirement for an action that is not listed here, please contact Atlantic Pumps.
-*can't see my device
+### A device is missing from the portal
+* Is the device assigned to the correct site?
+* Is your user account assigned to same site as the device correct site?
 * can't see my site
 *4G No signal. Poor. 
 No data senteos. Card broken / unl=plugged. If sensor, card but wrong value. 
