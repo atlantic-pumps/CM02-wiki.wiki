@@ -16,12 +16,23 @@ C6. [Sensor is not calibrated]()\
 * Is the CM02 card faulty? Install a replacement card. 
 
 ### Flow not measuring correctly
+* Is the pulse per volume on the flowmeter set correctly? This must match the expected pulse per volume on the CM02. The default value on the CM02 is ....
+* Is the flowmeter full of water? The flowmeter will read incorrectly in a partially filled pipeline. The flowmeter should be installed in a location where continual, full submersion is guaranteed.
 
 ### pH not measuring correctly
+* Is the pH measuring unexpected high or low values? Check if there is a reason for the pH to be this value such as recent water pollution.
+* Is the sensor installed correctly? The sensor tip must be fully submerged and if installed in a pipe, the tip should protrude into the pipe cross-section to prevent air bubbles collecting. The optimum installation angle is 5 degrees from horizontal to prolong the life of the sensor but it will function at any angle steeper than this.
+* Has the sensor dried out? The sensor tip of a pH probe must be kept wet because a sensor will stop functioning if it dries out. A dry sensor might be revived by soaking the pH sensor in clean water for 1 hour. If not, the sensor must be replaced.
+* Is the probe calibrated? Follow the [pH sensor calibration instructions].
 
-### Total suspended solids not measuring correctly
+### Total suspended solids (TSS) not measuring correctly
+* Has the water sample been analysed in a lab? TSS is measured via turbidity. A lab analysis is required to determine the multiplier that maps NTU measured onto milligrams per litre.
+* Is the multiplier set correctly on the Senteos portal? 
 
-### Dissolved oxygen, 
+
+### Dissolved oxygen or redox not measuring correctly
+
+### Depth / Distance not measuring correctly
 
 
 ### C1. Cannot detect inputs / outputs
