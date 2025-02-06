@@ -54,7 +54,7 @@ Refer to the [turbidity troubleshooting]() for further advice.
 
 ### CM02 will not switch on
 * Is the power supply switched on?
-* Is the power supply card installed correctly? Remove the enclosure lid of the CM02. The card should be orientated the terminals directed towards the nearest edge of the enclosure. Refer to the [power supply card]() page for the wiring instructions. 
+* Is the power supply card installed correctly? The card should be orientated with the terminals directed towards the nearest edge of the enclosure. Refer to the [power supply card]() page for the wiring instructions. 
 
 ### C4. Core board screen doesn't work
 * Is the CM02 switched on? [confirmed?] See 'CM02 will not switch on'
@@ -69,7 +69,7 @@ Confirm the 4G signal strength in the EnviroHub Installer. Signal strength is sh
 Upgrade the antennas for a compatible replacement. IPEX connectors are used. 
 
 ### C6. Sensor is not calibrated
-* Can the sensor be calibrated? The only sensor types used with the CM02 that can be calibrated are pH probes and the Phathom turbidity sensor. pH probes may require periodic recalibration - refer to the instructiosn on [pH sensor calibration](). The Phathom turbidity sensor is calibrated on dispatch from Atlantic Pumps and should not require recalibration.  No other sensor type can be recalibrated during their product life.
+* Can the sensor be calibrated? The only sensor types used with the CM02 that can be calibrated are pH probes and the Phathom turbidity sensor. pH probes may require periodic recalibration - refer to the instructions on [pH sensor calibration](). The Phathom turbidity sensor is calibrated on dispatch from Atlantic Pumps and should not require recalibration.  No other sensor type can be recalibrated during their product life.
 * Is the CM02 card faulty? Replace the CM02 card.
 
 # Senteos
@@ -85,7 +85,9 @@ S9. [Editing an action]()\
 S10. [Create custom action]()
 
 ### S1. Portal shows device is offline
-jammed up
+* Is the CM02 switched on?
+* Does the CM02 have a good 4G connection? A poor network connection will prevent data uploading to the Senteos portal and the device will be shown as offline. See [CM02 has poor / no network connection]() for further advice.
+* Is there an electrical short in the enclosure? Check for exposed wires. Cut off spare wires in multicore cable and insulate any exposed wires.
 ### S2. Data not uploading / incorrect
 ### S3. User dashboard is blank
 When a user logs in for the first time, their dashboard view will be blank until they are assigned to a site.
