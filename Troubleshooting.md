@@ -6,19 +6,21 @@ A list of common queries is provided below. If you are unable to find your issue
 ***
 
 # CM02
-C1. [CM02 will not switch on]()\
-C2. [Cannot detect inputs / outputs]()\
-C3. [USB cannot connect]()\
-C4. [App cannot connect]()\
-C5. [Core board screen doesn't work]()\
-C6. [Poor signal]()\
-C7. [Sensor is not calibrated]()\
-C8. [Turbidity not measuring correctly]()\
-C9. [Flow not measuring correctly]()\
-C10. [pH not measuring correctly]()\
-C11. [Total suspended solids (TSS) not measuring correctly]()\
-C12. [Dissolved oxygen or redox not measuring correctly]()\
-C13. [Depth / Distance not measuring correctly]()\
+|||
+| :---: | --- |
+|C1.|[CM02 will not switch on]()|
+|C2.|[Cannot detect inputs / outputs]()|
+|C3.|[USB cannot connect]()|
+|C4.|[App cannot connect]()|
+|C5.|[Core board screen doesn't work]()|
+|C6.|[Poor signal]()|
+|C7.|[Sensor is not calibrated]()|
+|C8.|[Turbidity not measuring correctly]()|
+|C9.|[Flow not measuring correctly]()|
+|C10.|[pH not measuring correctly]()|
+|C11.|[Total suspended solids (TSS) not measuring correctly]()|
+|C12.|[Dissolved oxygen or redox not measuring correctly]()|
+|C13.|[Depth / Distance not measuring correctly]()|
 
 ### C1. CM02 will not switch on
 * Is the power supply switched on?
@@ -88,15 +90,17 @@ Refer to the [turbidity troubleshooting]() for further advice.
 # Senteos
 For unresolved issues with the Senteos Portal, please contact the Senteos Portal admin user at your company or the provider of your EnviroHub equipment.
 
-S1. [Cannot login]()\
-S2. [Portal shows device offline]()\
-S3. [Data not uploading / incorrect]()\
-S4. [User dashboard is blank]()\
-S5. [Settings for a company, site, user, device, parameter or actions are incorrect]()\
-S6. [Cannot add a user to a site]()\
-S7. [Device missing from the portal]()\
-S8. [Device location incorrect]()\
-S9. [Action button is greyed out]()\
+|||
+| :---: | --- |
+|S1.|[Cannot login]()|
+|S2.|[Portal shows device offline]()|
+|S3.|[Data not uploading / incorrect]()|
+|S4.|[User dashboard is blank]()|
+|S5.|[Settings for a company, site, user, device, parameter or actions are incorrect]()|
+|S6.|[Cannot add a user to a site]()|
+|S7.|[Device missing from the portal]()|
+|S8.|[Device location incorrect]()|
+|S9.|[Action button is greyed out]()|
 
 ### S1. Cannot login
 Contact the Senteos Portal admin user at your company or the provider of your EnviroHub equipment.
