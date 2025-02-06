@@ -8,7 +8,7 @@ A list of common queries is provided below. If you are unable to find your issue
 # CM02
 |||
 | :---: | --- |
-|C1.|[CM02 will not switch on]()|
+|C1.|[CM02 will not switch on](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c1-cm02-will-not-switch-on)|
 |C2.|[Cannot detect inputs / outputs]()|
 |C3.|[USB cannot connect]()|
 |C4.|[App cannot connect]()|
