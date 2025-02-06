@@ -24,20 +24,17 @@ Reverse voltage rectification is included. Overcurrent protection is also includ
 ## Wiring & setup instructions
 > [!WARNING]
 > Disconnect power from the CM02 before inserting cards.\
-> Card must be inserted in correct orientation and location. See [____].
+
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
-2. Select a turbidity card (labelled `CM02-PSU24`)
-3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+2. Connect the wires from the turbidity sensor into the terminals on the `CM02-PSU24` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 | Connection | `CM02-PSU24` Terminals |
 | :---: | :---:|
 | 24V DC | 24V |
 | 0V | - |
 
-4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
-5. Insert the --- card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-6. Switch on the CM02.  The  sensor will be automatically detected and will start reading -- -- . This will be displayed on the CM02 core board screen and in the app.
+3. Cut off all other wires that are unused and ensure they cannot cause shorting.
+4. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+5. Switch on the CM02. The supply voltage will be displayed on the CM02 core board screen and in the app.
 
-[Diagram showing card label]
 [Diagram showing wiring]
-[Image showing -- readings on screen & app]
