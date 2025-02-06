@@ -93,15 +93,15 @@ For unresolved issues with the Senteos Portal, please contact the Senteos Portal
 
 |||
 | :---: | --- |
-|S1.|[Cannot login]()|
-|S2.|[Portal shows device offline]()|
-|S3.|[Data not uploading / incorrect]()|
-|S4.|[User dashboard is blank]()|
-|S5.|[Settings for a company, site, user, device, parameter or actions are incorrect]()|
-|S6.|[Cannot add a user to a site]()|
-|S7.|[Device missing from the portal]()|
-|S8.|[Device location incorrect]()|
-|S9.|[Action button is greyed out]()|
+|S1.|[Cannot login](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s1-cannot-login)|
+|S2.|[Portal shows device offline](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s2-portal-shows-device-is-offline)|
+|S3.|[Data not uploading / incorrect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s3-data-not-uploading--incorrect)|
+|S4.|[User dashboard is blank](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s4-user-dashboard-is-blank)|
+|S5.|[Settings for a company, site, user, device, parameter or actions are incorrect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s5-settings-for-a-company-site-user-device-parameter-or-actions-are-incorrect)|
+|S6.|[Cannot add a user to a site](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s6-cannot-add-a-user-to-a-site)|
+|S7.|[Device missing from the portal](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s7-device-missing-from-the-portal)|
+|S8.|[Device location incorrect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s8-device-location-incorrect)|
+|S9.|[Action button is greyed out](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s9-action-button-is-greyed-out)|
 
 ### S1. Cannot login
 Contact the Senteos Portal admin user at your company or the provider of your EnviroHub equipment.
