@@ -10,7 +10,7 @@ A list of common queries is provided below. If you are unable to find your issue
 | :---: | --- |
 |C1.|[CM02 will not switch on](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c1-cm02-will-not-switch-on)|
 |C2.|[Cannot detect inputs / outputs](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c2-cannot-detect-inputs--outputs)|
-|C3.|[Poor / no network connection]()|
+|C3.|[Poor / no network connection](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c3-poor--no-network-connection)|
 |C4.|[App cannot connect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c4-app-cannot-connect)|
 |C5.|[USB cannot connect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c3-cm02-has-poor--no-network-connection)|
 |C6.|[Core board screen doesn't work]()|
