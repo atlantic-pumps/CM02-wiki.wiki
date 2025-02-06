@@ -28,8 +28,8 @@ A list of common queries is provided below. If you are unable to find your issue
 
 ### C2. Cannot detect inputs / outputs
 * Is the CM02 switched on?
-* Is the input / output wired correctly? Refer to the relevant [CM02 card pages]() for wiring instructions.
-* Is the card installed correctly? The card must be installed in the correct orientation with the terminals directed towards the nearest edge of the enclosure. Some cards must also be installed in specific card slots - refer to the relevant [CM02 card pages]() for instructions.
+* Is the input / output wired correctly? Refer to the relevant [CM02 card pages](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#available-inputs--outputs) for wiring instructions.
+* Is the card installed correctly? The card must be installed in the correct orientation with the terminals directed towards the nearest edge of the enclosure. Some cards must also be installed in specific card slots - refer to the relevant [CM02 card pages](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#available-inputs--outputs) for instructions.
 
 ### C3. Poor / no network connection 
 * Is a 4G module card installed? This is required for a 4G connection.
