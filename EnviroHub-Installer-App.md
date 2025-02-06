@@ -11,7 +11,7 @@ The app can be found on the [Google Play Store](https://play.google.com/store/ap
 
 1. [Connect to a device](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#connect-to-a-device)
 2. [Device homescreen](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#device-homescreen)
-3. [State machines]()
+3. [State machines](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#state-machines)
 4. [Configurators]()
 5. [Card parameters]()
 
