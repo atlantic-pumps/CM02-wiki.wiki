@@ -18,8 +18,6 @@
 <img src="https://github.com/user-attachments/assets/21f6c9fb-a36d-4426-9a8b-b95963f8118f" width=50%>
 </p>
 
-[diagram firmware screen]
-
 ### Firmware update via Atmel-ICE
 This method will update the CM02 core board bootloaders as well as the firmware.
 1. Remove all cards from the CM02 apart from the power supply card.
@@ -35,5 +33,3 @@ This method will update the CM02 core board bootloaders as well as the firmware.
 <p align="center">
 <img src="https://github.com/user-attachments/assets/f95511e0-67a2-408d-b4b8-56058116cb05" width=50%>
 </p>
-
-[diagram firmware screen]
