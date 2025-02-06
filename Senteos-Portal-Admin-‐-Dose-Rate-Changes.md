@@ -27,7 +27,7 @@ Once logged in, you can proceed to adding an "Action" which will trigger dose ra
 6. For `Type` select `Analogue`.
 7. For `Input type` select `Number`.
 8. Leave `Units` blank.
-9. In `Authorised users` select the users who are permitted to change the dose rate.
+9. In `Authorised users` select the users who are permitted to change the dose rate. Any users not added here will see the action button greyed out on the device page.
 10. In `Min value` enter a suitable maximum dose rate factor (all factors are negative so the lowest value is the maximum dose rate). For example -0.00005 would be a limit of 50ml / m3.
 11. In `Max value` enter a suitable minimum dose rate factor. For example 0.0 would allow the dose rate to be reduced to zero.
 12. In `Step` enter a suitable step size. For example 0.000001 would allow dose rate to be adjusted by one volumetric part per million.
