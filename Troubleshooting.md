@@ -13,14 +13,14 @@ A list of common queries is provided below. If you are unable to find your issue
 |C3.|[Poor / no network connection](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c3-poor--no-network-connection)|
 |C4.|[App cannot connect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c4-app-cannot-connect)|
 |C5.|[USB cannot connect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c5-usb-cannot-connect-for-firmware-update)|
-|C6.|[Core board screen doesn't work]()|
-|C7.|[Sensor is not calibrated]()|
-|C8.|[Turbidity not measuring correctly]()|
-|C9.|[Flow not measuring correctly]()|
-|C10.|[pH not measuring correctly]()|
-|C11.|[Total suspended solids (TSS) not measuring correctly]()|
-|C12.|[Dissolved oxygen or redox not measuring correctly]()|
-|C13.|[Depth / Distance not measuring correctly]()|
+|C6.|[Core board screen doesn't work](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c6-core-board-screen-doesnt-work)|
+|C7.|[Sensor is not calibrated](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/_edit#c7-sensor-is-not-calibrated)|
+|C8.|[Turbidity not measuring correctly](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/_edit#c8-turbidity-not-measuring-correctly)|
+|C9.|[Flow not measuring correctly](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/_edit#c9-flow-not-measuring-correctly)|
+|C10.|[pH not measuring correctly](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/_edit#c10-ph-not-measuring-correctly)|
+|C11.|[Total suspended solids (TSS) not measuring correctly](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/_edit#c11-total-suspended-solids-tss-not-measuring-correctly)|
+|C12.|[Dissolved oxygen or redox not measuring correctly](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/_edit#c12-dissolved-oxygen-or-redox-not-measuring-correctly)|
+|C13.|[Depth / Distance not measuring correctly](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/_edit#c13-depth--distance-not-measuring-correctly)|
 
 ### C1. CM02 will not switch on
 * Is the power supply switched on?
