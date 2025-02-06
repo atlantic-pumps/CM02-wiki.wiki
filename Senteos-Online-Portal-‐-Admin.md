@@ -22,7 +22,7 @@ The following user types are available within the Senteos portal:
 | Admin | System administrator for management of sites & users on the portal | Assigned to a company |
 
 ## Log in as an admin
-1. Go to https://api.senteosengine.com/admin/login
+1. Go to https://api.senteosengine.com/admin/login or select the `Settings` gear icon in the left sidebar of the Senteos Portal.
 2. Enter your username and password. This is the same as your Senteos portal login.
 
 A page titled `"XYZ Company" Administration` should be displayed.
@@ -32,7 +32,7 @@ A page titled `"XYZ Company" Administration` should be displayed.
   <img width=40% src="https://github.com/user-attachments/assets/801ac6a7-9de3-4c94-a174-8768053bb1cf">
 </p>
 
-
+[diagram settings gear]
 
 # How to...
 ### [Setup & remove entities (companies, sites, users, devices & parameters)](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-%E2%80%90-Setup-&-remove-entities)
