@@ -39,5 +39,3 @@ The cable supplied with the Aqualabo turbidity sensor may not be long enough for
 
 ### Calibration
 No calibration is required.
-
-[Image showing turbidity readings on screen & app]
