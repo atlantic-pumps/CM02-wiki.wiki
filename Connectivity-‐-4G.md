@@ -30,4 +30,3 @@ The 4G card is supplied as a stack of two PCBs: the base card includes a SIM car
 
 [Diagram sim card location on 4G module]
 [Diagram showing slot 12 & orientation]
-[Image showing -- readings on screen & app]
