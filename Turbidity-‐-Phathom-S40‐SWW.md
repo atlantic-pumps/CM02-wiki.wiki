@@ -17,11 +17,10 @@ Total suspended solids is also measured via turbidity. Lab analysis of a sample 
 
 ## Wiring & setup instructions
 > [!WARNING]
-> Disconnect power from the CM02 before inserting cards.\
-> Card must be inserted in correct orientation and location. See [____].
+> Disconnect power from the CM02 before inserting cards.
+
 1. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure.
-2. Select a turbidity card (labelled `CM02-Phathom`)
-3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+2. Connect the wires from the turbidity sensor into the terminals on the `CM02-Phathom` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 | Wire colour | `CM02-Phathom` Terminal label|
 | :---: | :---:|
@@ -30,13 +29,12 @@ Total suspended solids is also measured via turbidity. Lab analysis of a sample 
 | Yellow | Yellow |
 | Black | Black |
 
-4. Cut off all other coloured wires that are unused and ensure they cannot cause shorting.
-5. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-6. Switch on the CM02.\
+3. Cut off all other coloured wires that are unused and ensure they cannot cause shorting.
+4. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+5. Switch on the CM02.\
 The turbidity card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 ### Calibration
 No calibration is required.
-[Diagram showing card label]
-[Diagram showing wiring]
-[Image showing turbidity readings on screen & app]
+
+[Diagram showing card wiring]
