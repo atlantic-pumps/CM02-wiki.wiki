@@ -88,16 +88,15 @@ Refer to the [turbidity troubleshooting]() for further advice.
 # Senteos
 For unresolved issues with the Senteos Portal, please contact the Senteos Portal admin user at your company or the provider of your EnviroHub equipment.
 
-S1. [Portal shows device is offline]()\
-S2. [Data not uploading / incorrect]()\
-S3. [User dashboard is blank]()\
-S4. [Cannot add a user to a site]()\
-S5. [Cannot login]()\
-S6. [Device location / info incorrect]()\
-S7. [Data measured is incorrect]()\
-S8. [Action button is greyed out]()\
-S9. [Editing an action]()\
-S10. [Create custom action]()
+S1. [Cannot login]()\
+S2. [Portal shows device offline]()\
+S3. [Data not uploading / incorrect]()\
+S4. [User dashboard is blank]()\
+S5. [Settings for a company, site, user, device, parameter or actions are incorrect]()\
+S6. [Cannot add a user to a site]()\
+S7. [Device missing from the portal]()\
+S8. [Device location incorrect]()\
+S9. [Action button is greyed out]()\
 
 ### S1. Cannot login
 Contact the Senteos Portal admin user at your company or the provider of your EnviroHub equipment.
@@ -108,29 +107,27 @@ Contact the Senteos Portal admin user at your company or the provider of your En
 * Is there an electrical short in the enclosure? Check for exposed wires. Cut off spare wires in multicore cable and insulate any exposed wires.
 
 ### S3. Data not uploading / incorrect
+* Is the device online? See [Portal shows device is offline] for more advice.
 * Is the sensor wired correctly to the CM02 card?
-* Is the CM02 card installed correctly?\
+* Is the CM02 card installed correctly?
 See details on the specific flow parameter for further advice
 
 ### S4. User dashboard is blank
 Is this the first time the user has logged in? When a user logs in for the first time, their dashboard view will be blank until they are assigned to a site.
-> At this stage, a user cannot be assigned to a site before they have logged in.
+> A user cannot be assigned to a site before they have logged in.
 
-### S5. Cannot add a user to a site
-Has the user logged in before? A user cannot be added to a site until they have logged into the Senteos portal for the first time.
-
-### S6. Settings for a company, site, user, device, parameter or actions are incorrect 
+### S5. Settings for a company, site, user, device, parameter or actions are incorrect 
 All entities - companies, sites, users, devices, parameters & actions - can be edited in the admin portal by the admin user.
 
-### S7. A device is missing from the portal
+### S6. Cannot add a user to a site
+Has the user logged in before? A user cannot be added to a site until they have logged into the Senteos portal for the first time.
+
+### S7. Device missing from the portal
 * Is the device assigned to the correct site? If the device is assigned to the incorrect site then it will not display on the dashboard. This setting can be changed by the admin user at your company or the provider of your EnviroHub equipment.
 * Is the user account assigned to the correct site? If the user account is not assigned to the same site as the device then it will not display on the user dashboard. This setting can be changed by the admin user at your company or the provider of your EnviroHub equipment.
 
 ### S8. Device location incorrect
 Is the device location set correctly in the Senteos Portal device settings? The CM02 does not have GPS. The option for `GPS Automatic Updates` must be unticked and the location manually inputted with what3words or longitude and latitude.
 
-### S9. Data measured is incorrect
-Refer to troubleshooting for the specific parameter.
-
-### S10. Action button is greyed out
+### S9. Action button is greyed out
 Actions buttons are shown at the top of a device page (if any have been configured for that device). Only users assigned to the action in the admin portal are able to trigger the action. Action buttons will appear greyed out for unauthorised users.
