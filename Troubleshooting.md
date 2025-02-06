@@ -64,7 +64,7 @@ Upgrade the antennas for a compatible replacement. IPEX connectors are used.
 * Is the CM02 card faulty? Install a replacement card. 
 
 ### C9. Flow not measuring correctly
-* Is the pulse per volume on the flowmeter set correctly? This must match the expected pulse per volume on the CM02. The default value on the CM02 is ....
+* Is the pulse per volume on the flowmeter set correctly? This must match the expected pulse per volume on the CM02. The default value on the CM02 is 100 litres (0.1 m3) per pulse.
 * Is the flowmeter full of water? The flowmeter will read incorrectly in a partially filled pipeline. The flowmeter should be installed in a location where continual, full submersion is guaranteed.
 * Is the flowmeter installed correctly? Typically flowmeters require straight pipe length upstream equal to five pipe diameters and downstream of 3 pipe diameters. Siemens MAG flowmeter may operate correctly with less.
 
