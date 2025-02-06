@@ -32,3 +32,5 @@ For unauthorised users, the input will be greyed out.
 
 ## Triggering the zero flow action
 Once the dose rate action has been created, this action will be shown in the `Actions` window of the Senteos Portal admin. The action will have the name that was assigned in the setup. This will send a command to the device to zero the flow. When the device is next online (typically immediately), the device will carry out the requested action and then return the portal switch to the `off` position.
+
+[image action button]
