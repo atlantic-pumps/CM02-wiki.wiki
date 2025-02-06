@@ -18,7 +18,7 @@ The total flow recorded by a flowmeter can be reset to zero on the Senteos Porta
 [image actions window]
 [image actions setup window]
 ## Editing the dose rate action
-[How to edit an action that is created]
+To edit the dose rate action, select `Actions` on the Senteos portal admin homepage and select the dose rate to be edited. Update the settings required and select `Save`.
 
 ## Triggering the dose rate action
 Once the dose rate action has been created, this action will be shown in the `Actions` window of the Senteos Portal admin. The action will have the name that was assigned in the setup.
