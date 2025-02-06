@@ -29,13 +29,11 @@ The standard unit includes all the required cards to monitor flow, turbidity and
 ***
 
 # Available Inputs & Outputs
-The status screen & bluetooth connectivity are included within the core board.
-In general, cards are specific to the manufacturer and model of the input/output component to automate the setup processes so the correct card must be used.
+The input and output components that can be connected to the CM02 are listed below alongside the CM02 card required to connect that component. When a new card is installed, the CM02 will automatically identify the component and card that have been connected without any additional input from the user. If the component is a sensor, measured data is immediately available for upload to the cloud.
 
-Follow the links in the list below for more information on the setup and card requirements for the input / output you would like to control.
 > [!NOTE]
-> A power supply card is required.\
-A 4G module card is required for remote control or monitoring. Bluetooth connectivity for local communication with the app is included within the core board.
+> A power supply card is required for all systems.\
+A 4G module card is required for remote control or monitoring. Bluetooth connectivity for local communication with the EnviroHub Installer app is included within the core board.
 
 ## Actuation
 
