@@ -111,6 +111,6 @@ The recommended method to update the firmware on a CM02 core board is via the En
 The update is now complete.
 
 ### Updates Log
-The updates log for the CM02 and the Senteos portal can be found [here](https://github.com/user-attachments/assets/16edd02a-2861-406b-a998-ee2d5a0e459c).
+The updates log for the CM02 and the Senteos portal can be found [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updates-Log).
 
 [diagram app screens][diagram firmware screen]
