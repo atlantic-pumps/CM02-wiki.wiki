@@ -108,7 +108,7 @@ Contact the Senteos Portal admin user at your company or the provider of your En
 
 ### S2. Portal shows device is offline
 * Is the CM02 switched on?
-* Does the CM02 have a good 4G connection? A poor network connection will prevent data uploading to the Senteos portal and the device will be shown as offline. See [CM02 has poor / no network connection]() for further advice.
+* Does the CM02 have a good 4G connection? A poor network connection will prevent data uploading to the Senteos portal and the device will be shown as offline. See [CM02 has poor / no network connection](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c3-poor--no-network-connection) for further advice.
 * Is there an electrical short in the enclosure? Check for exposed wires. Cut off spare wires in multicore cable and insulate any exposed wires.
 
 ### S3. Data not uploading / incorrect
