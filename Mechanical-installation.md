@@ -17,5 +17,9 @@ The lid of the enclosure can be removed by unscrewing the screws in each corner.
 | 5 | M12 gland aperture | M12x1.5 gland or M12x1.5 plug |  | 3 |
 
 [label screw holes & sizes too?]
+<p align="center">
+<img src="https://github.com/user-attachments/assets/95aa68dd-9c76-4c7d-8a01-d84ff4c54595" width=50%>
+</p>
+
 ![CM02 Enclosure holes](https://github.com/user-attachments/assets/729f6aca-706e-4f71-b7f9-ae372a4a382d)
 
