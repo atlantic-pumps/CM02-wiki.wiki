@@ -20,11 +20,10 @@ The maximum switched output is 2.0A 250V AC / 30V DC. The input can accept volta
 
 ## Wiring & setup instructions
 > [!WARNING]
-> Disconnect power from the CM02 before inserting cards.\
+> Disconnect power from the CM02 before inserting cards.
 
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
-2. Select a turbidity card (labelled `CM02-SwitchOR`)
-3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+2. Connect the wires from the actuator into the terminals on the card `CM02-SwitchOR`. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 | Connections | `CM02-SwitchOR` Terminals |
 | :---: | :---:|
@@ -33,8 +32,11 @@ The maximum switched output is 2.0A 250V AC / 30V DC. The input can accept volta
 | Feedback input | Return |
 | Output signal | Source|
 
-4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
-5. Insert the --- card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+4. Cut off and insulate any exposed wires to prevent shorting.
+> [!NOTE]
+> Actuator cards including the `CM02-SwitchOR` must be inserted in the correct position on the core board. This is to for the CM02 to identify the correct output where more than one of the same card is installed. Refer to this list for the card locations in standard setups.
+5. The `CM02-SwitchOR` card must be inserted in the correct position on the 
+Insert the --- card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 6. Switch on the CM02.  The  sensor will be automatically detected and will start reading -- -- . This will be displayed on the CM02 core board screen and in the app.
 
 [Diagram showing card label]
