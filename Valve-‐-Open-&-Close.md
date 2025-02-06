@@ -18,11 +18,10 @@ This will connect a wide range of 24VDC actuated valves to be controlled by the 
 
 ## Wiring & setup instructions
 > [!WARNING]
-> Disconnect power from the CM02 before inserting cards.\
-> Card must be inserted in correct orientation and location. See [____].
+> Disconnect power from the CM02 before inserting cards.
+
 1. Feed the cable from the valve through the appropriate gland in the CM02 enclosure.
 2. Connect the wires from the valve into the terminals on the `CM02-Valve24DC` card. Use a small flathead screwdriver to depress the orange tab on each terminal as the wires are inserted.
-
 
 > [!NOTE]
 > This card is compatible with a wide range of valves, each requiring different supplies & signals to actuate.Refer to the valve datasheet for wiring requirements.\  
@@ -43,9 +42,11 @@ NC (normally closed) should be connected to the default state that the valve sho
 | `Fully Closed` | FC |
 
 4. Cut off any other unused wires to prevent shorting.
+> [!NOTE]
+> Actuator cards including the `CM02-Valve24DC` must be inserted in the correct position on the core board. This is to for the CM02 to identify the correct output where more than one of the same card is installed. Refer to the card locations for [standard configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#standard-setup-configurations).
 5. Insert the valve card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 6. Switch on the CM02.\
-The valve card will be automatically detected. To confirm this, the installer app will display the new valve on the home screen and the core board screen will add this valve to the cycling display of status updates.
+The valve card will be automatically detected. To confirm this, the app will display the new valve on the home screen and the core board screen will add this valve to the cycling display of status updates.
 
 ### Calibration
 No calibration is required.
