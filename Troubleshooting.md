@@ -41,7 +41,7 @@ Upgrade the antennas for a compatible replacement. IPEX connectors are used.
 
 ### C4. App cannot connect
 * Is bluetooth enabled on the mobile device?
-* Is the CM02 switched on? [confirmed?] See 'CM02 will not switch on'
+* Is the CM02 switched on? [confirmed?] See [CM02 will not switch on](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c1-cm02-will-not-switch-on)
 * Are all cards and wires installed correctly in the CM02 core board? Remove the enclosure lid and check for causes of electrical shorts. A short may cause the CM02 to continually restart in an attempt to clear the fault and prevent a bluetooth connection from being established.
 
 ### C5. USB cannot connect for firmware update
