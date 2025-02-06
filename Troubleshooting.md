@@ -35,7 +35,7 @@ A list of common queries is provided below. If you are unable to find your issue
 * Is a 4G module card installed? This is required for a 4G connection.
 * Is the 4G module card installed correctly? Check the installation instructions on the [4G module card page]. The card must be installed in card slot 12 on the core board with the USB directed towards the bottom edge of the enclosure. Cables should not be routed across / near the antennas to avoid signal interference.
 * Is a SIM card installed in the 4G module card?
-* Is the signal strength listed as poor in the EnviroHub Installer app? Connect the app to the device. The signal strength will be displayed in the parameters. Confirm the 4G signal strength in the EnviroHub Installer. Signal strength is shown on the device homepage under parameters once the app is connected to a device. The antennas on the 4G module can be upgraded with compatible replacements for enhanced network connection.
+* Is the signal strength listed as poor in the EnviroHub Installer app? Connect the EnviroHub Installer app to the device. Signal strength is shown on the device homepage under parameters once the app is connected to a device. The antennas on the 4G module can be upgraded with compatible replacements for enhanced network connection.
 * Is the network coverage poor? If the SIM card provider is known, check their coverage map. The SIM card can be exchanged for a different provider
 
 ### C4. App cannot connect
