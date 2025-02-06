@@ -9,15 +9,16 @@ The Envirohub Installer app allows a mobile device to connect to a CM02 via Blue
 
 The app can be found on the [Google Play Store](https://play.google.com/store/apps/details?id=com.atlanticpumps.envirohubinstaller&hl=en) by searching for `EnviroHub Installer`. 
 
-[Connect to a device]()\
-[Device homescreen]()\
-[State machines]()\
-[Configurators]()\
-[Card parameters]()\
+1. [Connect to a device]()
+2. [Device homescreen]()
+3. [State machines]()
+4. [Configurators]()
+5. [Card parameters]()
 
 ## Connect to a device
 The CM02 must be switched on.
-1. Connect power to the CM02. Open the EnviroHub CM02 Installer app and switch on bluetooth. Location permissions may be requested which are necessary to obtain Bluetooth permissions.  Location data is not tracked or recorded.
+1. Connect power to the CM02. Open the EnviroHub CM02 Installer app and switch on bluetooth.\
+Location permissions may be requested which are necessary to obtain Bluetooth permissions.  Location data is not tracked or recorded.
 2. Select `Search`. A list of nearby CM02 devices will be displayed, labelled as `EHCM02-XXX` where `XXX` is the serial number of the CM02 device.
 3. Select `Connect` and wait for up to 15 seconds for all peripheral data to appear on the screen.
 
