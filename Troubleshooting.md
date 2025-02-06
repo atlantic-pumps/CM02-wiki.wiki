@@ -110,12 +110,5 @@ Actions buttons are shown at the top of a device page (if any have been configur
 ### S9. Settings for a company, site, user, device, parameter or actions are incorrect 
 All entities - companies, sites, users, devices, parameters & actions - can be edited in the admin portal by the admin user.
 ### A device is missing from the portal
-* Is the device assigned to the correct site?
-* Is your user account assigned to same site as the device correct site?
-* can't see my site
-*4G No signal. Poor. 
-No data senteos. Card broken / unl=plugged. If sensor, card but wrong value. 
-Contact supplier’s admin.
-CM02 location wrong. No GPS so do not tick GPD auto updates. Update CM02 location everytime.
-
-pH probe dry. Reports same value continuously. 
+* Is the device assigned to the correct site? If the device is assigned to the incorrect site then it will not display on the dashboard. This setting can be changed by the admin user at your company or the provider of your EnviroHub equipment.
+* Is the user account assigned to the correct site? If the user account is not assigned to the same site as the device then it will not display on the user dashboard. This setting can be changed by the admin user at your company or the provider of your EnviroHub equipment.
