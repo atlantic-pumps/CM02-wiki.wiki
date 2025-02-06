@@ -21,7 +21,7 @@ The maximum switched output is 2.0A 250V AC / 30V DC. The input can accept volta
 ## Wiring & setup instructions
 > [!WARNING]
 > Disconnect power from the CM02 before inserting cards.\
-> Card must be inserted in correct orientation and location. See [____].
+
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
 2. Select a turbidity card (labelled `CM02-SwitchOR`)
 3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
@@ -31,7 +31,7 @@ The maximum switched output is 2.0A 250V AC / 30V DC. The input can accept volta
 | Positive | NO |
 | Negative | COM |
 | Feedback input | Return |
-|  | Source|
+| Output signal | Source|
 
 4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
 5. Insert the --- card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
