@@ -13,7 +13,7 @@ A list of common queries is provided below. If you are unable to find your issue
 |C3.|[USB cannot connect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c3-cm02-has-poor--no-network-connection)|
 |C4.|[App cannot connect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c4-app-cannot-connect)|
 |C5.|[Core board screen doesn't work]()|
-|C6.|[Poor signal]()|
+|C6.|[Poor / no network connection]()|
 |C7.|[Sensor is not calibrated]()|
 |C8.|[Turbidity not measuring correctly]()|
 |C9.|[Flow not measuring correctly]()|
@@ -31,7 +31,7 @@ A list of common queries is provided below. If you are unable to find your issue
 * Is the input / output wired correctly? Refer to the relevant [CM02 card pages]() for wiring instructions.
 * Is the card installed correctly? The card must be installed in the correct orientation with the terminals directed towards the nearest edge of the enclosure. Some cards must also be installed in specific card slots - refer to the relevant [CM02 card pages]() for instructions.
 
-### C3. CM02 has poor / no network connection 
+### C3. Poor / no network connection 
 * Is a 4G module card installed? This is required for a 4G connection.
 * Is the 4G module card installed correctly? Check the installation instructions on the [4G module card page]. The card must be installed in card slot 12 on the core board with the USB directed towards the bottom edge of the enclosure. Cables should not be routed across / near the antennas to avoid signal interference.
 * Is a SIM card installed in the 4G module card?
