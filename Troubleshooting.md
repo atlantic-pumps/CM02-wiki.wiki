@@ -42,13 +42,11 @@ C6. [Sensor is not calibrated]()\
 * Is a SIM card installed in the 4G module card?
 Confirm the 4G signal strength in the EnviroHub Installer. Signal strength is shown on the device homepage under parameters once the app is connected to a device. 
 * Is the signal coverage poor? If the SIM card provider is known, check their coverage map. The SIM card can be exchanged for a different provider
-Upgrade the antennas on the 4G module card. 
+Upgrade the antennas for a compatible replacement. IPEX connectors are used. 
 
-Upgrade antennas...
 ### C6. Sensor is not calibrated
-The only sensor type used with the CM02 that can be calibrated are pH sensors. Refer to this guide for pH sensor calibration.\
-All other sensor types used are factory-calibrated and do not require recalibration during their product life.\
-[Check if sensor broken...]
+* Can the sensor be calibrated? The only sensor types used with the CM02 that can be calibrated are pH probes and the Phathom turbidity sensor. pH probes may require periodic recalibration - refer to the instructiosn on [pH sensor calibration](). The Phathom turbidity sensor is calibrated on dispatch from Atlantic Pumps and should not require recalibration.  No other sensor type can be recalibrated during their product life.
+* Is the CM02 card faulty? Replace the CM02 card.
 
 # Senteos
 S1. [Portal shows device is offline]()\
