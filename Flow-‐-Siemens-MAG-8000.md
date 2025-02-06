@@ -31,7 +31,8 @@ This will connect a Siemens MAG 8000 flowmeter to the CM02. It counts pulses fro
 > A designated earth terminal will provided on the `FlowP-B` card in a future update.
 
 5. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-6. Switch on the CM02.\
+6. Cut off all other wires that are unused and ensure they cannot cause shorting.
+7. Switch on the CM02.\
 The CM02 will automatically detect the sensor card is inserted. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 ### Calibration
