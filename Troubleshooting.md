@@ -86,6 +86,7 @@ Refer to the [turbidity troubleshooting]() for further advice.
 * Is the sensor free from obstructions?
 * For depth measurement, is the Senteos portal setup correctly? A basic distance measurement is converted to a depth measurement with an offset and a multiplier. This value is set by the Senteos portal admin of your company or of your CM02 provider. Refer to the instructions on [parameter setup]().
 
+***
 
 # Senteos
 For unresolved issues with the Senteos Portal, please contact the Senteos Portal admin user at your company or the provider of your EnviroHub equipment.
