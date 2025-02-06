@@ -8,9 +8,24 @@ C4. [Core board screen doesn't work]()\
 C5. [Poor signal]()\
 C6. [Sensor is not calibrated]()\
 
+### Turbidity not measuring correctly
+* Is the water dirty? If the sensor is measuring high turbidity, check the water clarity to confirm this is an incorrect reading before troubleshooting.
+* Is the sensor dirty? Remove the sensor from the installation and clean the sensor window.
+* Is the sensor inserted far enough into the pipe or fluid? A partially submerged sensor or air bubbles will cause false readings. 
+* Is the sensor faulty? Remove the sensor from the installation, clean the sensor window and submerge in clean water. The sensor reading should drop to below 100 NTU.
+* Is the CM02 card faulty? Install a replacement card. 
+
+### 
+
+
 ### C1. Cannot detect inputs / outputs
-### C2. USB cannot connect
+### C2. USB cannot connect for firmware update
+* Is the CM02 switched on?
+* Is the serial monitor set to the correct COM output? On a Windows PC, use `Device Manager` to identify the correct COM port. Under `View` select `Show hidden devices` and expand the `Ports (COM & LPT)` dropdown. Disconnect the USB cable from your PC then reconnect and identify the COM port that was disconnected.
+
 ### C3. App cannot connect
+* Is bluetooth enabled on your mobile device?
+* 
 ### C4. Core board screen doesn't work.
 The core board includes a lid sensor that will switch off the screen when the enclosure lid is fitted. This is located between card slots 11 & 12. Check that no wires are obstructing this sensor and causing the screen to remain switched off when the lid is removed.
 
