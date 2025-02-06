@@ -26,6 +26,9 @@ The standard unit includes all the required cards to monitor flow, turbidity and
 
 [diagram standard unit contents]
 
+> [!TIP]
+> Use the EnrvioHub Installer app to view live data from a CM02 and configure system types.
+
 ***
 
 # Available Inputs & Outputs
