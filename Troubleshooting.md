@@ -11,23 +11,25 @@ C6. [Sensor is not calibrated]()\
 ### Turbidity not measuring correctly
 * Is the water dirty? If the sensor is measuring high turbidity, check the water clarity to confirm this is an incorrect reading before troubleshooting.
 * Is the sensor dirty? Remove the sensor from the installation and clean the sensor window.
-* Is the sensor inserted far enough into the pipe or fluid? A partially submerged sensor or air bubbles will cause false readings. 
+* Is the sensor installed correctly? The sensor tip must be fully submerged and if installed in a pipe, the tip should protrude into the pipe cross-section to prevent air bubbles collecting.
 * Is the sensor faulty? Remove the sensor from the installation, clean the sensor window and submerge in clean water. The sensor reading should drop to below 100 NTU.
 * Is the CM02 card faulty? Install a replacement card. 
 
 ### Flow not measuring correctly
 * Is the pulse per volume on the flowmeter set correctly? This must match the expected pulse per volume on the CM02. The default value on the CM02 is ....
 * Is the flowmeter full of water? The flowmeter will read incorrectly in a partially filled pipeline. The flowmeter should be installed in a location where continual, full submersion is guaranteed.
+* Is the flowmeter installed correctly? Typically flowmeters require straight pipe length upstream equal to five pipe diameters and downstream of 3 pipe diameters. Siemens MAG flowmeter may operate correctly with less.
 
 ### pH not measuring correctly
-* Is the pH measuring unexpected high or low values? Check if there is a reason for the pH to be this value such as recent water pollution.
+* Is there a reason for the pH to be high / low? The reading may be correct. Check if there is a reason for the pH to be this value such as recent water pollution.
 * Is the sensor installed correctly? The sensor tip must be fully submerged and if installed in a pipe, the tip should protrude into the pipe cross-section to prevent air bubbles collecting. The optimum installation angle is 5 degrees from horizontal to prolong the life of the sensor but it will function at any angle steeper than this.
-* Has the sensor dried out? The sensor tip of a pH probe must be kept wet because a sensor will stop functioning if it dries out. A dry sensor might be revived by soaking the pH sensor in clean water for 1 hour. If not, the sensor must be replaced.
-* Is the probe calibrated? Follow the [pH sensor calibration instructions].
+* Has the sensor dried out? This will likely be indicated by a pH reading that does not change. The sensor tip of a pH probe must be kept wet because a sensor will stop functioning if it dries out. A dry sensor might be revived by soaking the pH sensor in clean water for 1 hour. If not, the sensor must be replaced.
+* Is the probe calibrated? Follow the [pH sensor calibration instructions]().
 
 ### Total suspended solids (TSS) not measuring correctly
 * Has the water sample been analysed in a lab? TSS is measured via turbidity. A lab analysis is required to determine the multiplier that maps NTU measured onto milligrams per litre.
 * Is the multiplier set correctly on the Senteos portal? This value is set by the Senteos portal admin of your company or of your CM02 provider. Refer to the instructions on [parameter setup]().
+Refer to the [turbidity troubleshooting]() for further advice.
 
 ### Dissolved oxygen or redox not measuring correctly
 * Is the probe tip installed correctly? The sensor should be fully submerged and the tip should protrude into the pipe cross-section to prevent air bubbles collecting.
@@ -37,6 +39,10 @@ C6. [Sensor is not calibrated]()\
 * For depth measurement, is the Senteos portal setup correctly? A basic distance measurement is converted to a depth measurement with an offset and a multiplier. This value is set by the Senteos portal admin of your company or of your CM02 provider. Refer to the instructions on [parameter setup]().
 
 ### C1. Cannot detect inputs / outputs
+* Is the CM02 switched on?
+* Is the input / output wired correctly? Refer to the relevant [CM02 card pages]() for wiring instructions.
+* Is the card installed correctly? The card must be installed in the correct orientation with the terminals directed towards the nearest edge of the enclosure. Some cards must also be installed in specific card slots - refer to the relevant [CM02 card pages]() for instructions.
+
 ### C2. USB cannot connect for firmware update
 * Is the CM02 switched on?
 * Is the serial monitor set to the correct COM output? On a Windows PC, use `Device Manager` to identify the correct COM port. Under `View` select `Show hidden devices` and expand the `Ports (COM & LPT)` dropdown. Disconnect the USB cable from your PC then reconnect and identify the COM port that was disconnected.
