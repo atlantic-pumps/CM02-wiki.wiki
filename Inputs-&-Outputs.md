@@ -54,8 +54,8 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 
 | Function | Component | Measured value |
 |:---:|:---:|:---:|
-| Flow | [Siemens Magflow 5000](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000) | m3/h, l/s |
-| Flow | [Siemens Magflow 8000](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-8000) | m3/h, l/s |
+| Flow | [Siemens MAG 5000](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000) | m3/h, l/s |
+| Flow | [Siemens MAG 8000](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-8000) | m3/h, l/s |
 | Flow | [Any mechanical flowmeter](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Any-mechanical-flowmeter) | m3/h, l/s |
 | Turbidity | [Aqualabo](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Aqualabo-Sensor) |  NTU|
 | Turbidity | [Phathom S40-SWW](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW) | NTU |
