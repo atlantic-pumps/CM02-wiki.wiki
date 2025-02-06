@@ -97,7 +97,7 @@ For unresolved issues with the Senteos Portal, please contact the Senteos Portal
 |S2.|[Portal shows device offline](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s2-portal-shows-device-is-offline)|
 |S3.|[Data not uploading / incorrect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s3-data-not-uploading--incorrect)|
 |S4.|[User dashboard is blank](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s4-user-dashboard-is-blank)|
-|S5.|[Settings for a company, site, user, device, parameter or actions are incorrect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s5-settings-for-a-company-site-user-device-parameter-or-actions-are-incorrect)|
+|S5.|[Settings for a company, site, user, device, parameter or action are incorrect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s5-settings-for-a-company-site-user-device-parameter-or-action-are-incorrect)|
 |S6.|[Cannot add a user to a site](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s6-cannot-add-a-user-to-a-site)|
 |S7.|[Device missing from the portal](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s7-device-missing-from-the-portal)|
 |S8.|[Device location incorrect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#s8-device-location-incorrect)|
@@ -121,7 +121,7 @@ See details on the specific flow parameter for further advice
 Is this the first time the user has logged in? When a user logs in for the first time, their dashboard view will be blank until they are assigned to a site.
 > A user cannot be assigned to a site before they have logged in.
 
-### S5. Settings for a company, site, user, device, parameter or actions are incorrect 
+### S5. Settings for a company, site, user, device, parameter or action are incorrect 
 All entities - companies, sites, users, devices, parameters & actions - can be edited in the admin portal by the admin user.
 
 ### S6. Cannot add a user to a site
