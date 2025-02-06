@@ -9,7 +9,7 @@
 
 ***
 ## Summary
-This will connect a Siemens Mag 8000 flowmeter to the CM02. It counts pulses from the flow meter with a default scaling of 100 litres (0.1 m3) per pulse.
+This will connect a Siemens MAG 8000 flowmeter to the CM02. It counts pulses from the flow meter with a default scaling of 100 litres (0.1 m3) per pulse.
 
 > [!NOTE] 
 > Note that the pulse duration from the flowmeter must be set to 25 milliseconds or greater. This can be viewed / modified in the flowmeter setup. By default, the factory setting is 66 milliseconds.\
@@ -17,9 +17,8 @@ This will connect a Siemens Mag 8000 flowmeter to the CM02. It counts pulses fro
 
 ## Wiring & setup instructions
 > [!WARNING] 
-> Disconnect power from the CM02 before inserting cards.\
+> Disconnect power from the CM02 before inserting cards.
 
-> Flow per pulse on the flowmeter must match the value used in the CM02.
 1. Feed the signal cable from flow meter through the appropriate gland in the CM02 enclosure.
 3. Connect the wires from the flow meter sensor into the terminals on the `FlowP-B` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
@@ -27,19 +26,19 @@ This will connect a Siemens Mag 8000 flowmeter to the CM02. It counts pulses fro
 | :---: | :---: |
 | 57 | R |
 | 56 | S |
-| Earth | 0VDC on `CM02-PSU24` card |
+| Cable clamp in flowmeter | 0VDC on `CM02-PSU24` card |
 
-> Installing the earth into the 0VDC of the `CM02-PSU24` card is an undesirable method and will be resolved in a future update.
+> A designated earth terminal will provided on the `FlowP-B` card in a future update.
 
 5. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 6. Switch on the CM02.\
 The CM02 will automatically detect the sensor card is inserted. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 ### Calibration
-No calibration is required.\
+Confirm that the flow per pulse output from the flowmeter is set to match the input expected by the CM02 (default 100 litres (0.1 m3) per pulse.)
 
+No calibration is required.
 
-[Diagram MAG 8000 terminals labelled] [Diagram CM02 flow card terminals labelled]
 <p align="center">
   <img width=40% src="https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag8000/mag8000.jpg">
   <img width=40% src="https://github.com/user-attachments/assets/47f5156c-04e5-40e0-97cd-b357fb393377">
