@@ -36,8 +36,11 @@ C6. [Sensor is not calibrated]()\
 * Is the CM02 switched on? [confirmed?] See 'CM02 will not switch on'
 * Is the lid sensor obstructed? The core board includes a lid sensor that will switch off the screen when the enclosure lid is closed to save power. This is located between card slots 11 & 12. Check that no wires are obstructing this sensor and causing the screen to remain switched off when the lid is removed.
 
-### C5. Poor signal
-* Upgrade antennas...
+### C5. CM02 has poor network connection
+Confirm the 4G signal strength in the EnviroHub Installer. Signal strength is shown on the device homepage once the app is connected to a device. 
+* Is the signal coverage poor? If the SIM card provider is known, 
+
+Upgrade antennas...
 ### C6. Sensor is not calibrated
 The only sensor type used with the CM02 that can be calibrated are pH sensors. Refer to this guide for pH sensor calibration.\
 All other sensor types used are factory-calibrated and do not require recalibration during their product life.\
