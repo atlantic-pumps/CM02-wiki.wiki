@@ -36,11 +36,10 @@ It offers a simple and hassle-free solution for environmental protection related
 
 ### Key features
 * Monitoring - Automatic uploading of water quality parameters to the cloud
-* Low-stress - Online portal for viewing of live data and receiving alerts from anywhere in the world.
-* Control - Integrated control of pumps & valves for automatic responses to pollution events
-* Process - Chemical dosing for water quality correction such as flocculants, coagulants and pH correction
+* Process control - Integrated control of pumps, valves & chemical dosing for automatic responses to pollution events
+* Low-stress management- Online portal for viewing of live data and receiving alerts from anywhere in the world
 * Modularity - Interchangeable input and output controls allow any system configuration including future upgrades
-* Simplicity - zero setup for inputs, just connect the wires and plug it in.
+* Simplicity - Rapid connection of sensors, actuators and other components
 
 ### Example applications
 The modular nature of Envirohub CM02 allows it be configured for many different use cases. Some of the common applications are:
