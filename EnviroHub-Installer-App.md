@@ -9,7 +9,7 @@ The Envirohub Installer app allows a mobile device to connect to a CM02 via Blue
 
 It is not intended as a means for end users to view monitored parameters. This should be done via the [Senteos online portal]().
 
-The app can be found on the Google Play Store by searching for `EnviroHub Installer`. 
+The app can be found on the [Google Play Store](https://play.google.com/store/apps/details?id=com.atlanticpumps.envirohubinstaller&hl=en) by searching for `EnviroHub Installer`. 
 
 [Connect to a device]()\
 [Device homescreen]()\
