@@ -9,7 +9,7 @@
 
 ***
 ## Summary
-This will connect a Siemens Magflow meter to the CM02. It counts pulses from the flow meter with a default scaling of 100 litres (0.1 m3) per pulse.
+This will connect a Siemens Mag 8000 flowmeter to the CM02. It counts pulses from the flow meter with a default scaling of 100 litres (0.1 m3) per pulse.
 
 > [!NOTE] 
 > Note that the pulse duration from the flowmeter must be set to 25 milliseconds or greater. This can be viewed / modified in the flowmeter setup. By default, the factory setting is 66 milliseconds.\
@@ -18,8 +18,8 @@ This will connect a Siemens Magflow meter to the CM02. It counts pulses from the
 ## Wiring & setup instructions
 > [!WARNING] 
 > Disconnect power from the CM02 before inserting cards.\
-> Card must be inserted in correct orientation and location. See [____].\
->Flow per pulse on the flowmeter must match the value used in the CM02.
+
+> Flow per pulse on the flowmeter must match the value used in the CM02.
 1. Feed the signal cable from flow meter through the appropriate gland in the CM02 enclosure.
 3. Connect the wires from the flow meter sensor into the terminals on the `FlowP-B` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
