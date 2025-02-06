@@ -10,7 +10,7 @@ The Envirohub Installer app allows a mobile device to connect to a CM02 via Blue
 The app can be found on the [Google Play Store](https://play.google.com/store/apps/details?id=com.atlanticpumps.envirohubinstaller&hl=en) by searching for `EnviroHub Installer`. 
 
 1. [Connect to a device](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#connect-to-a-device)
-2. [Device homescreen]()
+2. [Device homescreen](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#device-homescreen)
 3. [State machines]()
 4. [Configurators]()
 5. [Card parameters]()
