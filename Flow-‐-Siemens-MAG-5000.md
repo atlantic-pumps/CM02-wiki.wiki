@@ -17,9 +17,8 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 
 ## Wiring & setup instructions
 > [!WARNING] 
-> Disconnect power from the CM02 before inserting cards.\
-> Card must be inserted in correct orientation and location. See [____].\
-> This will be displayed on the CM02 core board screen and in the app.
+> Disconnect power from the CM02 before inserting cards.
+
 1. Connect the flowmeter terminals to the power supply. This power supply can be the CM02 core board or an external supply.
 
 | 24V Flow meter terminals | 24V Power supply terminals|
