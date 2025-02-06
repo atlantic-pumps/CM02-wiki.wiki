@@ -33,7 +33,7 @@ This will connect a PanelPilot display to the CM02. The display can be used to d
 | TB4 B | B |
 | TB1 0V | - |
 
-4. Cut off all unused wires to prevent shorting.
+4. Cut off all other wires that are unused and ensure they cannot cause shorting.
 5. Insert the card into a card slot on the CM02 core board with the cable terminals towards the nearest, outer edge of the enclosure.
 6. Switch on the CM02.\
 The screen card will be automatically detected. To confirm this, the EnviroHub Installer app will display the new connection on the home screen and the core board screen will add this to the cycling display of status updates.
