@@ -17,15 +17,14 @@ The required dose rate is sent to the card, and the card outputs calculates the 
 > Disconnect power from the CM02 before inserting cards.\
 
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
-2. Select a turbidity card (labelled `CM02-Dose85MP5`)
-3. Connect the wires from the turbidity sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+2. Connect the wires from the turbidity sensor into the terminals on the `CM02-Dose85MP5` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 | Connection | `CM02-Dose85MP5` Terminals |
 | :---: | :---:|
 | 0V pump relay 1 | 0V 1 |
 | 0V pump relay 2 | 0V 2 |
 
-4. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
+3. Insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
 > [!NOTE]
 > Actuator cards including the `CM02-Dose85MP5` must be inserted in the correct position on the core board. This is to for the CM02 to identify the correct output where more than one of the same card is installed. Refer to the card locations for [standard configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#standard-setup-configurations).
 5. Insert the card into the card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
