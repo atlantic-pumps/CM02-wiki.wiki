@@ -37,4 +37,6 @@ Reverse voltage rectification is included. Overcurrent protection is also includ
 4. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 5. Switch on the CM02. The supply voltage will be displayed on the CM02 core board screen and in the app.
 
-[Diagram showing card wiring]
+<p align="center">
+<img src="https://github.com/user-attachments/assets/99d6b67b-55d1-47a6-9d35-646464c184e1" width=40%>
+</p>
