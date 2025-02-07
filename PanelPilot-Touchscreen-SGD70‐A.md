@@ -38,4 +38,6 @@ This will connect a PanelPilot display to the CM02. The display can be used to d
 6. Switch on the CM02.\
 The screen card will be automatically detected. To confirm this, the EnviroHub Installer app will display the new connection on the home screen and the core board screen will add this to the cycling display of status updates.
 
-[Card wiring image]
+<p align="center">
+<img src="https://github.com/user-attachments/assets/10e97a45-eea0-43b0-be38-520441ba517c" width=40%>
+</p>
