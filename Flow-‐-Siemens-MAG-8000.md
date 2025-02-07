@@ -42,5 +42,5 @@ No calibration is required.
 
 <p align="center">
   <img width=40% src="https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag8000/mag8000.jpg">
-  <img width=40% src="https://github.com/user-attachments/assets/47f5156c-04e5-40e0-97cd-b357fb393377">
+  <img width=40% src="https://github.com/user-attachments/assets/58cf5e43-d80c-4ae5-be35-5cb228e05217">
 </p>
