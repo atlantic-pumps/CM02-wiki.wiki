@@ -40,7 +40,7 @@ A list of common queries is provided below. If you are unable to find your issue
 
 ### C4. App cannot connect
 * Is bluetooth enabled on the mobile device?
-* Is the CM02 switched on? [confirmed?] See [CM02 will not switch on](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c1-cm02-will-not-switch-on)
+* Is the CM02 switched on? See [CM02 will not switch on](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c1-cm02-will-not-switch-on)
 * Are all cards and wires installed correctly in the CM02 core board? Remove the enclosure lid and check for causes of electrical shorts. A short may cause the CM02 to continually restart in an attempt to clear the fault and prevent a bluetooth connection from being established.
 
 ### C5. USB cannot connect for firmware update
@@ -48,7 +48,7 @@ A list of common queries is provided below. If you are unable to find your issue
 * Is the serial monitor set to the correct COM output? On a Windows PC, use `Device Manager` to identify the correct COM port. Under `View` select `Show hidden devices` and expand the `Ports (COM & LPT)` dropdown. Disconnect the USB cable from your PC then reconnect and identify the COM port that was disconnected.
 
 ### C6. Core board screen doesn't work
-* Is the CM02 switched on? [confirmed?] See [CM02 will not switch on](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c1-cm02-will-not-switch-on)
+* Is the CM02 switched on? See [CM02 will not switch on](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c1-cm02-will-not-switch-on)
 * Is the lid sensor obstructed? The core board includes a lid sensor that will switch off the screen when the enclosure lid is closed to save power. This is located between card slots 11 & 12. Check that no wires are obstructing this sensor and causing the screen to remain switched off when the lid is removed.
 
 ### C7. Sensor is not calibrated
