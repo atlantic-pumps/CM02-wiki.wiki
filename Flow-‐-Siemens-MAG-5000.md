@@ -46,12 +46,13 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 6. Switch on the CM02.\
 The CM02 will automatically detect the sensor card is inserted. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
-### Calibration
-Confirm that the flow per pulse output from the flowmeter is set to match the input expected by the CM02 (default 100 litres (0.1 m3) per pulse.)
-
-No calibration is required.
 
 <p align="center">
   <img width=40% src="https://github.com/user-attachments/assets/ba45418f-7697-48ef-9308-58481871a0cb">
   <img width=40% src="https://github.com/user-attachments/assets/58cf5e43-d80c-4ae5-be35-5cb228e05217">
 </p>
+
+### Calibration
+Confirm that the flow per pulse output from the flowmeter is set to match the input expected by the CM02 (default 100 litres (0.1 m3) per pulse.)
+
+No calibration is required.
