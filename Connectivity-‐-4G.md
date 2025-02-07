@@ -5,7 +5,7 @@
 | **Function** | 4G Network connection |
 | **Component image** | <img src="https://github.com/user-attachments/assets/362873f3-01e9-4537-882d-90c509e583a9" width=10%>
 | **CM02 card required** | `CM02-4G-Module`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/16edd02a-2861-406b-a998-ee2d5a0e459c" width=30%> [Both cards & Antenna image] |
+| CM02 card image | <img src="https://github.com/user-attachments/assets/16edd02a-2861-406b-a998-ee2d5a0e459c" width=30%> <img src="https://github.com/user-attachments/assets/b5ced7b5-0615-43a8-94a5-bda0fb862030" width=35%> |
 
 ***
 ## Summary
@@ -23,10 +23,20 @@ This requires a SIM card with a minimum monthly data limit of 500MB. The antenna
 
 The 4G card is supplied as a stack of two PCBs: the base card includes a SIM card slot and the upper card has two PCB antennas attached.
 1. Stack the two PCBs if not already connected and connect the antennas. The orientation must be correct - edges of the PCB cards should align.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/b03a9cf7-113b-4e3f-85e2-d166718706f6" width=40%>
+</p>
+
 2. Insert a SIM card into the `CM02-4G-Module` card.
 3. Insert the card into slot 12 on the board. This slot allocation is required to allow clearance for the double stacked PCB.
 4. Reroute other cables through other glands if necessary to maintain distance between them and the 4G antenna to prevent interference. 
 5. Switch on the CM02.  The card will be automatically detected and the device will attempt to establish a data connection to the Senteos portal.
 
-[Diagram sim card location on 4G module]
-[Diagram showing slot 12 & orientation]
+<p align="center">
+<img src="https://github.com/user-attachments/assets/775c4c2b-ed76-4b8f-9338-45215fd8be1b" width=40%>
+</p>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/128bff3b-62e0-4eb1-a181-68fc2c532d4f" width=40%>
+</p>
