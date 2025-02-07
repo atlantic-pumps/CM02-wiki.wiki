@@ -38,4 +38,6 @@ The maximum switched output is 2.0A 250V AC / 30V DC. The input can accept volta
 4. Insert the card into the card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 5. Switch on the CM02.  The card will be automatically detected and the status of the input and output terminals be displayed on the CM02 core board screen and in the app.
 
-[Diagram showing wiring]
+<p align="center">
+<img src="https://github.com/user-attachments/assets/6ea426d3-8e28-4dc4-8dbe-0417710b1cad" width=50%>
+</p>
