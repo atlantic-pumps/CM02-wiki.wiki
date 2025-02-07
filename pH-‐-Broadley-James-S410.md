@@ -29,7 +29,7 @@ The pH card will be automatically detected. To confirm this, the installer app w
 5. The pH sensor will require calibration for use. Refer to the calibration instructions.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/379cb0f6-49a4-4a33-9265-ffccbc763c50" width=50%>
+<img src="https://github.com/user-attachments/assets/379cb0f6-49a4-4a33-9265-ffccbc763c50" width=40%>
 </p>
 
 ## Calibration
