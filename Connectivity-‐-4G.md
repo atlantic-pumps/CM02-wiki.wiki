@@ -25,7 +25,7 @@ The 4G card is supplied as a stack of two PCBs: the base card includes a SIM car
 1. Stack the two PCBs if not already connected and connect the antennas. The orientation must be correct - edges of the PCB cards should align.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/b03a9cf7-113b-4e3f-85e2-d166718706f6" width=40%>
+<img src="https://github.com/user-attachments/assets/b03a9cf7-113b-4e3f-85e2-d166718706f6" width=30%>
 </p>
 
 2. Insert a SIM card into the `CM02-4G-Module` card.
@@ -35,8 +35,5 @@ The 4G card is supplied as a stack of two PCBs: the base card includes a SIM car
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/775c4c2b-ed76-4b8f-9338-45215fd8be1b" width=40%>
-</p>
-
-<p align="center">
 <img src="https://github.com/user-attachments/assets/128bff3b-62e0-4eb1-a181-68fc2c532d4f" width=40%>
 </p>
