@@ -31,5 +31,5 @@ The required dose rate is sent to the card, and the card outputs calculates the 
 5. Switch on the CM02.  The card will be automatically detected and the status of each 0V output will start displaying on the CM02 core board screen and in the app.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/df6e872b-07d6-4a26-bd7a-fca30ef00b1b" width=50%>
+<img src="https://github.com/user-attachments/assets/df6e872b-07d6-4a26-bd7a-fca30ef00b1b" width=40%>
 </p>
