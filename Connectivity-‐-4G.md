@@ -29,7 +29,7 @@ The 4G card is supplied as a stack of two PCBs: the base card includes a SIM car
 </p>
 
 2. Insert a SIM card into the `CM02-4G-Module` card.
-3. Insert the card into slot 12 on the board. This slot allocation is required to allow clearance for the double stacked PCB.
+3. Insert the card into slot 12 on the board with the USB port towards the bottom of the enclosure. This slot allocation & orientation is required to allow clearance for the double stacked PCB.
 4. Reroute other cables through other glands if necessary to maintain distance between them and the 4G antenna to prevent interference. 
 5. Switch on the CM02.  The card will be automatically detected and the device will attempt to establish a data connection to the Senteos portal.
 
