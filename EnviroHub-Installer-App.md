@@ -36,7 +36,7 @@ The device homescreen is displayed once the app is connected to a specific CM02 
 2. `Firmware Version` The current firmware version installed on the CM02 is shown. Select this to search for available updates.
 3. `State machines` [....]
 4. `Configurators` Select this to configure the CM02 to a standard setup. Refer to...
-5. `LTE APN` 
+5. `LTE APN` Select this to update the device Access Point Name (APN) if the SIM card is changed.
 6. Card parameters. Any parameter inputs & outputs from cards inserted into the CM02 are listed here. The 5 digit prefix number is the serial identifier required to create custom state machines.
 
 <p align="center">
