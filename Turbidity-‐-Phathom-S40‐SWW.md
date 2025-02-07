@@ -40,4 +40,4 @@ The turbidity card will be automatically detected. To confirm this, the installe
 </p>
 
 ### Calibration
-No calibration is required.
+This sensor is calibrated when first dispatched by your EnviroHub provider and recalibration should never be required.
