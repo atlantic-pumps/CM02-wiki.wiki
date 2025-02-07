@@ -36,7 +36,7 @@ The turbidity card will be automatically detected. To confirm this, the installe
 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/d723a733-781c-440e-b1f4-5d0e687108d2" width=50%>
+<img src="https://github.com/user-attachments/assets/d723a733-781c-440e-b1f4-5d0e687108d2" width=40%>
 </p>
 
 ### Calibration
