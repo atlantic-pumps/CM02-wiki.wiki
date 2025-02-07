@@ -34,9 +34,10 @@ Total suspended solids is also measured via turbidity. Lab analysis of a sample 
 5. Switch on the CM02.\
 The turbidity card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
-### Calibration
-No calibration is required.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/d723a733-781c-440e-b1f4-5d0e687108d2" width=50%>
 </p>
+
+### Calibration
+No calibration is required.
