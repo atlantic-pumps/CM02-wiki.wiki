@@ -11,7 +11,9 @@ The base unit includes only the core board and the enclosure. Bluetooth and the 
 | --- | --- |
 | 1 | CM02 core board, enclosure, screws, lid seal, 1x M16 gland, 7x aperture plugs|
 
-[Diagram base unit contents]
+<p align="center">
+<img src="https://github.com/user-attachments/assets/143e8d14-2939-41c4-817d-90e28d10c1ba" width=50%>
+</p>
 
 ### Standard unit
 The standard unit includes all the required cards to monitor flow, turbidity and pH remotely plus the core board and enclosure.
@@ -24,7 +26,9 @@ The standard unit includes all the required cards to monitor flow, turbidity and
 | 5 | `CM02-Turbidity` card | Monitoring turbidity |
 | 6 | `CM02-PH1` card | Monitoring pH |
 
-[diagram standard unit contents]
+<p align="center">
+<img src="https://github.com/user-attachments/assets/37eb2f33-f555-48bc-933a-22fe0e9f7d46" width=50%>
+</p>
 
 > [!TIP]
 > Use the [EnviroHub Installer app](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App) to view live data from a CM02 and configure system types.
