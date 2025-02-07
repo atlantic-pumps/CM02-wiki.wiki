@@ -30,4 +30,6 @@ The required dose rate is sent to the card, and the card outputs calculates the 
 4. Insert the card into the card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 5. Switch on the CM02.  The card will be automatically detected and the status of each 0V output will start displaying on the CM02 core board screen and in the app.
 
+![CM02-Dose85MP5_front_wired_sml](https://github.com/user-attachments/assets/df6e872b-07d6-4a26-bd7a-fca30ef00b1b)
+
 [Diagram showing card wiring]
