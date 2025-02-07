@@ -47,3 +47,7 @@ NC (normally closed) should be connected to the default state that the valve sho
 5. Insert the valve card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 6. Switch on the CM02.\
 The valve card will be automatically detected. To confirm this, the app will display the new valve on the home screen and the core board screen will add this valve to the cycling display of status updates.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/b183c205-6e47-4174-bb40-dda8b1583892" width=50%>
+</p>
