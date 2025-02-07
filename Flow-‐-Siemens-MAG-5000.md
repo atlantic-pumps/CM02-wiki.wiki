@@ -53,5 +53,5 @@ No calibration is required.
 
 <p align="center">
   <img width=40% src="https://github.com/user-attachments/assets/ba45418f-7697-48ef-9308-58481871a0cb">
-  <img width=40% src="https://github.com/user-attachments/assets/2f9cf468-2a5a-4bca-8e69-80339f2f37b3">
+  <img width=40% src="https://github.com/user-attachments/assets/58cf5e43-d80c-4ae5-be35-5cb228e05217">
 </p>
