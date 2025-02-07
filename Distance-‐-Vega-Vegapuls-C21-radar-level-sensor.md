@@ -31,7 +31,7 @@ This will connect a _Vega Vegapuls C21 radar level sensor_ to the CM02 and give 
 The card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/a842af85-9f86-4e21-bd7f-ba6224358c30" width=50%>
+<img src="https://github.com/user-attachments/assets/a842af85-9f86-4e21-bd7f-ba6224358c30" width=40%>
 </p>
 
 ### Calibration
