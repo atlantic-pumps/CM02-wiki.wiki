@@ -35,12 +35,13 @@ This will connect a Siemens MAG 8000 flowmeter to the CM02. It counts pulses fro
 7. Switch on the CM02.\
 The CM02 will automatically detect the sensor card is inserted. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
-### Calibration
-Confirm that the flow per pulse output from the flowmeter is set to match the input expected by the CM02 (default 100 litres (0.1 m3) per pulse.)
-
-No calibration is required.
 
 <p align="center">
   <img width=40% src="https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag8000/mag8000.jpg">
   <img width=40% src="https://github.com/user-attachments/assets/58cf5e43-d80c-4ae5-be35-5cb228e05217">
 </p>
+
+### Calibration
+Confirm that the flow per pulse output from the flowmeter is set to match the input expected by the CM02 (default 100 litres (0.1 m3) per pulse.)
+
+No calibration is required.
