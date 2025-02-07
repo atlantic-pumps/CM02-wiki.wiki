@@ -37,4 +37,6 @@ The turbidity card will be automatically detected. To confirm this, the installe
 ### Calibration
 No calibration is required.
 
-[Diagram showing card wiring]
+<p align="center">
+<img src="https://github.com/user-attachments/assets/d723a733-781c-440e-b1f4-5d0e687108d2" width=50%>
+</p>
