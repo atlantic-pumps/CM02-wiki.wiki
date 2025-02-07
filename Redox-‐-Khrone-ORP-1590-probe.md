@@ -29,7 +29,9 @@ This will connect a _Khrone ORP 1590_ probe to the CM02 and give the ORP reading
 5. Switch on the CM02.\
 The redox card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
+<p align="center">
+<img src="https://github.com/user-attachments/assets/2eb35676-8edd-4655-bbdb-29540bbd86c1" width=50%>
+</p>
+
 ### Calibration
 No calibration is required.
-
-[Diagram showing card wiring]
