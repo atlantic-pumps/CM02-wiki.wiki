@@ -31,7 +31,7 @@ This will connect an In-Situ RDOBlue probe to the CM02 and give readings of diss
 The dissolved oxygen card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/426566e0-ff8f-491c-96a3-761cbb5ffa70" width=50%>
+<img src="https://github.com/user-attachments/assets/426566e0-ff8f-491c-96a3-761cbb5ffa70" width=40%>
 </p>
 
 ### Calibration
