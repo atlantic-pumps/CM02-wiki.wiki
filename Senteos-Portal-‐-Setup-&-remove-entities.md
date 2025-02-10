@@ -134,8 +134,8 @@ The following sections are optional.
    - Set the soft limits, hard limits and `Target` to be shown on the portal. Warnings will be triggered when the parameter exceeds these bounds.
 6. Under `Y-axis modifiers`:
    - Add a y-axis offset and multiplier.
-      - To convert NTU to TSS,  a multiplier is included so that values measured & uploaded in NTU are converted to mg/litre. 
-      - To convert distance to tank depth, the offset is set to the distance when the tank is empty and the multiplier set to '-1'.
+      - _To convert NTU to TSS_,  a multiplier is included so that values measured & uploaded in NTU are converted to mg/litre. 
+      - _To convert distance to tank depth_, the offset is set to the distance when the tank is empty and the multiplier set to '-1'.
 7. Under `Miscellaneous`:
    - Select `Show graph` to display the parameter on a graph.
    - Select `Step chart` to change the line graph to plot discrete values instead of interpolating.
