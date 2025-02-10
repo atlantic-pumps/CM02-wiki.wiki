@@ -117,21 +117,21 @@ Contact the Senteos Portal admin user at your company or the provider of your En
 See details on the specific flow parameter for further advice
 
 ### S4. User dashboard is blank
-Is this the first time the user has logged in? When a user logs in for the first time, their dashboard view will be blank until they are assigned to a site.
+* Is this the first time the user has logged in? When a user logs in for the first time, their dashboard view will be blank until they are assigned to a site.
 > A user cannot be assigned to a site before they have logged in.
 
 ### S5. Settings for a company, site, user, device, parameter or action are incorrect 
-All entities - companies, sites, users, devices, parameters & actions - can be edited in the admin portal by the admin user.
+* All entities - companies, sites, users, devices, parameters & actions - can be edited in the admin portal by the admin user.
 
 ### S6. Cannot add a user to a site
-Has the user logged in before? A user cannot be added to a site until they have logged into the Senteos portal for the first time.
+* Has the user logged in before? A user cannot be added to a site until they have logged into the Senteos portal for the first time.
 
 ### S7. Device missing from the portal
 * Is the device assigned to the correct site? If the device is assigned to the incorrect site then it will not display on the dashboard. This setting can be changed by the admin user at your company or the provider of your EnviroHub equipment.
 * Is the user account assigned to the correct site? If the user account is not assigned to the same site as the device then it will not display on the user dashboard. This setting can be changed by the admin user at your company or the provider of your EnviroHub equipment.
 
 ### S8. Device location incorrect
-Is the device location set correctly in the Senteos Portal device settings? The CM02 does not have GPS. The option for `GPS Automatic Updates` must be unticked and the location manually inputted with what3words or longitude and latitude.
+* Is the device location set correctly in the Senteos Portal device settings? The CM02 does not have GPS. The option for `GPS Automatic Updates` must be unticked and the location manually inputted with what3words or longitude and latitude.
 
 ### S9. Action button is greyed out
-Actions buttons are shown at the top of a device page (if any have been configured for that device). Only users assigned to the action in the admin portal are able to trigger the action. Action buttons will appear greyed out for unauthorised users.
+* Actions buttons are shown at the top of a device page (if any have been configured for that device). Only users assigned to the action in the admin portal are able to trigger the action. Action buttons will appear greyed out for unauthorised users.
