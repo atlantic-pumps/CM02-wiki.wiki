@@ -37,7 +37,7 @@ The CM02 will automatically detect the sensor card is inserted. To confirm this,
 
 
 <p align="center">
-  <img width=40% src="https://github.com/atlantic-pumps/CM02-wiki/blob/master/images/mag8000/mag8000.jpg">
+  <img width=40% src="https://github.com/user-attachments/assets/79148987-91a6-4e2f-9e74-3a6c261c7f54">
   <img width=40% src="https://github.com/user-attachments/assets/58cf5e43-d80c-4ae5-be35-5cb228e05217">
 </p>
 
