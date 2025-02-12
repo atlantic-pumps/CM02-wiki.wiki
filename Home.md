@@ -10,7 +10,7 @@ We believe the CM02 is a market leading product in the sector of water quality m
 ### How to use this wiki
 You can navigate around the information in this wiki by the links in the main sidebar on the right side of the screen. Within most sections there are links to subpages.
 
-You can also search for specific pages by the `Pages` dropdown towards the top right of the screen. Select `Find a page...` to search all pages.
+You can also search for specific pages by the `> Pages` dropdown towards the top right of the screen. Select `Find a page...` to search all pages.
 
 This wiki is updated regularly as new firmware and hardware is released. If you have any issues with finding the information you require or you find an error, please contact your EnviroHub equipment provider or Atlantic Pumps. We will happily assist you further and are always looking to improve the information provided here.
 
