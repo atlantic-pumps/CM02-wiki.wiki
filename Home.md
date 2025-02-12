@@ -18,13 +18,10 @@ This wiki is updated regularly as new firmware and hardware is released. If you 
 # Contents
 ### [Home](https://github.com/atlantic-pumps/CM02-wiki/wiki)
 ### [Connecting Inputs & Outputs](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs)
-> How to connect sensors, cards & outputs to the CM02
 ### [Mechanical Installation]()
 ### [EnviroHub Installer app](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App)
-> How to 
 ### [Senteos Online Portal](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Online-Portal)
 ### [Troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting)
-
 
 ***
 
