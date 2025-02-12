@@ -13,7 +13,7 @@ This will connect a Broadley James pH sensor to the CM02.
 
 ## Wiring & setup instructions
 > [!WARNING]
-> Disconnect power from the CM02 before inserting cards.\
+> Disconnect power from the CM02 before inserting cards.
 
 1. Feed the signal cable from the pH sensor through the appropriate gland in the CM02 enclosure.
 2. The pH sensor uses coaxial cable. Connect the core and sheath into the corresponding terminals on the `CM02-PH1` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
