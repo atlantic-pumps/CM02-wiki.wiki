@@ -46,5 +46,5 @@ The CM02 will beep for a few seconds whilst it records measurements. After 10-15
 6. Repeat this for one or two other buffer solutions as required to complete the calibration. Rinse the sensor with water before submerging in a different buffer solution.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/dcbf9d0a-ba7b-4ee5-b501-d83d19136013" width=40%>
+<img src="https://github.com/user-attachments/assets/dcbf9d0a-ba7b-4ee5-b501-d83d19136013" width=30%>
 </p>
