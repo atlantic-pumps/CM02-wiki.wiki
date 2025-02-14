@@ -110,7 +110,7 @@ The CM02 will check that all the required cards are inserted. If all cards are c
 ## Card parameters
 All parameter inputs & outputs from cards inserted into the CM02 are on the device homepage. This replicates the information displayed on the core board screen. The displayed name for the parameters can be edited via the pencil icon.
 
-If a pH sensor is connected, the calibration process can be started by selecting `Calibrate`. Refer to the [calibration instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410#calibration) for more information.
+If a pH sensor is connected, the calibration process can be started by selecting `Calibrate`. Refer to the [calibration instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410:-'CM02%E2%80%90PH1'#ph-calibration) for more information.
 
 ## Firmware updates
 Regular updates are released to the firmware of the CM02. The current firmware version can be found on the device homepage of the EnviroHub Installer app or on the screen of the CM02 core board. The recommended method to update the firmware on a CM02 core board is via the EnviroHub Installer app. This can be completed without opening the enclosure of the CM02.
