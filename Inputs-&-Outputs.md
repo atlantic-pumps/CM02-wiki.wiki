@@ -82,9 +82,9 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 | Control touchscreen | [PanelPilot touchscreen](https://github.com/atlantic-pumps/CM02-wiki/wiki/PanelPilot-Touchscreen-SGD70%E2%80%90A) |
 
 # Standard setup configurations
-Systems that do not control outputs do not require a setup configuration. Once power is connected and a 4G connection is established, data is immediately available for upload to the cloud when a sensor is connected.
+Systems that _do not_ control outputs do not require a setup configuration. Once power is connected and a 4G connection is established, data is immediately available for upload to the cloud when a sensor is connected.
 
-Systems which do control outputs require configuration via the [EnviroHub Installer app]. Standard system setups are provided which cover the majority of use cases.
+Systems which _do _control outputs require configuration via the [EnviroHub Installer app](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App). Standard system setups are provided which cover the majority of use cases.
 
 Each of these standard systems requires a set list of cards to be inserted into the CM02 core board. They must be inserted in the order listed, moving anticlockwise around the board starting at the top left corner. Card slots can be left empty between cards as long as the order is maintained.
 
