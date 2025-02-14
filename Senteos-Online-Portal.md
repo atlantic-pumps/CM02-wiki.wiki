@@ -3,7 +3,7 @@
 ## Overview
 ![Senteos_device_1_med](https://github.com/user-attachments/assets/1eeaf94a-e446-4566-9547-ffa8adab97d6)
 
-The Senteos Engine is a web portal for viewing parameters monitored by EnviroHub CM01 and CM02 devices. Information is displayed graphically for users to view and data from multiple systems and sites is accessible in one place. Historical data is recorded and can be viewed for environmental compliance.
+The Senteos Engine is a web portal for viewing parameters monitored by EnviroHub CM01 and CM02 devices. Information is displayed graphically for users to view with data from multiple systems and sites accessible in one place. Historical data is recorded and can be viewed for environmental compliance.
 
 New to CM02, the portal also allows the remote actuation of systems components such as pumps and valves which can be controlled with customisable buttons.
 
