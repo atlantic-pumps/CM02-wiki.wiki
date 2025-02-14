@@ -19,6 +19,13 @@ A CM02 enclosure will be supplied with one M16 gland and all other apertures plu
 | 4 | M16 gland aperture | M16x1.5 gland or M16x1.5 plug | 4 |
 | 5 | M12 gland aperture | M12x1.5 gland or M12x1.5 plug | 3 |
 
+![CM02_Enclosure_front_labelled_sml](https://github.com/user-attachments/assets/ecfaf7d1-cd30-4e1a-b6ab-f0369e012356)
+![CM02_Enclosure_internal_labelled_sml](https://github.com/user-attachments/assets/fa824df8-a321-43df-8209-7e2199f11162)
+![CM02_Enclosure_rear_labelled_sml](https://github.com/user-attachments/assets/dc5e63cd-4450-4236-ae78-87130144da1f)
+
+
+
+
 [Diagram enclosure labelled holes]
 
 As of spring 2025, a conformal coating is applied to CM02 PCBs for water-resistance.
