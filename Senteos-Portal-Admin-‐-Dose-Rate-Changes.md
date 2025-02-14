@@ -18,7 +18,7 @@ The dosing scaling factors are negative due to the PID algorithm that controls t
 </details>
 
 ## Creating the dose rate action
-Once logged in, you can proceed to adding an "Action" which will trigger dose rate change.
+Once logged in, you can proceed to adding an action which will trigger dose rate change.
 1. Log into the Senteos Portal admin and select `Actions` on the left of the screen.  This displays a list of existing actions.
 2. Select `Add Action` in the top right.
 3. Select the EnviroHub number in the `Device` field e.g. `envirohub500`
@@ -35,6 +35,9 @@ Once logged in, you can proceed to adding an "Action" which will trigger dose ra
 
 [image actions window]
 [image actions setup window]
+
+![Sensteos_action_setup](https://github.com/user-attachments/assets/fed77cf8-c644-4ec7-988d-4ec5608895ea)
+
 
 ## Editing the dose rate action
 To edit the dose rate action, select `Actions` on the Senteos portal admin homepage and select the dose rate to be edited. Update the settings required and select `Save`.
