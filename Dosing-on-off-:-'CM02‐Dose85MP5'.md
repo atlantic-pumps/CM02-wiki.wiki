@@ -17,7 +17,7 @@ The required dose rate is sent to the card, and the card outputs calculates the 
 > Disconnect power from the CM02 before inserting cards.
 
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
-2. Connect the wires from the turbidity sensor into the terminals on the `CM02-Dose85MP5` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+2. Connect the wires from the pump into the terminals on the `CM02-Dose85MP5` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 | Connection | `CM02-Dose85MP5` Terminals |
 | :---: | :---:|
@@ -26,8 +26,8 @@ The required dose rate is sent to the card, and the card outputs calculates the 
 
 3. Terminate all other wires that are unused to ensure they cannot cause shorting.
 > [!NOTE]
-> Actuator cards including the `CM02-Dose85MP5` must be inserted in the correct position on the core board. This is to for the CM02 to identify the correct output where more than one of the same card is installed. Refer to the card locations for [standard configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#standard-setup-configurations).
-4. Insert the card into the card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+> Actuator cards including the `CM02-Dose85MP5` must be inserted in the correct position on the core board. This is for the CM02 to identify the correct output where more than one of the same card is installed. Refer to the card locations for [standard configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#standard-setup-configurations).
+4. Insert the card into the card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
 5. Switch on the CM02.  The card will be automatically detected and the status of each 0V output will start displaying on the CM02 core board screen and in the app.
 
 <p align="center">
