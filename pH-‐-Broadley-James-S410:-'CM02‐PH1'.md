@@ -32,7 +32,7 @@ The pH card will be automatically detected. To confirm this, the installer app w
 <img src="https://github.com/user-attachments/assets/379cb0f6-49a4-4a33-9265-ffccbc763c50" width=40%>
 </p>
 
-## Calibration
+## pH Calibration
 
 > [!NOTE]
 > An Android device with Bluetooth switched-on is required to carry out calibration.
