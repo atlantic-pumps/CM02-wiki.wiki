@@ -23,6 +23,7 @@ Location permissions may be requested which are necessary to obtain Bluetooth pe
 2. Select `Search`. A list of nearby CM02 devices will be displayed, labelled as `EHCM02-XXX` where `XXX` is the serial number of the CM02 device.
 3. Select `Connect` and wait for up to 15 seconds for all peripheral data to appear on the screen.
 
+<br>
 <p align="center">
 <img src="https://github.com/user-attachments/assets/99b74d64-230a-401e-9fcd-93b4ec587659" width=60%>
 </p>
@@ -107,7 +108,7 @@ The CM02 will check that all the required cards are inserted. If all cards are c
 </p>
 
 ## Card parameters
-All parameter inputs & outputs from cards inserted into the CM02 are listed here. This replicates the information displayed on the core board screen. The displayed name for the parameters can be edited via the pencil icon.
+All parameter inputs & outputs from cards inserted into the CM02 are on the device homepage. This replicates the information displayed on the core board screen. The displayed name for the parameters can be edited via the pencil icon.
 
 If a pH sensor is connected, the calibration process can be started by selecting `Calibrate`. Refer to the [calibration instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410#calibration) for more information.
 
