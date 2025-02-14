@@ -10,7 +10,7 @@
 
 ***
 ## Summary
-This will connect a _Vega Vegapuls C21 radar level sensor_ to the CM02 and give the distance from the sensor in millimetres.  This can be displayed on the Senteos online portal with an offset to show tank level, river height or another physical value.
+This will connect a Vega Vegapuls C21 radar level sensor to the CM02 and give the distance from the sensor in millimetres.  This can be displayed on the Senteos online portal with an offset to show tank level, river height or another physical value.
 
 ## Wiring & setup instructions
 > [!WARNING]
