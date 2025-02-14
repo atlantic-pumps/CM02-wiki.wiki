@@ -115,7 +115,7 @@ If a pH sensor is connected, the calibration process can be started by selecting
 ## Firmware updates
 Regular updates are released to the firmware of the CM02. The current firmware version can be found on the device homepage of the EnviroHub Installer app or on the screen of the CM02 core board. The recommended method to update the firmware on a CM02 core board is via the EnviroHub Installer app. This can be completed without opening the enclosure of the CM02.
 
-For instances where this is not possible, such as the CM02 does not have a 4G card or working SIM card, firmware can also be updated via SD card, or via an Atmel-ICE to update the bootloaders as well as the firmware. This page contains instructions on these [alternative update methods](https://github.com/atlantic-pumps/CM02-wiki/wiki/Firmware-updates-via-SD-card-&-Atmel%E2%80%90ICE).
+For instances where this is not possible, such as the CM02 does not have a 4G card or working SIM card, firmware can also be updated via SD card, or via an Atmel-ICE to update the bootloaders as well as the firmware. Instructions can be found on this page on [alternative firmware update methods](https://github.com/atlantic-pumps/CM02-wiki/wiki/Firmware-updates-via-SD-card-&-Atmel%E2%80%90ICE).
 
 ### Update via the app
 >[!NOTE]
