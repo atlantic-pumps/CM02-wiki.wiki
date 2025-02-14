@@ -71,11 +71,6 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 | Turbidity | [Aqualabo NTU sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Aqualabo-Sensor:-'CM02%E2%80%90Turbidity') | `CM02-Turbidity` |  NTU |
 | Turbidity | [Phathom S40-SWW](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW:-'CM02%E2%80%90Phathom') | `CM02-Phathom` | NTU |
 
-
-
-
-
-
 <sup>[1]</sup> Total Suspended Solids is measured via Turbidity. Lab analysis of a sample is required to correlate the NTU measurement to milligram/litre.
 
 ## Peripherals
@@ -98,7 +93,7 @@ Each of these standard systems requires a set list of cards to be inserted into 
 </p>
 
 > [!NOTE]
-> The 4G module must be inserted in slot 12 whilst maintaining the order listed here. See the [4G module](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G) page for more info.
+> The 4G module must be inserted in slot 12 whilst maintaining the order listed here. See the [4G module](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G:-'CM02%E2%80%904G%E2%80%90Module') page for more info.
 
 ## EnviroHub TU02
 | Order | CM02 Card | Function |
