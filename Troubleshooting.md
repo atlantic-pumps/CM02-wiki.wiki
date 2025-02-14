@@ -37,6 +37,7 @@ A list of common queries is provided below. If you are unable to find your issue
 * Is a SIM card installed in the 4G module card?
 * Is the signal strength listed as `poor` in the EnviroHub Installer app? Connect the EnviroHub Installer app to the device. Signal strength is shown on the device homepage under parameters once the app is connected to a device. The antennas on the 4G module can be upgraded with compatible replacements for enhanced network connection.
 * Is the network coverage poor? The SIM card in the 4G module card can be exchanged for a different provider. The Access Point Name (APN) may need updating. This name is provided by the SIM card provider and can be inputted into the CM02 via the EnviroHub Installer app. To update the APN after installing a new SIM card, connect to the device, go the device homepage and under `LTE APN` enter the new APN.
+
 ### C4. App cannot connect
 * Is bluetooth enabled on the mobile device?
 * Is the CM02 switched on? See [CM02 will not switch on](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c1-cm02-will-not-switch-on)
@@ -44,14 +45,14 @@ A list of common queries is provided below. If you are unable to find your issue
 
 ### C5. USB cannot connect for firmware update
 * Is the CM02 switched on?
-* Is the serial monitor set to the correct COM output? On a Windows PC, use `Device Manager` to identify the correct COM port. Under `View` select `Show hidden devices` and expand the `Ports (COM & LPT)` dropdown. Disconnect the USB cable from your PC then reconnect and identify the COM port that was disconnected.
+* Is the serial monitor set to the correct COM output? To identify the correct COM port on a Windows PC, open `Device Manager`. Under `View` select `Show hidden devices` and expand the `Ports (COM & LPT)` dropdown. Disconnect the USB cable from your PC then reconnect and identify the COM port that was disconnected.
 
 ### C6. Core board screen doesn't work
 * Is the CM02 switched on? See [CM02 will not switch on](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c1-cm02-will-not-switch-on)
 * Is the lid sensor obstructed? The core board includes a lid sensor that will switch off the screen when the enclosure lid is closed to save power. This is located between card slots 11 & 12. Check that no wires are obstructing this sensor and causing the screen to remain switched off when the lid is removed.
 
 ### C7. Sensor is not calibrated
-* Can the sensor be calibrated? The only sensor types that should be calibrated by the user are pH probes which will require periodic recalibration - refer to the instructions on [pH sensor calibration](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410#calibration).\
+* Can the sensor be calibrated? pH probes are the only sensor types that should be calibrated by the user. They will require periodic recalibration - refer to the instructions on [pH sensor calibration](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410#calibration).\
 The Phathom S40-SWW turbidity sensor can be recalibrated by your EnviroHub provider. No other sensor type can be recalibrated by the user during their product life.
 * Is the CM02 card faulty? Incorrect readings may be caused by a CM02 card fault. Replace the CM02 card.
 
@@ -65,7 +66,7 @@ The Phathom S40-SWW turbidity sensor can be recalibrated by your EnviroHub provi
 ### C9. Flow not measuring correctly
 * Is the pulse per volume on the flowmeter set correctly? This must match the expected pulse per volume on the CM02. The default value on the CM02 is 100 litres (0.1 m3) per pulse.
 * Is the flowmeter full of water? The flowmeter will read incorrectly in a partially filled pipeline. The flowmeter should be installed in a location where continual, full submersion is guaranteed.
-* Is the flowmeter installed correctly? Typically flowmeters require straight pipe length upstream equal to five pipe diameters and downstream of 3 pipe diameters. Siemens MAG flowmeter may operate correctly with less.
+* Is the flowmeter installed correctly? Typically flowmeters require straight pipe length upstream equal to five pipe diameters and downstream of <sup>3</sup> pipe diameters. Siemens MAG flowmeters may operate correctly with less.
 
 ### C10. pH not measuring correctly
 * Is there a reason for the pH to be high / low? The reading may be correct. Check if there is a reason for the pH to be this value such as recent water pollution.
@@ -108,17 +109,16 @@ Contact the Senteos Portal admin user at your company or the provider of your En
 ### S2. Portal shows device is offline
 * Is the CM02 switched on?
 * Does the CM02 have a good 4G connection? A poor network connection will prevent data uploading to the Senteos portal and the device will be shown as offline. See [CM02 has poor / no network connection](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c3-poor--no-network-connection) for further advice.
-* Is there an electrical short in the enclosure? Check for exposed wires. Cut off spare wires in multicore cable and insulate any exposed wires.
+* Is there an electrical short in the enclosure? Terminate any exposed wires.
 
 ### S3. Data not uploading / incorrect
-* Is the device online? See [Portal shows device is offline] for more advice.
-* Is the sensor wired correctly to the CM02 card?
-* Is the CM02 card installed correctly?
-See details on the specific flow parameter for further advice
-
+* Is the device online? See [Portal shows device is offline]() for more advice.
+* Is the sensor wired correctly to the CM02 card? Refer to the [CM02 card pages]().
+* Is the CM02 card installed correctly? Refer to the [CM02 card pages]().
 ### S4. User dashboard is blank
 * Is this the first time the user has logged in? When a user logs in for the first time, their dashboard view will be blank until they are assigned to a site.
 > A user cannot be assigned to a site before they have logged in.
+* Is the user assigned to the correct sites? The portal will only show data that the user has been assigned to.
 
 ### S5. Settings for a company, site, user, device, parameter or action are incorrect 
 * All entities - companies, sites, users, devices, parameters & actions - can be edited in the admin portal by the admin user.
