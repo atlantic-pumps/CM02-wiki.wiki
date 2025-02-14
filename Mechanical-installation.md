@@ -13,9 +13,9 @@ A CM02 enclosure is supplied with one M16 gland and all other apertures plugged.
 | 1 | Enclosure lid | M4x20mm countersunk, threadforming screw | 4 |
 | 2 | Core board mounting holes| M3x6mm pan head, thread forming screw | 3 |
 | 3 | Rear mounting holes| M4x10mm pan head thread forming screw| 4 | 
-| 3 | M20 gland aperture | M20x1.5 gland or M20x1.5 plug | 1 |
-| 4 | M16 gland aperture | M16x1.5 gland or M16x1.5 plug | 4 |
-| 5 | M12 gland aperture | M12x1.5 gland or M12x1.5 plug | 3 |
+| 4 | M20 gland aperture | M20x1.5 gland or M20x1.5 plug | 1 |
+| 5 | M16 gland aperture | M16x1.5 gland or M16x1.5 plug | 4 |
+| 6 | M12 gland aperture | M12x1.5 gland or M12x1.5 plug | 3 |
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/ae1baef8-8efb-4157-9878-4d197210317a" width=60%>
