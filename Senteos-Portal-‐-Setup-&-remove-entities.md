@@ -72,7 +72,7 @@ Setting up, assigning and removing entities on the Senteos Portal. All entities 
 ### To remove a user
 > [!WARNING]
 > Once a user has been deleted, the email address associated with the account cannot be used again in future.\
-> By default, always remove the user from any sites they are assigned to but leave the account active. Only delete a user account if the email address will not be needed on any future account.
+> It is recommended remove the user from any sites they are assigned to but leave the account active. Only delete a user account if the email address will not be needed on any future account.
 1. After logging in to the admin portal, select `Users` on the left.  This will show a list of existing users.
 2. Use the search bar at the top of the page to find the user to be deleted.
 3. Select the user name and then select `Delete` in the lower right.
@@ -86,7 +86,7 @@ Setting up, assigning and removing entities on the Senteos Portal. All entities 
 3. If necessary, add the new CM01/CM02 by selecting `Add Device` in the top right. This will open a form.
 
 4. Under `General`: 
-   - Enter the Envirohub ID in `System name`. The format is `envirohub` followed by the ID number e.g `envirohub1000`
+   - Enter the EnviroHub ID in `System name`. The format is `envirohub` followed by the ID number e.g `envirohub1000`
    - Enter an optional `Display name` to be displayed instead of the system name [**yes?]
    - Select the `Site`
    - `System overview documents` such as PFDs can be uploaded if available.
@@ -97,8 +97,8 @@ Setting up, assigning and removing entities on the Senteos Portal. All entities 
 
 6. Under `Geoposition`:
    - Set the `Time zone`. This should be set to a city within the time zone, not `GMT +/- X`
-   - `GPS automatic updates` can be enabled if **[...?]**
-   - **[... If not automatic?]** Enter the device location. Either enter a What3Words phrase and select `Update coordinates` or enter the coordinates manually.
+   - `GPS automatic updates` can be enabled for a CM01. The CM02 does not have GPS so this must be unticked and the location manually inputted below.
+   - Enter the device location. Either enter a What3Words phrase and select `Update coordinates` or enter the coordinates manually.
 
 7. Under observation period:
    - If you wish to hide data outside of a set date range, input the desired date range in the `Observe from` and `Observe to` fields. Otherwise leave blank.
@@ -121,7 +121,7 @@ Setting up, assigning and removing entities on the Senteos Portal. All entities 
 1. After logging in to the admin portal, select `Parameters` on the left.  This will show a list of existing parameters.
 2. Use the search bar at the top of the page to check if the parameter is already on the system.
 3. If necessary, add the new parameter by selecting `Add Parameter` in the top right. This will open a form.
-4. Under `Template`, select the relevant parameter. This will auto-populate the required fields. If the parameter required is not available, select `Misc. Analogue Input`.\
+4. Under `Template`, select the relevant parameter. This will auto-populate the required fields. If the parameter required is not available, select `Misc. Analogue Input`.
 5. In the first section, for any fields not already populated:
    - Enter a `Graph name` to be displayed as the graph title on the portal
    - Select the `Device` that this parameter will be assigned to e.g. `envirohub1000`.
