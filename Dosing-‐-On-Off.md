@@ -14,7 +14,7 @@ The required dose rate is sent to the card, and the card outputs calculates the 
 
 ## Wiring & setup instructions
 > [!WARNING] 
-> Disconnect power from the CM02 before inserting cards.\
+> Disconnect power from the CM02 before inserting cards.
 
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
 2. Connect the wires from the turbidity sensor into the terminals on the `CM02-Dose85MP5` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
