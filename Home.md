@@ -3,7 +3,7 @@ This is the wiki for Envirohub CM02 and the Senteos online portal - a home for a
 
 We believe the CM02 is a market leading product in the sector of water quality monitoring and control and we hope that this wiki facilitates you in making full use of its wide ranging capabilities.
 <p align="center">
-<img src="https://github.com/user-attachments/assets/0c0952ac-a3db-47c0-b573-d68b125bd908" width=30%>
+<img src="https://github.com/user-attachments/assets/ad7f03db-f493-4d34-a5e4-facb4c03ee54" width=30%>
 <img width=10%>
 <img src="https://github.com/user-attachments/assets/74f9ae80-184a-4f5e-911b-d3ba0dd9e606" width=38%>
 </p>
