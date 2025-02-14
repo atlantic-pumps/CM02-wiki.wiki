@@ -9,7 +9,7 @@ We believe the CM02 is a market leading product in the sector of water quality m
 </p>
 
 ### How to use this wiki
-You can navigate around the information in this wiki by the links in the main sidebar on the right side of the screen. Within most sections there are links to subpages.
+You can navigate this wiki by the main sidebar links on the right side of the screen. Within most sections there are links to subpages.
 
 You can also search for specific pages by the `> Pages` dropdown towards the top right of the screen. Select `Find a page...` to search all pages.
 
@@ -17,12 +17,12 @@ This wiki is updated regularly as new firmware and hardware is released. If you 
 
 ***
 # Contents
-### [Home](https://github.com/atlantic-pumps/CM02-wiki/wiki)
-### [Connecting Inputs & Outputs](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs)
-### [Mechanical Installation](https://github.com/atlantic-pumps/CM02-wiki/wiki/Mechanical-installation)
-### [EnviroHub Installer app](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App)
-### [Senteos Online Portal](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Online-Portal)
-### [Troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting)
+### [1. Home](https://github.com/atlantic-pumps/CM02-wiki/wiki)
+### [2. Connecting Inputs & Outputs](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs)
+### [3. Mechanical Installation](https://github.com/atlantic-pumps/CM02-wiki/wiki/Mechanical-installation)
+### [4. EnviroHub Installer app](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App)
+### [5. Senteos Online Portal](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Online-Portal)
+### [6. Troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting)
 
 ***
 
