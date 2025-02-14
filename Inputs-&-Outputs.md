@@ -98,26 +98,26 @@ Each of these standard systems requires a set list of cards to be inserted into 
 ## Envirohub TU02
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
-|1|`PH1-A`|pH|
-|2|`FlowP-B`|Flowrate|
-|3|`Switch-A`|Selector switch input|
-|4|`SwitchOR-A`|Pump output and floatswitch input|
-|5|`SwitchOR-A`|Solenoid output|
-|6|`Dose85MP5-A`|2x Dosing pumps|
-|7|`SwitchOR-A`|Agitator output|
-|8|`PSU24-C`|24V DC power supply|
+|1|`PH1`|pH|
+|2|`FlowP`|Flowrate|
+|3|`Switch`|Selector switch input|
+|4|`SwitchOR`|Pump output and floatswitch input|
+|5|`SwitchOR`|Solenoid output|
+|6|`Dose85MP5`|2x Dosing pumps|
+|7|`SwitchOR`|Agitator output|
+|8|`PSU24`|24V DC power supply|
 |9|`4G Module`| 4G connectivity |
 
 ## Envirohub HL150
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
-|1|`Phathom-B`|Turbidity 1|
-|2|`Phathom-B`|Turbidity 2|
-|3|`Phathom-B`|Turbidity 3|
-|4|`SwitchOR-A`|Relay output pump 1|
-|5|`SwitchOR-A`|Relay output pump 2|
-|6|`SwitchOR-A`|Relay output pump 3|
-|7|`SwitchOR-A`|Relay output solenoid valve|
-|8|`PanelPilot-A`|Touchscreen|
-|9|`PSU24-C`|24V DC power supply|
+|1|`Phathom`|Turbidity 1|
+|2|`Phathom`|Turbidity 2|
+|3|`Phathom`|Turbidity 3|
+|4|`SwitchOR`|Relay output pump 1|
+|5|`SwitchOR`|Relay output pump 2|
+|6|`SwitchOR`|Relay output pump 3|
+|7|`SwitchOR`|Relay output solenoid valve|
+|8|`PanelPilot`|Touchscreen|
+|9|`PSU24`|24V DC power supply|
 |10|`4G Module`| 4G connectivity |
