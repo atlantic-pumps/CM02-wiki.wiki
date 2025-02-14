@@ -112,7 +112,7 @@ The recommended method to update the firmware on a CM02 core board is via the En
 9. The download should be complete after approximately 1 minute. The CM02 screen will restart.
 The update is now complete.
 
-## [Updates Log](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updates-Log)
+## Updates Log
 Refer to the [updates log](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updates-Log) for a record of all updates to the CM02 and the Senteos portal.
 
 [diagram app screens]
