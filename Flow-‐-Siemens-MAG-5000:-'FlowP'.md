@@ -4,7 +4,7 @@
 | **Component name** | Siemens MAG 5000 (24V & 230V)|
 | **Function** | Flow measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/28c5a8b4-cb3a-4931-ae2a-98d95eafd0e3" width=30%>
-| **CM02 card required** | `FlowP-B`|
+| **CM02 card required** | `FlowP`|
 | CM02 card image | <img src="https://github.com/user-attachments/assets/1a9f17ff-12d9-4818-bd98-9c05f79a2b39" width=30%> |
 
 ***
@@ -12,7 +12,7 @@
 This will connect a Siemens Magflow meter to the CM02. It counts pulses from the flow meter with a default scaling of 100 litres (0.1 m3) per pulse.
 It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) versions.
 > [!NOTE] 
-> Note that the pulse duration from the flowmeter must be set to 25 milliseconds or greater. This can be viewed / modified in the flowmeter setup. By default, the factory setting is 66 milliseconds.\
+> Note that the pulse duration from the flowmeter must be set to 25 milliseconds or greater. This can be viewed / modified in the flowmeter setup. The factory setting is 66 milliseconds.\
 > The manual for the MAG 5000 can be found [here](https://cache.industry.siemens.com/dl/files/683/109810683/att_1103281/v1/A5E02338368en_MAG_5000-6000_OI_en-US.pdf). Refer to page 38 for wiring instructions.
 
 ## Wiring & setup instructions
@@ -34,17 +34,17 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 | Earth/Ground | Earth/Ground |
 
 2. Feed the signal cable from flow meter through the appropriate gland in the CM02 enclosure.
-3. Connect the wires from the flow meter sensor into the terminals on the `FlowP-B` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+3. Connect the wires from the flow meter sensor into the terminals on the `FlowP` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 | Flow meter terminal | CM02 FlowP-B terminal|
 | :---: | :---: |
 | 57 | R |
 | 56 | S |
 
-4. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-5. Cut off all other wires that are unused and ensure they cannot cause shorting.
+4. Insert the card into a card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
+5. Terminate all other wires that are unused to ensure they cannot cause shorting.
 6. Switch on the CM02.\
-The CM02 will automatically detect the sensor card is inserted. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
+The CM02 will automatically detect the flow card is inserted. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 
 <p align="center">
