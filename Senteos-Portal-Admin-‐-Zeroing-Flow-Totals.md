@@ -8,7 +8,7 @@ The total flow recorded by a flowmeter can be reset to zero on the Senteos Porta
 2. Select `Add Action` in the top right.
 3. Select the EnviroHub number in the `Device` field e.g. `envirohub500`
 4. Type `Flow zero` in the `Name` field or similar to reflect the purpose of the action.
-5. In the `Parameter serial` field type, `TRS` followed by the flow total parameter serial number (found in the [EnviroHub Installer app]()) For example `TRS123` for a flow total with serial number `123` (`00123`).
+5. In the `Parameter serial` field type, `TRS` followed by the flow total parameter serial identifier (found in the [EnviroHub Installer app](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#device-homescreen)) For example `TRS123` for a flow total with serial identifier `123` (`00123`).
 6. For `Type` select `Digital`.
 7. For `Input type` select `Boolean`.
 8. Leave `Units` blank.
