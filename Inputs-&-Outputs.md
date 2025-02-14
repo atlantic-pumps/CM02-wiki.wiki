@@ -54,7 +54,7 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 | :---: | :---: | :---: |
 | Contactor on/off | [Generic actuator control e.g. pump](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-%E2%80%90-on-off) | `CM02-SwitchOR` |
 | Dosing on/off | [Stenner 85MP5 or other fixed dose rate pump](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dosing-%E2%80%90-On-Off)| `CM02-Dose85MP5` |
-| Valve open/close | [24VDC actuated valve](https://github.com/atlantic-pumps/CM02-wiki/wiki/Valve-%E2%80%90-Open-&-Close) | `CM02-Valve24DC` |
+| Valve open/close | [Actuated valve 24VDC](https://github.com/atlantic-pumps/CM02-wiki/wiki/Valve-%E2%80%90-Open-&-Close) | `CM02-Valve24DC` |
 
 ## Measurement
 
