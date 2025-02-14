@@ -23,7 +23,7 @@ This will connect a Broadley James pH sensor to the CM02.
 | Core | Core |
 | Sheath | Sheath |
 
-3. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+3. Insert the card into a card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
 4. Switch on the CM02.\
 The pH card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 5. The pH sensor will require calibration for use. Refer to the calibration instructions.
