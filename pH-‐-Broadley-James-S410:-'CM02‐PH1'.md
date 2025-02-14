@@ -43,7 +43,7 @@ The pH card will be automatically detected. To confirm this, the installer app w
 4. Find the pH sensor in the parameter list and wait for the pH reading to stabilise.
 5. Select `Calibrate`.\
 The CM02 will beep for a few seconds whilst it records measurements. After 10-15 seconds, the new calibrated pH value will appear in the app.
-6. Repeat this for one or two other buffer solutions as required to complete the calibration. Rinse the sensor with water before submerging in a different buffer solution.
+6. Repeat this process for one or two other buffer solutions as required to complete the calibration. Rinse the sensor with water before submerging in a different buffer solution.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/dcbf9d0a-ba7b-4ee5-b501-d83d19136013" width=30%>
