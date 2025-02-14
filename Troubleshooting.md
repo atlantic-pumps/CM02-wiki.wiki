@@ -52,7 +52,7 @@ A list of common queries is provided below. If you are unable to find your issue
 * Is the lid sensor obstructed? The core board includes a lid sensor that will switch off the screen when the enclosure lid is closed to save power. This is located between card slots 11 & 12. Check that no wires are obstructing this sensor and causing the screen to remain switched off when the lid is removed.
 
 ### C7. Sensor is not calibrated
-* Can the sensor be calibrated? pH probes are the only sensor types that should be calibrated by the user. They will require periodic recalibration - refer to the instructions on [pH sensor calibration](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410#calibration).\
+* Can the sensor be calibrated? pH probes are the only sensor types that should be calibrated by the user. They will require periodic recalibration - refer to the instructions on [pH sensor calibration](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410:-'CM02%E2%80%90PH1'#ph-calibration).\
 The Phathom S40-SWW turbidity sensor can be recalibrated by your EnviroHub provider. No other sensor type can be recalibrated by the user during their product life.
 * Is the CM02 card faulty? Incorrect readings may be caused by a CM02 card fault. Replace the CM02 card.
 
