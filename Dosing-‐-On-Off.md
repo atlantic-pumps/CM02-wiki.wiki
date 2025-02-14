@@ -24,7 +24,7 @@ The required dose rate is sent to the card, and the card outputs calculates the 
 | 0V pump relay 1 | 0V 1 |
 | 0V pump relay 2 | 0V 2 |
 
-3. Cut off all other wires that are unused and ensure they cannot cause shorting.
+3. Terminate all other wires that are unused to ensure they cannot cause shorting.
 > [!NOTE]
 > Actuator cards including the `CM02-Dose85MP5` must be inserted in the correct position on the core board. This is to for the CM02 to identify the correct output where more than one of the same card is installed. Refer to the card locations for [standard configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#standard-setup-configurations).
 4. Insert the card into the card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
