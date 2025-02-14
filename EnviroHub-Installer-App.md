@@ -137,5 +137,3 @@ The update is now complete.
 
 ## Updates Log
 Refer to the [updates log](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updates-Log) for a record of all updates to the CM02 and the Senteos portal.
-
-[diagram app screens]
