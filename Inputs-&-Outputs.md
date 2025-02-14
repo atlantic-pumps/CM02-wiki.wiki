@@ -88,12 +88,12 @@ Systems that _do_ control outputs require configuration via the [EnviroHub Insta
 
 Each of these standard systems requires a set list of cards to be inserted into the CM02 core board. They must be inserted in the order listed, moving anticlockwise around the board starting at the top left corner. The specific card slot used is not set and card slots can be left empty between cards as long as the order is maintained.
 
-> [!NOTE]
-> The 4G module must be inserted in slot 12 whilst maintaining the order listed here. See the [4G module]() page for more info.
-
 <p align="center">
 <img src="https://github.com/user-attachments/assets/d6ed141e-4448-4548-bccd-eb60400b7958" width=50%>
 </p>
+
+> [!NOTE]
+> The 4G module must be inserted in slot 12 whilst maintaining the order listed here. See the [4G module](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G) page for more info.
 
 ## Envirohub TU02
 | Order | CM02 Card | Function |
