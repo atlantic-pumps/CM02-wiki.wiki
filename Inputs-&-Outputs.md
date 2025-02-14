@@ -1,4 +1,4 @@
-The EnviroHub CM02 is a fully modular PLC. It consists of a core board in an enclosure into which removeable _cards_ are inserted. Each card contains the required control electronics for a specific input or output component such as a pH sensor, 4G connectivity or a pump. A system can be quickly modified by adding additional cards to connect other components and custom configurations can be created on the EnviroHub Installer app.
+The EnviroHub CM02 is a fully modular PLC. It consists of a core board in an enclosure into which removeable _cards_ are inserted. Each card contains the required control electronics for a specific input or output component such as a pH sensor, 4G connectivity or a pump. A system can be quickly modified by adding additional cards to connect other components and custom system configurations can be created on the EnviroHub Installer app.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/95aa68dd-9c76-4c7d-8a01-d84ff4c54595" width=50%>
@@ -16,7 +16,7 @@ The base unit includes only the core board and the enclosure. Bluetooth and the 
 </p>
 
 ### Standard unit
-The standard unit includes all the required cards to monitor flow, turbidity and pH remotely plus the core board and enclosure.
+The standard unit includes all the required cards to monitor flow, turbidity and pH remotely via the Senteos portal plus the core board and enclosure.
 | | CM02 Standard Unit contents | Function |
 | --- | --- | --- |
 | 1 | CM02 core board, enclosure, screws, lid seal, 1x M16 gland, 7x aperture plugs | |
