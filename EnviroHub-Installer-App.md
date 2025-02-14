@@ -132,7 +132,7 @@ The recommended method to update the firmware on a CM02 core board is via the En
 The update is now complete.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/1d0a87dc-1dcf-4909-99b1-206ccb226a95" width=20%>
+<img src="https://github.com/user-attachments/assets/1d0a87dc-1dcf-4909-99b1-206ccb226a95" width=30%>
 </p>
 
 ## Updates Log
