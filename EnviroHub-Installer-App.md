@@ -58,20 +58,35 @@ To modify or create a new state machine:
 1. Select `State Machines`. This displays a list of all state machines currently running on the device. These state machines can be renamed using the pencil icon.
 2. Select an existing state machine or select `Add state machine`. This displays a list of all states within that state machine. These state can be renamed using the pencil icon.
 3. A state machine requires a minimum of two states. Select an existing state to modify it or select `Add state`. This displays a summary of the state name and and state machine name, and options for `Rules` and `Conditions`. A rule sets an output whilst in that state and a condition triggers a transition to a different state when the condition is met.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/e161069a-5012-4fed-a460-1686b3f58ec9" width=80%>
+</p>
+
 4. To create a rule, select `Rules` then select `Add rule`.
    - Under `Output peripheral serial`, enter the 5 digit reference number for the output to be set. This can be found on the device homepage as the prefix to each parameter e.g. 00263.
    - Rule type can be set to `Set`, `Map`, `PID` and `Limit`
-      -`Set` will set the output to a value.
-      -`Map` will apply linear interpolation from an input to an output within specified ranges.
-      -`PID` will apply PID control to the output based upon an input and a target value.
-      -`Limit` will limit the output to a minimum or maximum value.
+      - `Set` will set the output to a value.
+      - `Map` will apply linear interpolation from an input to an output within specified ranges.
+      - `PID` will apply PID control to the output based upon an input and a target value.
+      - `Limit` will limit the output to a minimum or maximum value.
    - Select `Submit` to create the rule.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/0d85ea3d-b262-44bb-8d03-a1cdb14436ab" width=80%>
+</p>
+
 5. To create a condition, select `Conditions` then select `Add condition`.
    - Under `Peripheral serial`, enter the 5 digit reference number for the input to be compared against the condition. This can be found on the device homepage as the prefix to each parameter e.g. 00263. If the input is to be time elapsed, enter 0.
    - Set the `Operator` and `Setpoint`.
    - Set the state to transition to if the condition is `True`.
    - If the condition is to be an AND or OR statement, select this option.
    - Select `Submit`.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/2f56c091-a04c-4188-8fc9-42b6ac693fe3" width=80%>
+</p>
+
 6. If the condition is to be an AND or OR statement, create another condition. The AND / OR previously selected will apply to this subsequent condition.
 7. Add further rules and conditions as required. The state machine is now complete and active.
 
@@ -86,6 +101,10 @@ Configurators are used to configure the CM02 device to a preset system type such
 2. A list of available system types will be displayed. Select `Apply`.
 
 The CM02 will check that all the required cards are inserted. If all cards are confirmed present, all existing rules and states will be reset and the system configured to this new system type. A confirmation message will be displayed. If not all required cards are found, the configuration will cancel and return to the device homepage.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/3af39221-2e79-41e1-9a66-390625f4779e" width=80%>
+</p>
 
 ## Card parameters
 All parameter inputs & outputs from cards inserted into the CM02 are listed here. This replicates the information displayed on the core board screen. The displayed name for the parameters can be edited via the pencil icon.
