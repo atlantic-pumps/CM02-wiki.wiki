@@ -44,7 +44,7 @@ The device homescreen is displayed once the app is connected to a specific CM02 
 </p>
 
 ## State machines
-A state machine is used to control any CM02 that updates system outputs based upon a system input. Systems that do not control outputs such as an EnviroHub Monitoring Unit do not require a state machine.
+A state machine is used to control any CM02 that updates system outputs based upon a system input. Systems that do not control outputs do not require a state machine.
 
 A state machine has a number of states in which outputs and variables are set to certain values, and conditions that trigger the transition between states.\
 The standard configurators in the EnviroHub Installer app are a shortcut that avoids the need to create a state machine manually. If the system is not a standard setup, an existing state machine can be modified or a new state machine created. For advanced systems, multiple state machines can be created on a single device and will run in parrallel. Cases where this may be useful include if a single CM02 is controlling two systems simultaneously.
