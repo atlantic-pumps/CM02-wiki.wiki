@@ -1,11 +1,11 @@
 >[!NOTE]
-Currently the Envirohub Installer app is only available on Android. An iOS version will be released in a future update.
+Currently the EnviroHub Installer app is only available on Android. An iOS version will be released in a future update.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/bfa6941a-28b3-4db6-a76e-8b85f2aabb61" width=40%>
 </p>
 
-The Envirohub Installer app allows a mobile device to connect to a CM02 via Bluetooth. This is intended for use by installers and maintenance technicians as the primary method to configure systems, update firmware and calibrate probes. It is not intended as a means for end users to view monitored parameters. This should be done via the [Senteos online portal](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Online-Portal).
+The EnviroHub Installer app allows a mobile device to connect to a CM02 via Bluetooth. This is intended for use by installers and maintenance technicians as the primary method to configure systems, update firmware and calibrate probes. It is not intended as a means for end users to view monitored parameters. This should be done via the [Senteos online portal](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Online-Portal).
 
 The app can be found on the [Google Play Store](https://play.google.com/store/apps/details?id=com.atlanticpumps.envirohubinstaller&hl=en) by searching for `EnviroHub Installer`. 
 
@@ -32,16 +32,20 @@ Restart the app to connect to a new device.
 ## Device homescreen
 The device homescreen is displayed once the app is connected to a specific CM02 device.
 
-1. `Device name`
-2. `Firmware Version` The current firmware version installed on the CM02 is shown. Select this to search for available updates.
-3. `State machines` [....]
-4. `Configurators` Select this to configure the CM02 to a standard setup. Refer to...
-5. `LTE APN` Select this to update the device Access Point Name (APN) if the SIM card is changed.
-6. Card parameters. Any parameter inputs & outputs from cards inserted into the CM02 are listed here. The 5 digit prefix number is the serial identifier required to create custom state machines.
-
 <p align="center">
 <img src="https://github.com/user-attachments/assets/16afa437-6793-48ee-9086-5c03d8a0f312" width=30%>
 </p>
+
+|Label|Field|Description|
+|:---:|:---:|---|
+|1.|`Device name`||
+|2.|`Firmware Version`|The current firmware version installed on the CM02 is shown. Select this to search for available updates.|
+|3.|`State machines`|Setup up custom control rules.|
+|4.|`Configurators`|Configure the CM02 to a standard setup.|
+|5.|`LTE APN`|Update the device Access Point Name (APN) if the SIM card is changed.|
+|6.|Card parameters|Any parameter inputs & outputs from cards inserted into the CM02 are listed here. The 5 digit prefix number is the serial identifier required to create custom state machines.|
+
+
 
 ## State machines
 A state machine is used to control any CM02 that updates system outputs based upon a system input. Systems that do not control outputs do not require a state machine.
@@ -91,9 +95,9 @@ All parameter inputs & outputs from cards inserted into the CM02 are listed here
 If a pH sensor is connected, the calibration process can be started by selecting `Calibrate`. Refer to the instructions [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410#calibration) for more information.
 
 ## Firmware updates
-Regular updates are released to the firmware of the CM02. The current firmware version can be found on the device homepage of the Envirohub Installer app or on the screen of the CM02 core board.
+Regular updates are released to the firmware of the CM02. The current firmware version can be found on the device homepage of the EnviroHub Installer app or on the screen of the CM02 core board.
 
-The recommended method to update the firmware on a CM02 core board is via the Envirohub Installer app. This can be completed without opening the enclosure of the CM02. For instances where this is not possible, such as the CM02 does not have a 4G card or working SIM card, firmware can also be updated via SD card. A third option exists using an Atmel-ICE to update the bootloaders as well as the firmware. Click [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Firmware-updates-via-SD-card-&-Atmel%E2%80%90ICE) for instructions on these alternative methods.
+The recommended method to update the firmware on a CM02 core board is via the EnviroHub Installer app. This can be completed without opening the enclosure of the CM02. For instances where this is not possible, such as the CM02 does not have a 4G card or working SIM card, firmware can also be updated via SD card. A third option exists using an Atmel-ICE to update the bootloaders as well as the firmware. Click [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Firmware-updates-via-SD-card-&-Atmel%E2%80%90ICE) for instructions on these alternative methods.
 
 ### Update via the app
 >[!NOTE]
