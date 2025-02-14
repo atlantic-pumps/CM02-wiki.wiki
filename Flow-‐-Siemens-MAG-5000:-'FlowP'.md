@@ -53,6 +53,6 @@ The CM02 will automatically detect the flow card is inserted. To confirm this, t
 </p>
 
 ### Calibration
-Confirm that the flow per pulse output from the flowmeter is set to match the input expected by the CM02 (default 100 litres (0.1 m3) per pulse.)
+Confirm that the flow per pulse output from the flowmeter is set to match the input expected by the CM02. The default is 100 litres (0.1 m<sup>3</sup>) per pulse.
 
 No other calibration is required.
