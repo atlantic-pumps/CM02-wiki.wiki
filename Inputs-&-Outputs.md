@@ -98,26 +98,26 @@ Each of these standard systems requires a set list of cards to be inserted into 
 ## EnviroHub TU02
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
-|1|`PH1`|pH|
-|2|`FlowP`|Flowrate|
-|3|`Switch`|Selector switch input|
-|4|`SwitchOR`|Pump output and floatswitch input|
-|5|`SwitchOR`|Solenoid output|
-|6|`Dose85MP5`|2x Dosing pumps|
-|7|`SwitchOR`|Agitator output|
-|8|`PSU24`|24V DC power supply|
-|9|`4G Module`| 4G connectivity |
+|1|`CM02-PH1`|pH|
+|2|`CM02-FlowP`|Flowrate|
+|3|`CM02-Switch`|Selector switch input|
+|4|`CM02-SwitchOR`|Pump output and floatswitch input|
+|5|`CM02-SwitchOR`|Solenoid output|
+|6|`CM02-Dose85MP5`|2x Dosing pumps|
+|7|`CM02-SwitchOR`|Agitator output|
+|8|`CM02-PSU24`|24V DC power supply|
+|9|`CM02-4G Module`| 4G connectivity |
 
 ## EnviroHub HL150
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
-|1|`Phathom`|Turbidity 1|
-|2|`Phathom`|Turbidity 2|
-|3|`Phathom`|Turbidity 3|
-|4|`SwitchOR`|Relay output pump 1|
-|5|`SwitchOR`|Relay output pump 2|
-|6|`SwitchOR`|Relay output pump 3|
-|7|`SwitchOR`|Relay output solenoid valve|
-|8|`PanelPilot`|Touchscreen|
-|9|`PSU24`|24V DC power supply|
-|10|`4G Module`| 4G connectivity |
+|1|`CM02-Phathom`|Turbidity 1|
+|2|`CM02-Phathom`|Turbidity 2|
+|3|`CM02-Phathom`|Turbidity 3|
+|4|`CM02-SwitchOR`|Relay output pump 1|
+|5|`CM02-SwitchOR`|Relay output pump 2|
+|6|`CM02-SwitchOR`|Relay output pump 3|
+|7|`CM02-SwitchOR`|Relay output solenoid valve|
+|8|`CM02-PanelPilot`|Touchscreen|
+|9|`CM02-PSU24`|24V DC power supply|
+|10|`CM02-4G Module`| 4G connectivity |
