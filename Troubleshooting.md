@@ -112,9 +112,9 @@ Contact the Senteos Portal admin user at your company or the provider of your En
 * Is there an electrical short in the enclosure? Terminate any exposed wires.
 
 ### S3. Data not uploading / incorrect
-* Is the device online? See [Portal shows device is offline]() for more advice.
-* Is the sensor wired correctly to the CM02 card? Refer to the [CM02 card pages]().
-* Is the CM02 card installed correctly? Refer to the [CM02 card pages]().
+* Is the device online? See [Portal shows device is offline](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#s2-portal-shows-device-is-offline) for more advice.
+* Is the sensor wired correctly to the CM02 card? Refer to the [CM02 card pages](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#available-inputs--outputs).
+* Is the CM02 card installed correctly? Refer to the [CM02 card pages](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#available-inputs--outputs).
 ### S4. User dashboard is blank
 * Is this the first time the user has logged in? When a user logs in for the first time, their dashboard view will be blank until they are assigned to a site.
 > A user cannot be assigned to a site before they have logged in.
