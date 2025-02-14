@@ -3,12 +3,10 @@ The CM02 is mounted in an enclosure with pre-drilled and tapped holes for mechan
 
 The enclosure must be installed on a vertical surface and attached by four screws into the rear of the enclosure. The enclosure should be orientated with the glands located on the side and bottom faces. The lid of the enclosure is removed by unscrewing the four screws in the front of the lid. Each gland aperture can be plugged or glanded.
 
-A CM02 enclosure will be supplied with one M16 gland and all other apertures plugged.
+A CM02 enclosure is supplied with one M16 gland and all other apertures plugged. As of spring 2025, a conformal coating is applied to CM02 PCBs for water-resistance.
 
 > [!WARNING]
 > Only mount the enclosure in a vertical position to avoid the risk of water ingress. 
-
-
 
 | | Location | Fixture | Quantity |
 | :---: | :---: | :---: | :---: |
@@ -24,5 +22,3 @@ A CM02 enclosure will be supplied with one M16 gland and all other apertures plu
 <img src="https://github.com/user-attachments/assets/9bbb6c7c-6ebc-4565-a1af-e38be3b71bf7" width=60%>
 <img src="https://github.com/user-attachments/assets/1bfa37a9-8e4f-4de0-92b0-2800b6db6f2a" width=60%>
 </p>
-
-As of spring 2025, a conformal coating is applied to CM02 PCBs for water-resistance.
