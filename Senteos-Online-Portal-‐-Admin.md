@@ -4,7 +4,7 @@ and manage companies, sites, devices and users as well as modify other settings 
 ## User types
 The following user types are available within the Senteos portal:
 <p align="center">
-<img width=40% src="https://github.com/user-attachments/assets/eada4759-aebc-4484-b155-8571ed653b1d">
+<img width=50% src="https://github.com/user-attachments/assets/eada4759-aebc-4484-b155-8571ed653b1d">
 </p>
 
 <br> <br>
