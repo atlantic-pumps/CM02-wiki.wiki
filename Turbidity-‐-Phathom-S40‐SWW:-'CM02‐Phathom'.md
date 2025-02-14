@@ -29,7 +29,7 @@ Total suspended solids is also measured via turbidity. Lab analysis of a sample 
 | Yellow | Yellow |
 | Black | Black |
 
-3. Cut off all other coloured wires that are unused and ensure they cannot cause shorting.
+3. Terminate all other coloured wires that are unused to ensure they cannot cause shorting.
 4. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 5. Switch on the CM02.\
 The turbidity card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
