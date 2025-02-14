@@ -33,11 +33,9 @@ Once logged in, you can proceed to adding an action which will trigger dose rate
 12. In `Step` enter a suitable step size. For example 0.000001 would allow dose rate to be adjusted by one volumetric part per million.
 12. Click `Save`.
 
-[image actions window]
-[image actions setup window]
-
-![Sensteos_action_setup](https://github.com/user-attachments/assets/fed77cf8-c644-4ec7-988d-4ec5608895ea)
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/fed77cf8-c644-4ec7-988d-4ec5608895ea" width=50%>
+</p>
 
 ## Editing the dose rate action
 To edit the dose rate action, select `Actions` on the Senteos portal admin homepage and select the dose rate to be edited. Update the settings required and select `Save`.
