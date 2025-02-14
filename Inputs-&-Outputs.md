@@ -95,7 +95,7 @@ Each of these standard systems requires a set list of cards to be inserted into 
 > [!NOTE]
 > The 4G module must be inserted in slot 12 whilst maintaining the order listed here. See the [4G module](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G) page for more info.
 
-## Envirohub TU02
+## EnviroHub TU02
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
 |1|`PH1`|pH|
@@ -108,7 +108,7 @@ Each of these standard systems requires a set list of cards to be inserted into 
 |8|`PSU24`|24V DC power supply|
 |9|`4G Module`| 4G connectivity |
 
-## Envirohub HL150
+## EnviroHub HL150
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
 |1|`Phathom`|Turbidity 1|
