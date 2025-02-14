@@ -33,8 +33,8 @@ Reverse voltage rectification is included. Overcurrent protection is also includ
 | 24V DC | 24V |
 | 0V | - |
 
-3. Cut off all other wires that are unused and ensure they cannot cause shorting.
-4. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+3. Terminate all other wires that are unused to ensure they cannot cause shorting.
+4. Insert the card into a card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
 5. Switch on the CM02. The supply voltage will be displayed on the CM02 core board screen and in the app.
 
 <p align="center">
