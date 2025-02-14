@@ -33,18 +33,16 @@ Once logged in, you can proceed to adding an action which will trigger dose rate
 12. In `Step` enter a suitable step size. For example 0.000001 would allow dose rate to be adjusted by one volumetric part per million.
 12. Click `Save`.
 
+Once the dose rate action has been created, this action will be shown in the `Actions` window of the Senteos Portal admin. The action will have the name that was assigned in the setup. A button or input option will now be displayed at the top of device page for the assigned device.
+
 <p align="center">
-<img src="https://github.com/user-attachments/assets/fed77cf8-c644-4ec7-988d-4ec5608895ea" width=50%>
+<img src="https://github.com/user-attachments/assets/fed77cf8-c644-4ec7-988d-4ec5608895ea" width=60%>
 </p>
 
 ## Editing the dose rate action
 To edit the dose rate action, select `Actions` on the Senteos portal admin homepage and select the dose rate to be edited. Update the settings required and select `Save`.
 
 ## Triggering the dose rate action
-Once the dose rate action has been created, this action will be shown in the `Actions` window of the Senteos Portal admin. The action will have the name that was assigned in the setup.
-
-To update the dose rate, enter a new required dose rate in the action and select `Set`. This will send a command to the device to update the rule that controls dosing. When the device is next online, the device will carry out the requested action and display the current set level next to the input.
+The button or input option to trigger the action is displayed at the top of device page for the assigned device. Enter a new required dose rate in the action and select `Set`. This will send a command to the device to update the rule that controls dosing. When the device is next online, the device will carry out the requested action and display the current set level next to the input.
 
 For unauthorised users, the input will be greyed out.
-
-[image dose rate input window]
