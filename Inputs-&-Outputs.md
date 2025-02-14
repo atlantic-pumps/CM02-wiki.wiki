@@ -52,24 +52,29 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 
 | Function | Component | CM02 Card |
 | :---: | :---: | :---: |
-| Dosing on/off | [Stenner 85MP5 or other fixed dose rate pump](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dosing-%E2%80%90-On-Off)| `CM02-Dose85MP5` |
 | Contactor on/off | [Generic actuator control e.g. pump](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-%E2%80%90-on-off) | `CM02-SwitchOR` |
+| Dosing on/off | [Stenner 85MP5 or other fixed dose rate pump](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dosing-%E2%80%90-On-Off)| `CM02-Dose85MP5` |
 | Valve open/close | [24VDC actuated valve](https://github.com/atlantic-pumps/CM02-wiki/wiki/Valve-%E2%80%90-Open-&-Close) | `CM02-Valve24DC` |
 
 ## Measurement
 
 | Function | Component | CM02 Card | Measured value |
 |:---:|:---:|:---:|:---:|
+| Dissolved oxygen | [In-Situ RDOBlue probe](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dissolved-Oxygen-%E2%80%90-In%E2%80%90Situ-RDOBlue-probe) |  `CM02-RDOBlue` | DO Concentration, DO saturation |
+| Distance / Depth | [Vega Vegapuls C21 radar level sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/Distance-%E2%80%90-Vega-Vegapuls-C21-radar-level-sensor) | `CM02-VegapulsC21` | mm | 
 | Flow | [Siemens MAG 5000](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000) | `FlowP` | m<sup>3</sup>/hr, litre/sec |
 | Flow | [Siemens MAG 8000](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-8000) | `FlowP` | m<sup>3</sup>/hr, litre/sec |
 | Flow | [Any mechanical flowmeter](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Any-mechanical-flowmeter) | `FlowP` | m<sup>3</sup>/hr, litre/sec |
+| pH | [Broadley James pH sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410) | `CM02-PH1` | pH |
+| Redox | [Khrone ORP 1590 probe](https://github.com/atlantic-pumps/CM02-wiki/wiki/Redox-%E2%80%90-Khrone-ORP-1590-probe) | `CM02-ORP1590` | ORP, mV |
+|Total Suspended Solids <sup>[1]</sup>| [Phathom S40-SWW](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW) | `CM02-Phathom` | milligram/litre |
 | Turbidity | [Aqualabo NTU sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Aqualabo-Sensor) | `CM02-Turbidity` |  NTU |
 | Turbidity | [Phathom S40-SWW](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW) | `CM02-Phathom` | NTU |
-|Total Suspended Solids <sup>[1]</sup>| [Phathom S40-SWW](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW) | `CM02-Phathom` | milligram/litre |
-| pH | [Broadley James pH sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410) | `CM02-PH1` | pH |
-| Dissolved oxygen | [In-Situ RDOBlue probe](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dissolved-Oxygen-%E2%80%90-In%E2%80%90Situ-RDOBlue-probe) |  `CM02-RDOBlue` | DO Concentration, DO saturation |
-| Redox | [Khrone ORP 1590 probe](https://github.com/atlantic-pumps/CM02-wiki/wiki/Redox-%E2%80%90-Khrone-ORP-1590-probe) | `CM02-ORP1590` | ORP, mV |
-| Distance / Depth | [Vega Vegapuls C21 radar level sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/Distance-%E2%80%90-Vega-Vegapuls-C21-radar-level-sensor) | `CM02-VegapulsC21` | mm | 
+
+
+
+
+
 
 <sup>[1]</sup> Total Suspended Solids is measured via Turbidity. Lab analysis of a sample is required to correlate the NTU measurement to milligram/litre.
 
@@ -77,9 +82,9 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 
 | Function | Component | CM02 Card |
 | :---: | :---: | :---: |
-| Power supply | [24V supply](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V) | `CM02-PSU24` |
 | Connectivity | [4G module](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G) | `CM02-4G-Module` |
 | Control touchscreen | [PanelPilot touchscreen](https://github.com/atlantic-pumps/CM02-wiki/wiki/PanelPilot-Touchscreen-SGD70%E2%80%90A) | `CM02-PanelPilot` |
+| Power supply | [24V supply](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V) | `CM02-PSU24` |
 
 # Standard setup configurations
 Systems that _do not_ control outputs do not require a setup configuration. Once power is connected and a 4G connection is established, data is immediately available for upload to the cloud when a sensor is connected.
