@@ -40,7 +40,7 @@ The standard unit includes all the required cards to monitor flow, turbidity and
 # Available Inputs & Outputs
 The input and output components that can be connected to the CM02 are listed below alongside the CM02 card required to connect that component. When a new card is installed, the CM02 will automatically identify the component and card that have been connected without any additional input from the user. If the component is a sensor, measured data is immediately available for upload to the cloud.
 
-Parameters from input sensors and the status of outputs are displayed on a cycling display on the core board screen. These parameters are shown on the EnviroHub Installer app in the device homepage.
+Parameters from input sensors and the status of outputs are displayed on a cycling display on the core board screen. These parameters are also shown on the EnviroHub Installer app in the device homepage.
 
 > [!NOTE]
 > A power supply card is required for all systems.\
