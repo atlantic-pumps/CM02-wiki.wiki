@@ -24,7 +24,7 @@ Location permissions may be requested which are necessary to obtain Bluetooth pe
 3. Select `Connect` and wait for up to 15 seconds for all peripheral data to appear on the screen.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/99b74d64-230a-401e-9fcd-93b4ec587659" width=50%>
+<img src="https://github.com/user-attachments/assets/99b74d64-230a-401e-9fcd-93b4ec587659" width=60%>
 </p>
 
 Restart the app to connect to a new device.
@@ -73,7 +73,7 @@ To modify or create a new state machine:
    - Select `Submit` to create the rule.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/0d85ea3d-b262-44bb-8d03-a1cdb14436ab" width=80%>
+<img src="https://github.com/user-attachments/assets/0d85ea3d-b262-44bb-8d03-a1cdb14436ab" width=90%>
 </p>
 
 5. To create a condition, select `Conditions` then select `Add condition`.
@@ -84,7 +84,7 @@ To modify or create a new state machine:
    - Select `Submit`.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/2f56c091-a04c-4188-8fc9-42b6ac693fe3" width=80%>
+<img src="https://github.com/user-attachments/assets/2f56c091-a04c-4188-8fc9-42b6ac693fe3" width=50%>
 </p>
 
 6. If the condition is to be an AND or OR statement, create another condition. The AND / OR previously selected will apply to this subsequent condition.
@@ -103,7 +103,7 @@ Configurators are used to configure the CM02 device to a preset system type such
 The CM02 will check that all the required cards are inserted. If all cards are confirmed present, all existing rules and states will be reset and the system configured to this new system type. A confirmation message will be displayed. If not all required cards are found, the configuration will cancel and return to the device homepage.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/3af39221-2e79-41e1-9a66-390625f4779e" width=80%>
+<img src="https://github.com/user-attachments/assets/3af39221-2e79-41e1-9a66-390625f4779e" width=50%>
 </p>
 
 ## Card parameters
@@ -130,6 +130,10 @@ The recommended method to update the firmware on a CM02 core board is via the En
 8. Select `Update`. The app will not show any feedback, but the CM02 core board screen will display `Updating`.
 9. The download should be complete after approximately 1 minute. The CM02 screen will restart.
 The update is now complete.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/1d0a87dc-1dcf-4909-99b1-206ccb226a95" width=20%>
+</p>
 
 ## Updates Log
 Refer to the [updates log](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updates-Log) for a record of all updates to the CM02 and the Senteos portal.
