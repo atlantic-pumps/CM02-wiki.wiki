@@ -36,14 +36,14 @@ The dashboard is the homepage of the Senteos portal. All devices that a user is 
 |8.|Device list||||
 
 ## Device display
-The device page displays all data related to a specific device. Each parameter monitored by the device is displayed as data values or as a graph over a user-selected time period, along with any target values or limits set by the admin user. Live and historical data can be reviewed and exported for download.
+The device page displays all data related to a specific device. Each parameter monitored by the device is displayed as data values or a graph over a user-selected time period, along with any target values or limits set by the admin user. Live and historical data can be reviewed and exported for download.
 
 * Targets and limits are plotted as dashed lines on graphs: blue represents the target, yellow represents a soft limit and red represents a hard limit. Notifications will be triggered when the parameter exceeds the bounds of these limits.
 * The data shown alongside each graph such as lamps and maximum/minimums can be modified by the admin user in the settings for that parameter in the admin portal.
 * The time period for which data is displayed can be modified by selecting the shortcuts for `Last Week`, `Last Month` or `Last Year`, or by selecting dates in the calendar view. To select a viewing period of one day, select the same date twice.
 * Use the `Export Report` and `Export CSV` button to export data for download. The date range of the data exported will match that currently set for the displayed data.
-* The device status indicates whether the device is online. An online device will upload data to the portal every 60 seconds. Any device that has not reported data for over **[5 minutes]** is marked as offline.
-* Any actions that have been configured for the device will display in the top header as buttons to send commands to the device. If a user does not have authorisation for the action, the buttons will be greyed out.
+* The device status indicates whether the device is online. An online device will upload data to the portal every 60 seconds. Any device that has not reported data for over 5 minutes is marked as offline.
+* Any actions that have been configured for the device will display in the top header as buttons to send commands to the device. If a user does not have authorisation for the action, the button will be greyed out.
 
 ![Senteos_devicepage_labelled_med](https://github.com/user-attachments/assets/799c8f5f-f14d-4fd2-8432-475e28de9516)
 
