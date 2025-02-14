@@ -85,12 +85,12 @@ Configurators are used to configure the CM02 device to a preset system type such
 1. Select `Configurators`.
 2. A list of available system types will be displayed. Select `Apply`.
 
-The CM02 will check that all the required cards are inserted. Once all cards are confirmed present, all existing rules and states will be reset and the system configured to this new system type. A confirmation message will be displayed. If not all required cards are found, the configuration will cancel and return to the device homescreen
+The CM02 will check that all the required cards are inserted. If all cards are confirmed present, all existing rules and states will be reset and the system configured to this new system type. A confirmation message will be displayed. If not all required cards are found, the configuration will cancel and return to the device homepage.
 
 ## Card parameters
 All parameter inputs & outputs from cards inserted into the CM02 are listed here. This replicates the information displayed on the core board screen. The displayed name for the parameters can be edited via the pencil icon.
 
-If a pH sensor is connected, the calibration process can be started by selecting `Calibrate`. Refer to the instructions [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410#calibration) for more information.
+If a pH sensor is connected, the calibration process can be started by selecting `Calibrate`. Refer to the [calibration instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410#calibration) for more information.
 
 ## Firmware updates
 Regular updates are released to the firmware of the CM02. The current firmware version can be found on the device homepage of the EnviroHub Installer app or on the screen of the CM02 core board.
@@ -112,7 +112,7 @@ The recommended method to update the firmware on a CM02 core board is via the En
 9. The download should be complete after approximately 1 minute. The CM02 screen will restart.
 The update is now complete.
 
-### Updates Log
-The updates log for the CM02 and the Senteos portal can be found [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updates-Log).
+### [Updates Log](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updates-Log)
+Refer to the [updates log](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updates-Log) for a record of all updates to the CM02 and the Senteos portal.
 
 [diagram app screens]
