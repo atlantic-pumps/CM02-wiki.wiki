@@ -96,8 +96,9 @@ To modify or create a new state machine:
 Configurators are used to configure the CM02 device to a preset system type such as an EnviroHub HL150 or TU02.
 
 > [!NOTE]
-> All the required cards for a system type must be inserted into the CM02 before the device can be configured.
+> Standard configurations can also be applied via USB where configuration via the app is not possible. See the instructions on [configuration via USB]().
 
+All the required cards for a system type must be inserted into the CM02 before the device can be configured.
 1. Select `Configurators`.
 2. A list of available system types will be displayed. Select `Apply`.
 
