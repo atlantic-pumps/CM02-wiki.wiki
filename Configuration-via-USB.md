@@ -3,9 +3,11 @@ The [EnviroHub Installer app](https://github.com/atlantic-pumps/CM02-wiki/wiki/E
 > [!WARNING]
 > Disconnect power whilst installing cards
 
-If the required cards are not already installed in the CM02 core board:
-1. Remove the cover of the CM02 enclosure.
-2. Insert the cards required for the application into the core board. 
+All the required cards for a system type must be inserted into the CM02 before the device can be configured. Refer to information on the [CM02 card pages]() for instructions on the orientation and location of these cards.
+
+Select Configurators.
+A list of available system types will be displayed. Select Apply.
+The CM02 will check that all the required cards are inserted. If all cards are confirmed present, all existing rules and states will be reset and the system configured to this new system type. A confirmation message will be displayed. If not all required cards are found, the configuration will cancel and return to the device homepage.
 
 > [!Note]
 > Cards can be installed in any card slot (apart from the [4G module]()) but must orientated correctly. The terminals on the card should be directed towards the nearest edge of the enclosure. The CM02 will not be damaged if a card is inserted incorrectly but the card will not function.
