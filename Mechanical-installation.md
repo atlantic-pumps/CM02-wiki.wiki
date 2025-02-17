@@ -18,7 +18,7 @@ A CM02 enclosure is supplied with one M16 gland and all other apertures plugged.
 | 6 | M12 gland aperture | M12x1.5 gland or M12x1.5 plug | 3 |
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/ae1baef8-8efb-4157-9878-4d197210317a" width=60%>
+<img src="https://github.com/user-attachments/assets/349e3f88-864c-4496-81e2-ef93669aa888" width=60%>
 <img src="https://github.com/user-attachments/assets/9bbb6c7c-6ebc-4565-a1af-e38be3b71bf7" width=60%>
-<img src="https://github.com/user-attachments/assets/1bfa37a9-8e4f-4de0-92b0-2800b6db6f2a" width=60%>
+<img src="https://github.com/user-attachments/assets/6c66f4dd-471f-4674-8529-e05c78166e5e" width=60%>
 </p>
