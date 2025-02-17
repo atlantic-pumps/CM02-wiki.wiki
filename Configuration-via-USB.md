@@ -1,4 +1,4 @@
-The EnviroHub Installer app is the recommended method to configure a CM02. Where this option is not possible, configuration via USB-C is an alternative option.
+The [EnviroHub Installer app](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App) is the recommended method to configure a CM02. Where this option is not possible, configuration via USB-C is an alternative option.
 
 > [!WARNING]
 > Disconnect power whilst installing cards
