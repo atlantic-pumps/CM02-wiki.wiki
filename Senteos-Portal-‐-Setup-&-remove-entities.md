@@ -87,7 +87,7 @@ Setting up, assigning and removing entities on the Senteos Portal. All entities 
 
 4. Under `General`: 
    - Enter the EnviroHub ID in `System name`. The format is `envirohub` followed by the ID number e.g `envirohub1000`
-   - Enter an optional `Display name` to be displayed instead of the system name [**yes?]
+   - Enter an optional `Display name` to be displayed instead of the system name
    - Select the `Site`
    - `System overview documents` such as PFDs can be uploaded if available.
 
