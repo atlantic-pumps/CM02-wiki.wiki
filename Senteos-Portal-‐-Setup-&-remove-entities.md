@@ -139,7 +139,7 @@ The following sections are optional.
 7. Under `Miscellaneous`:
    - Select `Show graph` to display the parameter on a graph.
    - Select `Step chart` to change the line graph to plot discrete values instead of interpolating.
-   - Select `Show maximum`, `Show mininum` and `Show average` to display the maximum, minimum and average values over the time period displayed on the graph.
+   - Select `Show maximum`, `Show minimum` and `Show average` to display the maximum, minimum and average values over the time period displayed on the graph.
    - Select `Show lamp` to display a lamp icon that illuminates in different colours dependent upon set conditions such as when a value is exceeded.
 8. If `Show lamp` has been selected, under `Lamp states`:
    - Select `Add another lamp state` and input the condition and colour that the lamp should show when that condition is met.
