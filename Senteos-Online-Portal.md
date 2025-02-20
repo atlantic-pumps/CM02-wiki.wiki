@@ -12,9 +12,9 @@ New to CM02, the portal also allows the remote actuation of systems components s
 2. Enter your username and password.
 If you are having trouble logging in, please see the [troubleshooting guide](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting).
 
-
-![Senteos login](https://github.com/user-attachments/assets/071de42b-199f-490a-9367-9a67338916fe)
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/071de42b-199f-490a-9367-9a67338916fe" width=50%>
+</p>
 
 ***
 
