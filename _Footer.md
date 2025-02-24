@@ -4,6 +4,6 @@
 </p>
 
 
-<p style="text-align: center;"> 
+<p align="center"> 
 Copyright © 2022 Atlantic Pumps Limited. All rights Reserved.
 </p>
