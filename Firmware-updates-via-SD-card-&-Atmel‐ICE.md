@@ -23,7 +23,8 @@ This method will update the CM02 core board bootloaders as well as the firmware.
 1. Remove all cards from the CM02 apart from the power supply card.
 2. Connect the `SAM` port on the Atmel-ICE to the 10 pin header on the CM02 core board (to the right of the USB connector).
 3. Connect the Atmel-ICE to your computer using a micro USB-B lead which is capable of transferring data (not a charging only lead).
-4. Download the firmware update tool [here](https://github.com/user-attachments/files/18332311/CM02-ProgPencil-3.3.zip). This download is always the latest stable version.  It is advisable to re-download this every time it is needed to ensure the latest version is used.
+4. Download the firmware update tool [here](https://github.com/user-attachments/files/18939705/CM02-ProgPencil-3.4.zip). This download is always the latest stable version.  It is advisable to re-download this every time it is needed to ensure the latest version is used.
+
 5. Unzip the downloaded file.
 6. In the unzipped folder, open and run the file named `run-this.exe`. (Select `More info` and `Run anyway` if popup window appear.)
 8. The CM02 will shutdown whilst the update is in progress then restart after approximately 10 seconds.
