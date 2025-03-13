@@ -44,7 +44,7 @@ Parameters from input sensors and the status of outputs are displayed on a cycli
 
 > [!NOTE]
 > A power supply card is required for all systems.\
-A 4G module card is required for remote control or monitoring. Bluetooth connectivity for local communication with the EnviroHub Installer app is included within the core board.
+A 4G module card is required for remote control or monitoring. Bluetooth connectivity for local communication with the EnviroHub Installer app is included within the core board. Local data storage on the core board SD card will be included in a future update.
 
 
 
