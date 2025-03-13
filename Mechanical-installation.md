@@ -3,6 +3,8 @@ The CM02 is mounted in an enclosure with pre-drilled and tapped holes for mechan
 
 The enclosure must be installed on a vertical surface and attached by four screws into the rear of the enclosure. The enclosure should be orientated with the glands located on the side and bottom faces. The lid of the enclosure is removed by unscrewing the four screws in the front of the lid. Each gland aperture can be plugged or glanded.
 
+The CM02 does not require an external antenna as required for the CM01.
+
 A CM02 enclosure is supplied with one M16 gland and all other apertures plugged. As of spring 2025, a conformal coating is applied to CM02 PCBs for water-resistance.
 
 > [!WARNING]
