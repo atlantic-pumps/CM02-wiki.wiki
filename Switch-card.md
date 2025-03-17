@@ -3,9 +3,10 @@
 | ---: | --- |
 | **Component name** | Generic input e.g. Machine selector switch|
 | **Function** | On/off |
-| **Component image** | NA
+| **Component image** | <img src="https://github.com/user-attachments/assets/5bb8dd0b-b9ca-430c-9e08-4e592f95285c" width=20%>
 | **CM02 card required** | `CM02-Switch`|
-| CM02 card image | <img src="" width=30%> |
+| CM02 card image | <img src="https://github.com/user-attachments/assets/08dadf5b-af91-4361-817b-0501c60d4005" width=30%> |
+
 
 ***
 ## Summary
@@ -26,7 +27,7 @@ The input can accept voltages of 3-30V DC and is high impedance pulled down. A l
 
 | Connections | `CM02-Switch` Terminals |
 | :---: | :---:|
-| Feedback input | In |
+| Input | In |
 | Output signal | Source|
 
 3. Terminate all other wires that are unused to ensure they cannot cause shorting.
