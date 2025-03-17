@@ -10,7 +10,8 @@
 ***
 ## Summary
 This will provide a 24V DC switched output. It also provides one input for feedback, e.g. overload trip.\
-The maximum switched output is 1.8A 250V AC / 30V DC. The input can accept voltages of 3-30V DC and is high impedance pulled down. A low current 24V output is provided so that switches and 0V contacts can be connected between the two terminals.
+The maximum switched output is 1.8A 250V AC / 30V DC. The input can accept voltages of 3-30V DC and is high impedance pulled down. A low current 24V output is provided so that switches and 0V contacts can be connected between the two terminals.\
+`CM02-SwitchOR` and `CM02-SwitchOM` are similar cards. `CM02-SwitchOR` should be used by default because it has a separate power supply unlike the `CM02-SwitchOM` so the total current that can be switched by the CM02 is not limited by the supply to the CM02 core board. `CM02-SwitchOM` should be used for frequently switching applications such as solenoids.
 
 > [!NOTE]
 > The maximum current is the total for the entire CM02. Keep all outputs well within this maximum 1.80 A.
