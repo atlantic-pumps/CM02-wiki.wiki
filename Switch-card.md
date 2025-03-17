@@ -1,0 +1,40 @@
+***
+|||
+| ---: | --- |
+| **Component name** | Generic input e.g. Machine selector switch|
+| **Function** | On/off |
+| **Component image** | NA
+| **CM02 card required** | `CM02-Switch`|
+| CM02 card image | <img src="" width=30%> |
+
+***
+## Summary
+This will provide one input. \
+The input can accept voltages of 3-30V DC and is high impedance pulled down. A low current 3.3V output is provided so that switches and 0V contacts can be connected between the two terminals.
+
+### Electrical specification
+* Input: 3 – 30V DC +/- 5%
+* Input sink current: up to 3mA
+* Both input terminals feature clamp diodes to limit damage when incorrectly connected.
+
+## Wiring & setup instructions
+> [!WARNING]
+> Disconnect power from the CM02 before inserting cards.
+
+1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
+2. Connect the wires from the actuator into the terminals on the card `CM02-Switch`. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+
+| Connections | `CM02-Switch` Terminals |
+| :---: | :---:|
+| Feedback input | In |
+| Output signal | Source|
+
+3. Terminate all other wires that are unused to ensure they cannot cause shorting.
+> [!NOTE]
+> Actuator cards including the `CM02-Switch` must be inserted in the correct position on the core board. This is for the CM02 to identify the correct output where more than one of the same card is installed. Refer to the card locations for [standard configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#standard-setup-configurations).
+4. Insert the card into the card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
+5. Switch on the CM02.  The card will be automatically detected and the status of the input and output terminals be displayed on the CM02 core board screen and in the app.
+
+<p align="center">
+<img src="" width=40%>
+</p>
