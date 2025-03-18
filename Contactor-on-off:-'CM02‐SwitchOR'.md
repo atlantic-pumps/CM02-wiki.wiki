@@ -1,11 +1,11 @@
 ***
 |||
 | ---: | --- |
-| **Component name** | Generic actuator e.g. pump|
+| **Component name** | Generic actuator e.g. agitator, pump|
 | **Function** | Actuator on/off |
 | **Component image** | NA
 | **CM02 card required** | `CM02-SwitchOR`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/d29e3945-fdf0-4cee-8ed1-017ffbf1d60a" width=30%> |
+| CM02 card wiring | <img src="https://github.com/user-attachments/assets/3094a91d-916d-41d0-a0ee-a9e2925c254f" width=45%> |
 
 ***
 ## Summary
@@ -38,7 +38,3 @@ The maximum switched output is 2.0A 250V AC / 30V DC. The input can accept volta
 > Actuator cards including the `CM02-SwitchOR` must be inserted in the correct position on the core board. This is for the CM02 to identify the correct output where more than one of the same card is installed. Refer to the card locations for [standard configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#standard-setup-configurations).
 4. Insert the card into the card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
 5. Switch on the CM02.  The card will be automatically detected and the status of the input and output terminals be displayed on the CM02 core board screen and in the app.
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/3094a91d-916d-41d0-a0ee-a9e2925c254f" width=40%>
-</p>
