@@ -37,5 +37,5 @@ The input can accept voltages of 3-30V DC and is high impedance pulled down. A l
 5. Switch on the CM02.  The card will be automatically detected and the status of the input and output terminals be displayed on the CM02 core board screen and in the app.
 
 <p align="center">
-<img src="" width=40%>
+<img src="https://github.com/user-attachments/assets/924ae6dd-2b3d-46a9-9091-531511ac2e65" width=40%>
 </p>
