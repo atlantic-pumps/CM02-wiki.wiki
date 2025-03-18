@@ -5,7 +5,7 @@
 | **Function** | Actuator on/off |
 | **Component image** | NA
 | **CM02 card required** | `CM02-SwitchOM`|
-| CM02 card image | <img src="" width=30%> |
+| CM02 card image | <img src="https://github.com/user-attachments/assets/e1628d75-8cf5-4871-a415-ea6e680a0599" width=30%> |
 
 ***
 ## Summary
@@ -43,5 +43,5 @@ The maximum switched output is 1.8A 250V AC / 30V DC. The input can accept volta
 5. Switch on the CM02.  The card will be automatically detected and the status of the input and output terminals be displayed on the CM02 core board screen and in the app.
 
 <p align="center">
-<img src="" width=40%>
+<img src="https://github.com/user-attachments/assets/62a16b06-f603-40ec-a038-bfb5365a3b00" width=40%>
 </p>
