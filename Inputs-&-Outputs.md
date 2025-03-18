@@ -53,6 +53,7 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 | Function | Component | CM02 Card |
 | :---: | :---: | :---: |
 | Contactor on/off | [Generic actuator control e.g. pump](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR') | `CM02-SwitchOR` |
+| Contactor on/off | [Generic actuator control e.g. pump]() | `CM02-SwitchOM` |
 | Dosing on/off | [Stenner 85MP5 or other fixed dose rate pump](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dosing-on-off-:-'CM02%E2%80%90Dose85MP5')| `CM02-Dose85MP5` |
 | Valve open/close | [Actuated valve 24VDC](https://github.com/atlantic-pumps/CM02-wiki/wiki/Valve-open-close:-'CM02%E2%80%90Valve24DC') | `CM02-Valve24DC` |
 
@@ -60,6 +61,7 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 
 | Function | Component | CM02 Card | Measured value |
 |:---:|:---:|:---:|:---:|
+| Conductivity | [ECS20 probe]() |  `CM02-....` | ... |
 | Dissolved oxygen | [In-Situ RDOBlue probe](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dissolved-Oxygen-%E2%80%90-In%E2%80%90Situ-RDOBlue-probe:-'CM02%E2%80%90RDOBlue') |  `CM02-RDOBlue` | DO Concentration, DO saturation |
 | Distance / Depth | [Vega Vegapuls C21 radar level sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/Distance-%E2%80%90-Vega-Vegapuls-C21-radar-level-sensor:-'CM02%E2%80%90VegapulsC21') | `CM02-VegapulsC21` | mm | 
 | Flow | [Siemens MAG 5000](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP') | `FlowP` | m<sup>3</sup>/hr, litre/sec |
@@ -80,6 +82,7 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 | Connectivity | [4G module](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G:-'CM02%E2%80%904G%E2%80%90Module') | `CM02-4G-Module` |
 | Control touchscreen | [PanelPilot touchscreen](https://github.com/atlantic-pumps/CM02-wiki/wiki/PanelPilot-Touchscreen-SGD70%E2%80%90A:-'CM02%E2%80%90PanelPilot') | `CM02-PanelPilot` |
 | Power supply | [24V supply](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V:-'CM02%E2%80%90PSU24') | `CM02-PSU24` |
+| Switch input | [Switch input]() | `CM02-Switch` |
 
 # Standard setup configurations
 Systems that _do not_ control outputs do not require a setup configuration. Once power is connected and a 4G connection is established, data is immediately available for upload to the cloud when a sensor is connected.
