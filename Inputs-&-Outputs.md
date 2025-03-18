@@ -84,8 +84,35 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 | On/off input | [Switch input](https://github.com/atlantic-pumps/CM02-wiki/wiki/Input-on-off:-'CM02%E2%80%90Switch') | `CM02-Switch` |
 | Power supply | [24V supply](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V:-'CM02%E2%80%90PSU24') | `CM02-PSU24` |
 
+# Standard setups
+There are 15 card slots on the CM02 core board for these removeable cards. By default, the CM02 is supplied as either a Base Unit or a Standard Unit.
 
-# Standard setup configurations
+### Base unit
+The base unit includes only the core board and the enclosure. Bluetooth and the core board display screen are included within this but cannot function without a power supply card.
+| | CM02 Base Unit contents |
+| --- | --- |
+| 1 | CM02 core board, enclosure, screws, lid seal, 1x M16 gland, 7x aperture plugs|
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/143e8d14-2939-41c4-817d-90e28d10c1ba" width=50%>
+</p>
+
+### Standard unit
+The standard unit includes all the required cards to monitor flow, turbidity and pH remotely via the Senteos portal plus the core board and enclosure.
+| | CM02 Standard Unit contents | Function |
+| --- | --- | --- |
+| 1 | CM02 core board, enclosure, screws, lid seal, 1x M16 gland, 7x aperture plugs | |
+| 2 | `CM02-PSU24` card | 24V DC power supply card |
+| 3 | `CM02-4G-Module` card | Sending data to online Senteos portal |
+| 4 | `CM02-FlowP` card |  Monitoring flow |
+| 5 | `CM02-Turbidity` card | Monitoring turbidity |
+| 6 | `CM02-PH1` card | Monitoring pH |
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/37eb2f33-f555-48bc-933a-22fe0e9f7d46" width=50%>
+</p>
+
+
 Systems that _do not_ control outputs do not require a setup configuration. Once power is connected and a 4G connection is established, data is immediately available for upload to the cloud when a sensor is connected.
 
 Systems that _do_ control outputs require configuration via the [EnviroHub Installer app](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App). Standard system setups are provided which cover the majority of use cases.
