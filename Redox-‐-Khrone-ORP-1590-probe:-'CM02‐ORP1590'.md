@@ -5,7 +5,8 @@
 | **Function** | Redox measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/43cd7522-1c4e-4687-9e78-7befffdd5370" width=30%>
 | **CM02 card required** | `CM02-ORP1590`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/64f036a4-adbd-4762-89bc-5371d7b5e2a9" width=30%> |
+| CM02 card image | <img src="https://github.com/user-attachments/assets/64f036a4-adbd-4762-89bc-5371d7b5e2a9" width=30%> 
+<img src="https://github.com/user-attachments/assets/2eb35676-8edd-4655-bbdb-29540bbd86c1"  width=30%> |
 
 ***
 ## Summary
