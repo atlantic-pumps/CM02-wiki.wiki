@@ -5,7 +5,7 @@
 | **Function** | Customisable display and touchscreen input |
 | **Component image** | <img src="https://github.com/user-attachments/assets/8e15314b-0b6c-4aa3-8d98-8e581f84c373" width=30%>
 | **CM02 card required** | `CM02-PanelPilot` |
-| CM02 card image | <img src="https://github.com/user-attachments/assets/3228efab-f5ba-46f6-b8e6-c24c14b650e8" width=30%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/10e97a45-eea0-43b0-be38-520441ba517c" width=45%> |
 
 ***
 ## Summary
@@ -37,7 +37,3 @@ This will connect a PanelPilot display to the CM02. The display can be used to d
 5. Insert the card into a card slot on the CM02 core board with the _cable terminals towards the nearest, outer edge of the enclosure_.
 6. Switch on the CM02.\
 The screen card will be automatically detected. To confirm this, the EnviroHub Installer app will display the new connection on the home screen and the core board screen will add this to the cycling display of status updates.
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/10e97a45-eea0-43b0-be38-520441ba517c" width=40%>
-</p>
