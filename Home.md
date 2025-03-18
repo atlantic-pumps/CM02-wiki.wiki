@@ -1,19 +1,19 @@
 # Welcome!
-This is the wiki for Envirohub CM02 and the Senteos online portal - a home for all of the information you should require to use these systems.
+This is the instruction manual for Envirohub CM02 and the Senteos online portal - a home for all of the information you should require to use these systems.
 
-We believe the CM02 is a market leading product in the sector of water quality monitoring and control and we hope that this wiki facilitates you in making full use of its wide ranging capabilities.
+We believe the CM02 is a market leading product in the sector of water quality monitoring and control and we hope that this guide facilitates you in making full use of its wide ranging capabilities.
 <p align="center">
 <img src="https://github.com/user-attachments/assets/ad7f03db-f493-4d34-a5e4-facb4c03ee54" width=30%>
 <img width=10%>
 <img src="https://github.com/user-attachments/assets/74f9ae80-184a-4f5e-911b-d3ba0dd9e606" width=38%>
 </p>
 
-### How to use this wiki
-You can navigate this wiki by the main sidebar links on the right side of the screen. Within most sections there are links to subpages.
+### How to use this guide
+You can navigate this guide by the main sidebar links on the right side of the screen. Within most sections there are links to subpages.
 
 You can also search for specific pages by the `> Pages` dropdown towards the top right of the screen. Select `Find a page...` to search all pages.
 
-This wiki is updated regularly as new firmware and hardware is released. If you have any issues with finding the information you require or you find an error, please contact your EnviroHub equipment provider or Atlantic Pumps. We will happily assist you further and are always looking to improve the information provided here.
+This guide is updated regularly as new firmware and hardware is released. If you have any issues with finding the information you require or you find an error, please contact your EnviroHub equipment provider or Atlantic Pumps. We will happily assist you further and are always looking to improve the information provided here.
 
 ***
 # Contents
