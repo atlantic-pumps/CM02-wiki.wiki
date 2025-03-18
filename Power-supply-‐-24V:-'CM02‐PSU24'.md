@@ -5,7 +5,7 @@
 | **Function** | Connect 24DC power supply to CM02 |
 | **Component image** | NA |
 | **CM02 card required** | `CM02-PSU24`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/730aeba4-9916-4184-9440-940f6eca2bb3" width=30%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/99d6b67b-55d1-47a6-9d35-646464c184e1" width=45%> |
 
 
 ***
@@ -36,7 +36,3 @@ Reverse voltage rectification is included. Overcurrent protection is also includ
 3. Terminate all other wires that are unused to ensure they cannot cause shorting.
 4. Insert the card into a card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
 5. Switch on the CM02. The supply voltage will be displayed on the CM02 core board screen and in the app.
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/99d6b67b-55d1-47a6-9d35-646464c184e1" width=40%>
-</p>
