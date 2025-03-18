@@ -1,33 +1,7 @@
-The EnviroHub CM02 is a fully modular PLC. It consists of a core board in an enclosure into which removeable _cards_ are inserted. Each card contains the required control electronics for a specific input or output component such as a pH sensor, 4G connectivity or a pump. A system can be quickly modified by adding additional cards to connect other components and custom system configurations can be created on the EnviroHub Installer app.
+The EnviroHub CM02 is a fully modular PLC. It consists of a core board in an enclosure into which removeable _cards_ are inserted. Each card contains the required control electronics for a specific input or output component such as a pH sensor, 4G connectivity or a pump. A system can be quickly modified by adding additional cards to connect other components and custom system configurations can be created on the EnviroHub Installer app. There are 15 card slots on the CM02 core board for these removeable cards.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/95aa68dd-9c76-4c7d-8a01-d84ff4c54595" width=50%>
-</p>
-
-There are 15 card slots on the CM02 core board for these removeable cards. By default, the CM02 is supplied as either a Base Unit or a Standard Unit.
-### Base unit
-The base unit includes only the core board and the enclosure. Bluetooth and the core board display screen are included within this but cannot function without a power supply card.
-| | CM02 Base Unit contents |
-| --- | --- |
-| 1 | CM02 core board, enclosure, screws, lid seal, 1x M16 gland, 7x aperture plugs|
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/143e8d14-2939-41c4-817d-90e28d10c1ba" width=50%>
-</p>
-
-### Standard unit
-The standard unit includes all the required cards to monitor flow, turbidity and pH remotely via the Senteos portal plus the core board and enclosure.
-| | CM02 Standard Unit contents | Function |
-| --- | --- | --- |
-| 1 | CM02 core board, enclosure, screws, lid seal, 1x M16 gland, 7x aperture plugs | |
-| 2 | `CM02-PSU24` card | 24V DC power supply card |
-| 3 | `CM02-4G-Module` card | Sending data to online Senteos portal |
-| 4 | `CM02-FlowP` card |  Monitoring flow |
-| 5 | `CM02-Turbidity` card | Monitoring turbidity |
-| 6 | `CM02-PH1` card | Monitoring pH |
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/37eb2f33-f555-48bc-933a-22fe0e9f7d46" width=50%>
 </p>
 
 > [!TIP]
