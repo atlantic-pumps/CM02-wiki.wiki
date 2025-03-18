@@ -6,7 +6,7 @@
 | ---: | --- |
 | **Component name** | ... probe |
 | **Function** | Conductivity measurement |
-| **Component image** | <img src="" width=30%>
+| **Component image** | <img src="https://github.com/user-attachments/assets/68a901a8-0924-4720-88b5-65c1dcd8374b" width=30%>
 | **CM02 card required** | `CM02-...`|
 | **CM02 card wiring** | <img src="" width=45%> |
 
