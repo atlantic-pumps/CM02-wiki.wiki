@@ -35,7 +35,7 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 
 | Function | Component | CM02 Card | Measured value |
 |:---:|:---:|:---:|:---:|
-| Conductivity | [ECS20 probe]() |  `CM02-....` | ... |
+| Conductivity | [ECS20 probe](https://github.com/atlantic-pumps/CM02-wiki/wiki/Conductivity:-ECS20-'CM02%E2%80%90Conductivity') |  `CM02-Conductivity` | microsiemens |
 | Dissolved oxygen | [In-Situ RDOBlue probe](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dissolved-Oxygen-%E2%80%90-In%E2%80%90Situ-RDOBlue-probe:-'CM02%E2%80%90RDOBlue') |  `CM02-RDOBlue` | DO Concentration, DO saturation |
 | Distance / Depth | [Vega Vegapuls C21 radar level sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/Distance-%E2%80%90-Vega-Vegapuls-C21-radar-level-sensor:-'CM02%E2%80%90VegapulsC21') | `CM02-VegapulsC21` | mm | 
 | Flow | [Siemens MAG 5000](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP') | `FlowP` | m<sup>3</sup>/hr, litre/sec |
