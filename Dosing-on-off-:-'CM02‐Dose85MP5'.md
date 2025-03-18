@@ -5,7 +5,7 @@
 | **Function** | Dosing pump on/off |
 | **Component image** | <img src="https://github.com/user-attachments/assets/c7507650-3f75-44e1-bbf1-e9507d154723" width=30%>
 | **CM02 card required** | `CM02-Dose85MP5` |
-| CM02 card image | <img src="https://github.com/user-attachments/assets/6d072903-6181-4891-b64c-1bc7a962c02b" width=30%> |
+| **CM02 card image** | <img src="https://github.com/user-attachments/assets/df6e872b-07d6-4a26-bd7a-fca30ef00b1b" width=45%> |
 
 ***
 ## Summary
@@ -29,7 +29,3 @@ The required dose rate is sent to the card, and the card outputs calculates the 
 > Actuator cards including the `CM02-Dose85MP5` must be inserted in the correct position on the core board. This is for the CM02 to identify the correct output where more than one of the same card is installed. Refer to the card locations for [standard configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#standard-setup-configurations).
 4. Insert the card into the card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
 5. Switch on the CM02.  The card will be automatically detected and the status of each 0V output will start displaying on the CM02 core board screen and in the app.
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/df6e872b-07d6-4a26-bd7a-fca30ef00b1b" width=40%>
-</p>
