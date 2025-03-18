@@ -5,7 +5,7 @@
 | **Function** | pH measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/2b1c5a81-3190-46e9-90ab-e39b96a55956" width=30%>
 | **CM02 card required** | `CM02-PH1`|
-| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/379cb0f6-49a4-4a33-9265-ffccbc763c50" width=45%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/379cb0f6-49a4-4a33-9265-ffccbc763c50" width=50%> |
 
 ***
 ## Summary
