@@ -9,7 +9,7 @@
 
 ***
 ## Summary
-This provides two 0V outputs for controlling solid state relays which in turn control Stenner 85MP5 pumps. The relays should be wired with positive permanently applied.\
+This provides **two** 0V outputs for controlling solid state relays which in turn control **two** Stenner 85MP5 pumps. The relays should be wired with positive permanently applied.\
 The required dose rate is sent to the card, and the card outputs calculates the required duty cycle for each three minute period to achieve the desired dose rate.
 
 ## Wiring & setup instructions
