@@ -5,7 +5,7 @@
 | **Function** | pH measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/2b1c5a81-3190-46e9-90ab-e39b96a55956" width=30%>
 | **CM02 card required** | `CM02-PH1`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/b2712201-4be2-421b-862e-4dc926559933" width=30%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/379cb0f6-49a4-4a33-9265-ffccbc763c50" width=45%> |
 
 ***
 ## Summary
@@ -27,10 +27,6 @@ This will connect a Broadley James pH sensor to the CM02.
 4. Switch on the CM02.\
 The pH card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 5. The pH sensor will require calibration for use. Refer to the calibration instructions.
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/379cb0f6-49a4-4a33-9265-ffccbc763c50" width=40%>
-</p>
 
 ## pH Calibration
 
