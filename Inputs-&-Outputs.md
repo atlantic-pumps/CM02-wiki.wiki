@@ -100,7 +100,7 @@ For standard systems that do require a configuration, a set list of cards must b
 </p>
 
 > [!NOTE]
-> The 4G module must be inserted in slot 12 whilst maintaining the order listed here. See the [4G module](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G:-'CM02%E2%80%904G%E2%80%90Module') page for more info.
+> The 4G module should be inserted in slot 12 or 15 whilst maintaining the order listed here. See the [4G module](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G:-'CM02%E2%80%904G%E2%80%90Module') page for more info.
 
 ## EnviroHub TU02
 | Order | CM02 Card | Function |
