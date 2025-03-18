@@ -5,7 +5,7 @@
 | **Function** | Turbidity (& TSS) measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/4c293eca-db50-486c-98e1-73ad019393ab" width=30%>
 | **CM02 card required** | `CM02-Phathom`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/30e0c8f1-294f-43e4-be03-83239ddf904a" width=30%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/d723a733-781c-440e-b1f4-5d0e687108d2" width=45%> |
 
 ***
 ## Summary
@@ -33,11 +33,6 @@ Total suspended solids is also measured via turbidity. Lab analysis of a sample 
 4. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 5. Switch on the CM02.\
 The turbidity card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
-
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/d723a733-781c-440e-b1f4-5d0e687108d2" width=40%>
-</p>
 
 ### Calibration
 This sensor is calibrated when first dispatched by your EnviroHub provider and recalibration should not be required during the product life.
