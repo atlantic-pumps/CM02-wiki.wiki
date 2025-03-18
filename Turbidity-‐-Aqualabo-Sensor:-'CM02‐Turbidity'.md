@@ -5,7 +5,7 @@
 | **Function** | Turbidity measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/3256b76f-9658-4cf8-9663-d84df8c293a9" width=30%>
 | **CM02 card required** | `CM02-Turbidity`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/c764b66d-f923-4343-b9e6-fddc4b00fea7" width=30%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/1f3752a9-4aba-4f87-82e0-75be652d05e0" width=45%> |
 
 ***
 ## Summary
@@ -29,10 +29,6 @@ This will connect an Aqualabo turbidity sensor to the CM02 and give a reading in
 4. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 5. Switch on the CM02.\
 The turbidity card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
-
-<p align="center">
-  <img width=40% src="https://github.com/user-attachments/assets/1f3752a9-4aba-4f87-82e0-75be652d05e0">
-</p>
 
 ### Cable extension
 The cable supplied with the Aqualabo turbidity sensor may not be long enough for the application and the cable recommended for any extension is EN50575. This will contain wire colour identification that matches the colours used in the sensor cable. This is preferable over H07 cable to avoid confusion with non-matching colours.
