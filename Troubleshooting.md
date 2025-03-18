@@ -21,7 +21,7 @@ A list of common queries is provided below. If you are unable to find your issue
 |C11.|[Total suspended solids (TSS) not measuring correctly](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c11-total-suspended-solids-tss-not-measuring-correctly)|
 |C12.|[Dissolved oxygen or redox not measuring correctly](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c12-dissolved-oxygen-or-redox-not-measuring-correctly)|
 |C13.|[Depth / Distance not measuring correctly](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c13-depth--distance-not-measuring-correctly)|
-|C14.|[Conductivity not measuring correctly]()|
+|C14.|[Conductivity not measuring correctly](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c14-conductivity-not-measuring-correctly)|
 
 ### C1. CM02 will not switch on
 * Is the power supply switched on?
