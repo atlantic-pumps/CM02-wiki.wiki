@@ -33,7 +33,8 @@ A list of common queries is provided below. If you are unable to find your issue
 
 ### C3. Poor / no network connection 
 * Is a 4G module card installed? This is required for a 4G connection.
-* Is the 4G module card installed correctly? Check the installation instructions on the [4G module card page](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G:-'CM02%E2%80%904G%E2%80%90Module'). The card must be installed in card slot 12 on the core board with the USB directed towards the bottom edge of the enclosure. Cables should not be routed across / near the antennas to avoid signal interference.
+* Is the 4G module card installed correctly? Check the installation instructions on the [4G module card page](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G:-'CM02%E2%80%904G%E2%80%90Module'). The card should be installed in card slot 12 or 15 on the core board with the USB port directed towards the nearest edge of the enclosure. Cables should not be routed across / near the antennas to avoid signal interference.\
+On newer versions, the antennas may be glued to the top internal face of the enclosure.
 * Is a SIM card installed in the 4G module card?
 * Is the signal strength listed as `poor` in the EnviroHub Installer app? Connect the EnviroHub Installer app to the device. Signal strength is shown on the device homepage under parameters once the app is connected to a device. The antennas on the 4G module can be upgraded with compatible replacements for enhanced network connection.
 * Is the network coverage poor? The SIM card in the 4G module card can be exchanged for a different provider. The Access Point Name (APN) may need updating. This name is provided by the SIM card provider and can be inputted into the CM02 via the EnviroHub Installer app. To update the APN after installing a new SIM card, connect to the device, go the device homepage and under `LTE APN` enter the new APN.
