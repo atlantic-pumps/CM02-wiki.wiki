@@ -90,7 +90,7 @@ Refer to the [turbidity troubleshooting](https://github.com/atlantic-pumps/CM02-
 
 ### C14. Conductivity not measuring correctly
 * Is the sensor aperture blocked? The hole in the end of the probe must be clear of obstructions for conductivity measurements.
-* Is the sensor inserted far enough into the pipe? The circular aperture must be clear of the pipe wall. Flow must pass through the sensor aperture for measurement.
+* Is the sensor inserted far enough into the pipe? The circular aperture must be clear of the pipe wall. This will also reduce the frequency of blockages.
 * Is the sensor aperture aligned with the flow? The sensor should be rotated so that the aperture is aligned for flow to pass through it along the pipe.
 
 ***
