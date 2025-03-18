@@ -4,15 +4,15 @@
 ***
 |||
 | ---: | --- |
-| **Component name** | ... probe |
+| **Component name** | ECS20 conductivity probe |
 | **Function** | Conductivity measurement |
-| **Component image** | <img src="https://github.com/user-attachments/assets/68a901a8-0924-4720-88b5-65c1dcd8374b" width=70%>
+| **Component image** | <img src="https://github.com/user-attachments/assets/68a901a8-0924-4720-88b5-65c1dcd8374b" width=35%>
 | **CM02 card required** | `CM02-Conductivity`|
-| **CM02 card wiring** | <img src="" width=45%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/601bbf91-2619-46c5-9b53-98f1589eff2d" width=45%> |
 
 ***
 ## Summary
-This will connect a ... probe to the CM02 and output .. .
+This will connect an ECS20 conductivity probe to the CM02 and output conductivity in microsiemens.
 
 ## Wiring & setup instructions
 > [!WARNING]
