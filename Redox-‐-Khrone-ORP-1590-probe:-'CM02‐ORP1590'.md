@@ -15,7 +15,7 @@ This will connect a Khrone ORP 1590 probe to the CM02 and output the ORP reading
 > [!WARNING]
 > Disconnect power from the CM02 before inserting cards.
 
-1. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure.
+1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
 2. Connect the wires from the sensor into the terminals on the `CM02-ORP1590` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 | Wire colour | `CM02-ORP1590` Terminals |
