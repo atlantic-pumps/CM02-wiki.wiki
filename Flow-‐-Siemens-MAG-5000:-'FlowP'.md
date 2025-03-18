@@ -5,7 +5,7 @@
 | **Function** | Flow measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/28c5a8b4-cb3a-4931-ae2a-98d95eafd0e3" width=30%>
 | **CM02 card required** | `FlowP`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/1a9f17ff-12d9-4818-bd98-9c05f79a2b39" width=30%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/58cf5e43-d80c-4ae5-be35-5cb228e05217" width=45%> |
 
 ***
 ## Summary
@@ -49,7 +49,6 @@ The CM02 will automatically detect the flow card is inserted. To confirm this, t
 
 <p align="center">
   <img width=40% src="https://github.com/user-attachments/assets/ba45418f-7697-48ef-9308-58481871a0cb">
-  <img width=40% src="https://github.com/user-attachments/assets/58cf5e43-d80c-4ae5-be35-5cb228e05217">
 </p>
 
 ### Calibration
