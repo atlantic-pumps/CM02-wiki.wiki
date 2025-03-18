@@ -48,7 +48,7 @@ The CM02 will automatically detect the flow card is inserted. To confirm this, t
 
 
 <p align="center">
-  <img width=40% src="https://github.com/user-attachments/assets/ba45418f-7697-48ef-9308-58481871a0cb">
+  <img width=50% src="https://github.com/user-attachments/assets/ba45418f-7697-48ef-9308-58481871a0cb">
 </p>
 
 ### Calibration
