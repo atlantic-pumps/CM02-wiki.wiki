@@ -55,8 +55,8 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 | :---: | :---: | :---: |
 | Connectivity | [4G module](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G:-'CM02%E2%80%904G%E2%80%90Module') | `CM02-4G-Module` |
 | Control touchscreen | [PanelPilot touchscreen](https://github.com/atlantic-pumps/CM02-wiki/wiki/PanelPilot-Touchscreen-SGD70%E2%80%90A:-'CM02%E2%80%90PanelPilot') | `CM02-PanelPilot` |
-| On/off input | [Switch input](https://github.com/atlantic-pumps/CM02-wiki/wiki/Input-on-off:-'CM02%E2%80%90Switch') | `CM02-Switch` |
 | Power supply | [24V supply](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V:-'CM02%E2%80%90PSU24') | `CM02-PSU24` |
+| Switch input (on/off) | [Switch input](https://github.com/atlantic-pumps/CM02-wiki/wiki/Input-on-off:-'CM02%E2%80%90Switch') | `CM02-Switch` |
 
 # Standard setups
 There are 15 card slots on the CM02 core board for these removeable cards. By default, the CM02 is supplied as either a Base Unit or a Standard Unit.
