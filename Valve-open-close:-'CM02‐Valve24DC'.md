@@ -5,7 +5,7 @@
 | **Function** | Valve actuation |
 | **Component image** | <img src="https://github.com/user-attachments/assets/370ad68a-ab8d-47a3-bfd4-e26baa7b5677" width=30%>
 | **CM02 card required** | `CM02-Valve24DC`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/64e8041b-7cdd-4d0f-b6ad-3a8ff9acf9fd" width=30%> |
+| **CM02 card image** | <img src="https://github.com/user-attachments/assets/b183c205-6e47-4174-bb40-dda8b1583892" width=45%> |
 
 
 ***
@@ -46,7 +46,3 @@ NC (normally closed) should be connected to the default state that the valve sho
 > Actuator cards including the `CM02-Valve24DC` must be inserted in the correct position on the core board. This is for the CM02 to identify the correct output where more than one of the same card is installed. Refer to the card locations for [standard configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#standard-setup-configurations).
 5. Insert the valve card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 6. Switch on the CM02. The valve card will be automatically detected and the status of the valve will be shown on the Senteos portal and on the app.
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/b183c205-6e47-4174-bb40-dda8b1583892" width=40%>
-</p>
