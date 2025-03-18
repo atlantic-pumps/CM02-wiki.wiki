@@ -21,6 +21,7 @@ A list of common queries is provided below. If you are unable to find your issue
 |C11.|[Total suspended solids (TSS) not measuring correctly](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c11-total-suspended-solids-tss-not-measuring-correctly)|
 |C12.|[Dissolved oxygen or redox not measuring correctly](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c12-dissolved-oxygen-or-redox-not-measuring-correctly)|
 |C13.|[Depth / Distance not measuring correctly](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c13-depth--distance-not-measuring-correctly)|
+|C14.|[Conductivity not measuring correctly]()|
 
 ### C1. CM02 will not switch on
 * Is the power supply switched on?
@@ -86,6 +87,11 @@ Refer to the [turbidity troubleshooting](https://github.com/atlantic-pumps/CM02-
 ### C13. Depth / Distance not measuring correctly
 * Is the sensor free from obstructions?
 * For depth measurement, is the Senteos portal setup correctly? A basic distance measurement is converted to a depth measurement with an offset and a multiplier. This value is set by the Senteos portal admin of your company or of your CM02 provider. Refer to the instructions on [parameter setup](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-%E2%80%90-Setup-&-remove-entities#setup--remove-parameters).
+
+### C14. Conductivity not measuring correctly
+* Is the sensor aperture blocked? The hole in the end of the probe must be clear of obstructions for conductivity measurements.
+* Is the sensor inserted far enough into the pipe? The circular aperture must be clear of the pipe wall. Flow must pass through the sensor aperture for measurement.
+* Is the sensor aperture aligned with the flow? The sensor should be rotated so that the aperture is aligned for flow to pass through it along the pipe.
 
 ***
 
