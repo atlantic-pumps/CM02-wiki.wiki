@@ -1,6 +1,3 @@
-> [!NOTE]
-> This page is in development.
-
 ***
 |||
 | ---: | --- |
