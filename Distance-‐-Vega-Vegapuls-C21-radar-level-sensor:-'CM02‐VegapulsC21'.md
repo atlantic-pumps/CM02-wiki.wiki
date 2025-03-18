@@ -5,7 +5,7 @@
 | **Function** | Distance / Depth measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/3712b424-e61b-4eb2-a318-e2f4d836c5cc" width=30%>
 | **CM02 card required** | `CM02-VegapulsC21`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/090bb7a0-045e-4d44-88e6-8d11f4ec4845" width=30%> |
+| CM02 card wiring | <img src="https://github.com/user-attachments/assets/a842af85-9f86-4e21-bd7f-ba6224358c30" width=45%> |
 
 
 ***
@@ -29,10 +29,6 @@ This will connect a Vega Vegapuls C21 radar level sensor to the CM02 and give th
 4. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 5. Switch on the CM02.\
 The card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/a842af85-9f86-4e21-bd7f-ba6224358c30" width=40%>
-</p>
 
 ### Calibration
 No calibration is required.
