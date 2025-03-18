@@ -82,7 +82,7 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 | Connectivity | [4G module](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G:-'CM02%E2%80%904G%E2%80%90Module') | `CM02-4G-Module` |
 | Control touchscreen | [PanelPilot touchscreen](https://github.com/atlantic-pumps/CM02-wiki/wiki/PanelPilot-Touchscreen-SGD70%E2%80%90A:-'CM02%E2%80%90PanelPilot') | `CM02-PanelPilot` |
 | Power supply | [24V supply](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V:-'CM02%E2%80%90PSU24') | `CM02-PSU24` |
-| Switch input | [Switch input]() | `CM02-Switch` |
+| Switch input | [Switch input](https://github.com/atlantic-pumps/CM02-wiki/wiki/Input-on-off:-'CM02%E2%80%90Switch') | `CM02-Switch` |
 
 # Standard setup configurations
 Systems that _do not_ control outputs do not require a setup configuration. Once power is connected and a 4G connection is established, data is immediately available for upload to the cloud when a sensor is connected.
