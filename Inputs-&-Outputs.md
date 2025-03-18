@@ -86,12 +86,14 @@ The standard unit includes all the required cards to monitor flow, turbidity and
 <img src="https://github.com/user-attachments/assets/37eb2f33-f555-48bc-933a-22fe0e9f7d46" width=50%>
 </p>
 
+# System configurations
+Systems that _do not_ control outputs do not require a setup configuration. Once power is connected and a 4G connection is established, data is immediately available for upload to the cloud when a sensor is connected.\
+Cards can be inserted in any card slot for these systems (except the 4G module).
 
-Systems that _do not_ control outputs do not require a setup configuration. Once power is connected and a 4G connection is established, data is immediately available for upload to the cloud when a sensor is connected.
+Systems that _do_ control outputs require configuration via the [EnviroHub Installer app](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App). Standard system setups are provided which cover the majority of use cases.\
+Cards must be inserted in a specific order for these systems.
 
-Systems that _do_ control outputs require configuration via the [EnviroHub Installer app](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App). Standard system setups are provided which cover the majority of use cases.
-
-Each of these standard systems requires a set list of cards to be inserted into the CM02 core board. They must be inserted in the order listed, moving anticlockwise around the board starting at the top left corner. The specific card slot used is not set and card slots can be left empty between cards as long as the order is maintained.
+For standard systems that do require a configuration, a set list of cards must be inserted into the CM02 core board in the order listed, moving anticlockwise around the board starting at the top left corner. The specific card slot used is not set and card slots can be left empty between cards as long as the order is maintained.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/d6ed141e-4448-4548-bccd-eb60400b7958" width=50%>
@@ -111,6 +113,19 @@ Each of these standard systems requires a set list of cards to be inserted into 
 |6|`CM02-Dose85MP5`|2x Dosing pumps|
 |7|`CM02-SwitchOR`|Agitator output|
 |8|`CM02-PSU24`|24V DC power supply|
+|9|`CM02-4G Module`| 4G connectivity |
+
+## EnviroHub CT01
+| Order | CM02 Card | Function |
+| :---: | :---: | :---: |
+|1|`CM02-PSU24`|24V DC power supply |
+|2|`CM02-SwitchOR`| Agitator |
+|3|`CM02-SwitchOR`| Washout pump in CW01 |
+|4|`CM02-SwitchOR`| Booster pump for spray hose |
+|5|`CM02-SwitchOM`| Solenoid output |
+|6|`CM02-SwitchOM`| pH corrected lamp|
+|7|`CM02-Switch`| Selector switch |
+|8|`CM02-PH1`| pH probe|
 |9|`CM02-4G Module`| 4G connectivity |
 
 ## EnviroHub HL150
