@@ -1,5 +1,5 @@
 # Welcome!
-This is the instruction manual for Envirohub CM02 and the Senteos online portal - a home for all of the information you should require to use these systems.
+This is the guide for Envirohub CM02 and the Senteos online portal - a home for all of the information you should require to use these systems.
 
 We believe the CM02 is a market leading product in the sector of water quality monitoring and control and we hope that this guide facilitates you in making full use of its wide ranging capabilities.
 <p align="center">
