@@ -5,7 +5,7 @@
 | **Function** | On/off |
 | **Component image** | <img src="https://github.com/user-attachments/assets/5bb8dd0b-b9ca-430c-9e08-4e592f95285c" width=20%>
 | **CM02 card required** | `CM02-Switch`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/08dadf5b-af91-4361-817b-0501c60d4005" width=30%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/924ae6dd-2b3d-46a9-9091-531511ac2e65" width=45%> |
 
 
 ***
@@ -35,7 +35,3 @@ The input can accept voltages of 3-30V DC and is high impedance pulled down. A l
 > Actuator cards including the `CM02-Switch` must be inserted in the correct position on the core board. This is for the CM02 to identify the correct output where more than one of the same card is installed. Refer to the card locations for [standard configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#standard-setup-configurations).
 4. Insert the card into the card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
 5. Switch on the CM02.  The card will be automatically detected and the status of the input and output terminals be displayed on the CM02 core board screen and in the app.
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/924ae6dd-2b3d-46a9-9091-531511ac2e65" width=40%>
-</p>
