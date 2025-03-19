@@ -41,8 +41,9 @@ NC (normally closed) should be connected to the default state that the valve sho
 | `Fully Open` | FO |
 | `Fully Closed` | FC |
 
-4. Terminate any other unused wires to prevent shorting.
+4. Set the toggle switch to either `Positive` or `Negative`, dependent upon whether the valve requires positive or negative supply.
+5. Terminate any other unused wires to prevent shorting.
 > [!NOTE]
 > Actuator cards including the `CM02-Valve24DC` must be inserted in the correct position on the core board. This is for the CM02 to identify the correct output where more than one of the same card is installed. Refer to the card locations for [standard configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#standard-setup-configurations).
-5. Insert the valve card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-6. Switch on the CM02. The valve card will be automatically detected and the status of the valve will be shown on the Senteos portal and on the app.
+6. Insert the valve card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+7. Switch on the CM02. The valve card will be automatically detected and the status of the valve will be shown on the Senteos portal and on the app.
