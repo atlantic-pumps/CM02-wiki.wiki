@@ -38,7 +38,7 @@ A list of common queries is provided below. If you are unable to find your issue
 On newer versions, the antennas may be glued to the top internal face of the enclosure instead of the 4G module.
 * Is a SIM card installed in the 4G module card?
 * Is the signal strength listed as `poor` in the EnviroHub Installer app? Connect the EnviroHub Installer app to the device. Signal strength is shown on the device homepage under parameters once the app is connected to a device. The antennas on the 4G module can be upgraded with compatible replacements for enhanced network connection.
-* Is the network coverage poor? The SIM card in the 4G module card can be exchanged for a different provider. The Access Point Name (APN) may need updating. This name is provided by the SIM card provider and can be inputted into the CM02 via the EnviroHub Installer app. To update the APN after installing a new SIM card, connect to the device, go the device homepage and under `LTE APN` enter the new APN.
+* Is the network coverage poor? The CM02 can still upload data when the connection strength is listed as `poor` but the SIM card in the 4G module card can be exchanged for a different provider. The Access Point Name (APN) may need updating. This name is provided by the SIM card provider and can be inputted into the CM02 via the EnviroHub Installer app. To update the APN after installing a new SIM card, connect to the device, go the device homepage and under `LTE APN` enter the new APN.
 
 ### C4. App cannot connect
 * Is bluetooth enabled on the mobile device?
