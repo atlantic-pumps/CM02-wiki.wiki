@@ -67,7 +67,7 @@ The Phathom S40-SWW turbidity sensor can be recalibrated by your EnviroHub provi
 
 ### C9. Flow not measuring correctly
 * Is the pulse per volume on the flowmeter set correctly? This must match the expected pulse per volume on the CM02. The default value on the CM02 is 100 litres (0.1 m<sup>3</sup>) per pulse.
-* Is the flowmeter full of water? The flowmeter will read incorrectly in a partially filled pipeline. The flowmeter should be installed in a location where continual, full submersion is guaranteed.
+* Is the flowmeter full of water? The flowmeter will read incorrectly in a partially filled pipeline. `Empty pipe mode` should be switched on in the flowmeter settings. The flowmeter should be installed in a location where continual, full submersion is guaranteed.
 * Is the flowmeter installed correctly? Typically flowmeters require straight pipe length upstream equal to five pipe diameters and downstream of <sup>3</sup> pipe diameters. Siemens MAG flowmeters may operate correctly with less.
 
 ### C10. pH not measuring correctly
