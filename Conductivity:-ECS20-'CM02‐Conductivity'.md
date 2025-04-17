@@ -34,7 +34,7 @@ This will connect an ECS20 conductivity probe to the CM02 and output conductivit
 3. Terminate all other wires that are unused to ensure they cannot cause shorting.
 4. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 5. Switch on the CM02.\
-The redox card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
+The card will be automatically identified. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 ### Calibration
 No calibration is required.
