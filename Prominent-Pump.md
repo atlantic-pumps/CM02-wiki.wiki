@@ -4,15 +4,16 @@
 
 |||
 | ---: | --- |
-| **Component name** | ECS20 conductivity probe |
-| **Function** | Conductivity measurement |
-| **Component image** | <img src="https://github.com/user-attachments/assets/68a901a8-0924-4720-88b5-65c1dcd8374b" width=35%>
-| **CM02 card required** | `CM02-Conductivity`|
-| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/601bbf91-2619-46c5-9b53-98f1589eff2d" width=45%> |
+| **Component name** | ProMinent Gamma XL dosing pump |
+| **Function** | Chemical dosing |
+| **Component image** | <img src="https://github.com/user-attachments/assets/43d1ab93-198c-4a0d-9ed1-a4ce5abb2c01" width=35%>
+| **CM02 card required** | `CM02-ProMinentGXL`|
+| **CM02 card wiring** | <img src="" width=45%> |
 
 ***
 ## Summary
-This will connect an ECS20 conductivity probe to the CM02 and output conductivity in microsiemens.
+This will control a Prominent Gamma XL dosing pump. The dose rate of the pump is controlled via this card and errors are outputted from the pump to the CM02 for: diaphragm rupture, no fluid in diaphragm (air lock or no chemical to dose) and a general error.
+
 
 ## Wiring & setup instructions
 > [!WARNING]
