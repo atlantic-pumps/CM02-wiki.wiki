@@ -35,9 +35,9 @@ This will control a Prominent Gamma XL dosing pump. The dose rate of the pump is
 | External Control Black | Config Blk |
 
 3. Terminate all other wires that are unused to ensure they cannot cause shorting.
-4. Insert the CM02 card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+4. Insert the CM02 card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure. If the pump is part of a standard configuration such as EnviroHub TU02, the card must be inserted in the correct position. Refer to 
 5. Switch on the CM02.\
-The card will be automatically detected. To confirm this, the EnviroHub installer app will display any new parameters associated with the card on the home screen and the core board screen will add this parameter to the cycling display of status updates.
+The card will be automatically detected. To confirm this, the EnviroHub installer app will display `dose 0.0l/hr` on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 ### Pump configuration
 The internal settings of the pump must be configured.
