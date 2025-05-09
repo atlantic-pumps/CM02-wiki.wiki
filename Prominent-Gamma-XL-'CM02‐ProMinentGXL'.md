@@ -40,7 +40,5 @@ This will control a Prominent Gamma XL dosing pump. The dose rate of the pump is
 The card will be automatically detected. To confirm this, the EnviroHub installer app will display `dose 0.0l/hr` on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 ### Pump configuration
-The internal settings of the pump must be configured.
-Wiring connections to pump.
-
-1. 
+ - The internal settings of the pump must be configured.
+- Wiring connections to pump.
