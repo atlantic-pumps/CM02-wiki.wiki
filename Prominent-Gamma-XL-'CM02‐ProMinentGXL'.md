@@ -8,7 +8,7 @@
 | **Function** | Chemical dosing |
 | **Component image** | <img src="https://github.com/user-attachments/assets/43d1ab93-198c-4a0d-9ed1-a4ce5abb2c01" width=35%>
 | **CM02 card required** | `CM02-ProMinentGXL`|
-| **CM02 card wiring** | <img src="" width=45%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/6c790ea8-524c-4fea-90f5-98daa6bd3f54" width=45%> |
 
 ***
 ## Summary
