@@ -35,3 +35,10 @@ The card will be automatically detected. To confirm this, the installer app will
 
 ### Calibration
 No calibration is required. Sensor settings must not be changed or outputs may not be compatible with CM02.
+
+### Senteos
+To display the measured value on the Senteos portal as depth of fluid instead of distance of fluid from sensor, apply a scaling factor and offset in the setup page for this specific parameter on the Senteos portal.
+
+| Application | Conversion | Offset | Scaling factor |
+| :---: | :---:| :---: | :---:|
+| Plastic IBC 1m^3| Fluid depth = (Distance between sensor face and base of container) - (Measured distance) | Distance between sensor face and base of container | -1 |
