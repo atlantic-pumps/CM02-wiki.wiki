@@ -19,23 +19,28 @@ This will control a Prominent Gamma XL dosing pump. The dose rate of the pump is
 > [!WARNING]
 > Disconnect power from the CM02 before inserting cards.
 
-1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
-2. Connect the wires from the sensor into the terminals on the `CM02-ProMinentGXL` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+1. Feed the pump cables through the appropriate glands in the CM02 enclosure.
+2. Connect the wires from the sensor into the terminals on the `CM02-ProMinentGXL` card. The config IO port is the leftmost port on the pump. The external control port is the middle port on the pump.
 
-| Wire colour | `CM02-ProMinentGXL` Terminals |
+| Port & Wire colour | `CM02-ProMinentGXL` Terminals |
 | :---: | :---:|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Config IO Brown | External Cont. Brn |
+| Config IO White | External Cont. Wht |
+| Config IO Blue| External Cont. Blu |
+| Config IO Black | External Cont. Blk |
+| Config IO Grey | External Cont. Gry |
+| External Control Brown | Config Brn |
+| External Control White | Config Wht |
+| External Control Blue | Config Blu |
+| External Control Black | Config Blk |
 
 3. Terminate all other wires that are unused to ensure they cannot cause shorting.
 4. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
 5. Switch on the CM02.\
 The redox card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
-### Calibration
-No calibration is required.
+### Pump configuration
+The internal settings of the pump must be configured.
+Wiring connections to pump.
+
+1. 
