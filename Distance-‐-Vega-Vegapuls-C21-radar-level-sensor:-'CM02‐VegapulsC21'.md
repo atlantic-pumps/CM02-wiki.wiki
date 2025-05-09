@@ -19,8 +19,10 @@ This will connect a Vega Vegapuls C21 radar level sensor to the CM02 and give th
 > [!NOTE]
 > Sensor settings should not be changed from factory defaults.
 
-1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
-2. Connect the wires from the sensor into the terminals on the `CM02-VegapulsC21` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+1. If mounting the sensor on IBC, position the sensor as shown with the logo in the matching orientation. This is to prevent interference from the framework.
+<img src="https://github.com/user-attachments/assets/ed0a8108-6556-4431-a7c8-420aeb00713d" width=30%>
+2. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
+3. Connect the wires from the sensor into the terminals on the `CM02-VegapulsC21` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 | Wire colour | `CM02-VegapulsC21` Terminals |
 | :---: | :---:|
@@ -28,9 +30,9 @@ This will connect a Vega Vegapuls C21 radar level sensor to the CM02 and give th
 | Brown | Brn |
 | Black | Blk |
 
-3. Terminate all other wires that are unused to ensure they cannot cause shorting.
-4. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-5. Switch on the CM02.\
+4. Terminate all other wires that are unused to ensure they cannot cause shorting.
+5. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+6. Switch on the CM02.\
 The card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 ### Calibration
