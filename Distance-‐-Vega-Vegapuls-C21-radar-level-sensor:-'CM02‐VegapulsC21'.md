@@ -15,8 +15,11 @@ This will connect a Vega Vegapuls C21 radar level sensor to the CM02 and give th
 ## Wiring & setup instructions
 > [!WARNING]
 > Disconnect power from the CM02 before inserting cards.
+> [!NOTE]
+> Disconnect power from the CM02 before inserting cards.
 
-1. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure.
+1. Sensor settings should not be changed from factory defaults.
+1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
 2. Connect the wires from the sensor into the terminals on the `CM02-VegapulsC21` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 | Wire colour | `CM02-VegapulsC21` Terminals |
