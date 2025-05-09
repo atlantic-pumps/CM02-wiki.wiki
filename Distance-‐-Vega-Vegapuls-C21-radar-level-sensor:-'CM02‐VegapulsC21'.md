@@ -39,6 +39,8 @@ No calibration is required. Sensor settings must not be changed or outputs may n
 ### Senteos
 To display the measured value on the Senteos portal as depth of fluid instead of distance of fluid from sensor, apply a scaling factor and offset in the setup page for this specific parameter on the Senteos portal.
 
-| Application | Conversion | Offset | Scaling factor |
-| :---: | :---:| :---: | :---:|
-| Plastic IBC 1m^3| Fluid depth = (Distance between sensor face and base of container) - (Measured distance) | Distance between sensor face and base of container | -1 |
+| Conversion | Offset | Scaling factor |
+| :---:| :---: | :---:|
+| Fluid depth = (Distance between sensor face and base of container) - (Measured distance) | Distance between sensor face and base of container | -1 |
+
+For a standard 1m<sup>3</sup> plastic IBC, the distance from the base of the tank to the top is 960mm. Then add the distance between the sensor face and the top of the tank to get the total offset value. 
