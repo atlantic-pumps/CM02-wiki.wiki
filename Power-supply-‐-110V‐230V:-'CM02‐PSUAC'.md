@@ -5,7 +5,7 @@
 | **Function** | Connect 110V or 230V AC power supply to CM02 |
 | **Component image** | NA |
 | **CM02 card required** | `CM02-PSUAC`|
-| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/99d6b67b-55d1-47a6-9d35-646464c184e1" width=45%> |
+| **CM02 card wiring** | <img src="hhttps://github.com/user-attachments/assets/a5be52a1-5453-4de1-84e6-f4d77b53dcc3" width=45%> |
 
 
 ***
