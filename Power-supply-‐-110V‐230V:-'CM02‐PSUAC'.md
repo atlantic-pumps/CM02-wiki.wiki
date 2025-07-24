@@ -25,7 +25,7 @@ Overcurrent protection is included so the card will shutoff in case of overload 
 > Disconnect power from the CM02 before inserting cards.
 
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
-2. Connect the wires from the turbidity sensor into the terminals on the `CM02-PSUAC` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+2. Connect the wires from the turbidity sensor into the terminals on the `CM02-PSUAC` card.
 
 | Connection | `CM02-PSUAC` Terminals |
 | :---: | :---:|
