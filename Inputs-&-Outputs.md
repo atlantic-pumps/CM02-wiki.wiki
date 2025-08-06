@@ -26,7 +26,7 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 
 | Function | Component | CM02 Card |
 | :---: | :---: | :---: |
-| Beacon | [Beacon status alert](https://github.com/atlantic-pumps/CM02-wiki/wiki/Beacon:-'CM02%E2%80%90Beacon') | `CM02-Beacon` |
+| Beacon | [Werma Tricolour Beacon 24V DC](https://github.com/atlantic-pumps/CM02-wiki/wiki/Beacon:-'CM02%E2%80%90Beacon') | `CM02-Beacon` |
 | Contactor on/off | [Generic actuator control e.g. solenoid](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOM') | `CM02-SwitchOM` |
 | Contactor on/off | [Generic actuator control e.g. pump, agitator](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR') | `CM02-SwitchOR` |
 | Dosing on/off | [Stenner 85MP5 or other fixed dose rate pump](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dosing-on-off-:-'CM02%E2%80%90Dose85MP5')| `CM02-Dose85MP5` |
