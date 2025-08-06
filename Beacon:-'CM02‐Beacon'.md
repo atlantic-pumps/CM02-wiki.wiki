@@ -1,10 +1,10 @@
 ***
 |||
 | ---: | --- |
-| **Component name** | Actuated valve 24VDC |
-| **Function** | Valve actuation |
+| **Component name** | Werma Tricolour Beacon 24V DC |
+| **Function** | Beacon status indication |
 | **Component image** | <img src="https://github.com/user-attachments/assets/370ad68a-ab8d-47a3-bfd4-e26baa7b5677" width=30%>
-| **CM02 card required** | `CM02-Valve24DC`|
+| **CM02 card required** | `CM02-Beacon`|
 | **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/b183c205-6e47-4174-bb40-dda8b1583892" width=45%> |
 
 
