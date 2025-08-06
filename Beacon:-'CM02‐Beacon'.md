@@ -5,7 +5,7 @@
 | **Function** | Beacon status alerts |
 | **Component image** | <img src="https://github.com/user-attachments/assets/3629ba02-2ac4-4e53-87ca-949f51427576" width=30%>
 | **CM02 card required** | `CM02-Beacon`|
-| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/b183c205-6e47-4174-bb40-dda8b1583892" width=45%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/aa66b753-d136-4b01-abf5-30e79fc5e32a" width=45%> |
 
 ***
 ## Summary
