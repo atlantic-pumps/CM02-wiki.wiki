@@ -24,9 +24,9 @@ This will connect the Werma midi or mini tricolour 24V DC beacon to the CM02 for
 
 | Connection | `CM02-Beacon` Terminals |
 | :---: | :---:|
+| X0 | X0 |
 | X1 | X1 |
 | X2 | X2 |
-| X3 | X3 |
 
 3. Terminate any other unused wires to prevent shorting.
 4. Insert the valve card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
