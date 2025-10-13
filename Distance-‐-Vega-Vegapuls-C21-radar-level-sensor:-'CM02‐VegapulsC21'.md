@@ -12,6 +12,7 @@
 ## Summary
 This will connect a Vega Vegapuls C21 radar level sensor to the CM02 and give the distance from the sensor in millimetres.  This can be displayed on the Senteos online portal to show IBC fill levels, tank levels, river height or another physical value.
 
+
 ## Wiring & setup instructions
 > [!WARNING]
 > Disconnect power from the CM02 before inserting cards.
@@ -22,7 +23,8 @@ This will connect a Vega Vegapuls C21 radar level sensor to the CM02 and give th
 1. If mounting the sensor on IBC, position the sensor as shown with the logo in the matching orientation. This is to prevent interference from the framework.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/ed0a8108-6556-4431-a7c8-420aeb00713d" width=40%>
+<img src="https://github.com/user-attachments/assets/ed0a8108-6556-4431-a7c8-420aeb00713d" width=30%>
+<img src="https://github.com/user-attachments/assets/f09348d7-5936-45bd-ae04-07bee8beb6b4" width=30%>
 </p>
 
 2. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
