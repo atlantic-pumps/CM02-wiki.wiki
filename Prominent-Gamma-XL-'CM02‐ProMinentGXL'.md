@@ -16,9 +16,9 @@ This will control a Prominent Gamma XL dosing pump. The dose rate of the pump is
 
 |||
 | :---: | --- |
-|C1.|[CM02 Wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c1-cm02-will-not-switch-on)|
-|C2.|[Pump wiring and settings](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c2-cannot-detect-inputs--outputs)|
-|C3.|[Pump installation & operation](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c3-poor--no-network-connection)|
+|C1.|[CM02 Wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#wiring--setup-instructions)|
+|C2.|[Pump wiring and settings]()|
+|C3.|[Pump installation & operation]()|
 
 ## Wiring & setup instructions
 > [!WARNING]
