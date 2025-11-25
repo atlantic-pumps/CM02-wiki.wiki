@@ -45,9 +45,8 @@ This will control a Prominent Gamma XL dosing pump. The dose rate of the pump is
 The card will be automatically detected. To confirm this, the EnviroHub installer app will display `dose 0.0l/hr` on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 ## Pump wiring & Settings
-<img width="453" height="475" alt="image" src="https://github.com/user-attachments/assets/a8507fec-74ac-45a4-8f4c-756a371dccbb" />
+<img src="https://github.com/user-attachments/assets/a8507fec-74ac-45a4-8f4c-756a371dccbb" width=20%>
 
-### Controls
 |Label | Function|
 | :---: | --- |
 | A | Header |
@@ -72,7 +71,6 @@ Do not change settings except for those listed here.
 
 1. Run a factory reset
 2. Apply the settings listed below
-
 
 ||||||
 | :---: | --- | --- | --- | --- |
@@ -130,8 +128,11 @@ Connect two 12x9mm PTFE hoses to each pump: suction and discharge. A 6x4mm PTFE 
 3. Insert a gasket / O-ring and screw the hose fitting onto the pump. Check the gasket is seated properly.
 Note: Hand tighten only. Do not use tools to tighten hose fittings.
 
-<img width="302" height="334" alt="image" src="https://github.com/user-attachments/assets/fb6535ec-dee9-433f-ba90-a18bdfe476e0" />
-<img width="582" height="341" alt="image" src="https://github.com/user-attachments/assets/6706b3f8-1020-4b99-b4aa-dadce477c86f" />
+<p align="center">
+<img src="https://github.com/user-attachments/assets/fb6535ec-dee9-433f-ba90-a18bdfe476e0" width=30%>
+<img width=10%>
+<img src="https://github.com/user-attachments/assets/6706b3f8-1020-4b99-b4aa-dadce477c86f" width=38%>
+</p>
 
 ### Pump priming
 If a multifunction valve is connected to the pump discharge, connect 12x9 to the multifunction bypass line instead of 6x4 to the bleed port and use the red knob to open the bypass instead of the bleed valve.
