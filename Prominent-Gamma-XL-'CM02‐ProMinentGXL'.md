@@ -14,7 +14,10 @@
 ## Summary
 This will control a Prominent Gamma XL dosing pump. The dose rate of the pump is controlled via this card and errors are outputted from the pump to the CM02 for: diaphragm rupture, no fluid in diaphragm (air lock or no chemical to dose) and a general error.
 
-
+| Function | Component | CM02 Card |
+| :---: | :---: | :---: |
+| Beacon | [Werma Tricolour Beacon 24V DC](https://github.com/atlantic-pumps/CM02-wiki/wiki/Beacon:-'CM02%E2%80%90Beacon') | `CM02-Beacon` |
+| Contactor on/off | [Generic actuator control e.g. solenoid](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOM') | `CM02-SwitchOM` |
 ## Wiring & setup instructions
 > [!WARNING]
 > Disconnect power from the CM02 before inserting cards.
