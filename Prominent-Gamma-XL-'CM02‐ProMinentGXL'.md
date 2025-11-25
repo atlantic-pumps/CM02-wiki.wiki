@@ -18,6 +18,14 @@ This will control a Prominent Gamma XL dosing pump. The dose rate of the pump is
 | :---: | :---: | :---: |
 | Beacon | [Werma Tricolour Beacon 24V DC](https://github.com/atlantic-pumps/CM02-wiki/wiki/Beacon:-'CM02%E2%80%90Beacon') | `CM02-Beacon` |
 | Contactor on/off | [Generic actuator control e.g. solenoid](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOM') | `CM02-SwitchOM` |
+
+# CM02
+|||
+| :---: | --- |
+|C1.|[CM02 will not switch on](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c1-cm02-will-not-switch-on)|
+|C2.|[Cannot detect inputs / outputs](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c2-cannot-detect-inputs--outputs)|
+|C3.|[Poor / no network connection](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c3-poor--no-network-connection)|
+
 ## Wiring & setup instructions
 > [!WARNING]
 > Disconnect power from the CM02 before inserting cards.
