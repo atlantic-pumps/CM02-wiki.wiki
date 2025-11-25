@@ -1,7 +1,3 @@
-> [!NOTE]
-> This page is in development.
-***
-
 |||
 | ---: | --- |
 | **Component name** | ProMinent Gamma XL dosing pump |
@@ -52,7 +48,7 @@ The card will be automatically detected. To confirm this, the EnviroHub installe
 | A | Header |
 | B | Primary display |
 | C | Secondary display |
-| 1 | Press to select. Turn to scroll menus / change values |
+| 1 | Press to select. Rotate to scroll menus / change values |
 | 2 | Previous page |
 | 3 | Menu |
 | 4 | Start/Stop (Stop overrides control signal inputs) |
@@ -61,9 +57,9 @@ The card will be automatically detected. To confirm this, the EnviroHub installe
 ### Main display
 | Display region | Info displayed | Controls |
 | :---: | --- | --- |
-| A | Pump state – running, paused or stopped. Mode. Discharge back pressure | Play icon: pump running. Stop and Pause icons: dose rate input signal is zero. Stop and Hand icons: stop button (4) has been pressed | 
-| B | Pump dose rate. Time | Scroll 1 to switch between displays |
-| C | Pump data such as total cycles, total pumped volume, etc | Long press 1 then scroll to select values to be displayed |
+| A | Pump state – running, paused or stopped. Mode. Discharge back pressure | Play icon: pump running. Stop and Pause icons: dose rate input signal is zero. Stop and Hand icons: stop button (`4`) has been pressed | 
+| B | Pump dose rate. Time | Scroll `1` to switch between displays |
+| C | Pump data such as total cycles, total pumped volume, etc | Long press `1` then scroll to select values to be displayed |
 
 ### Default settings
 All pumps dispatched by Atlantic Pumps should be configured to have identical settings.
@@ -74,7 +70,7 @@ Do not change settings except for those listed here.
 
 ||||||
 | :---: | --- | --- | --- | --- |
-| > Menu (3) | > Settings	| > Mode	| > Analogue	| 4-20mA |
+| > Menu (`3`) | > Settings	| > Mode	| > Analogue	| 4-20mA |
 | | | > Automatic	| > On	|||
 | | | > Calibrate	| > Calibr. factor	| 100% ||
 | | | > System	| > Behaviour on start	| Always on |
@@ -102,14 +98,14 @@ Some settings are unaffected by a factory reset. These include:
 | Config I/Os | Not reset |
 
 To reset to factory default:
-1. Press 3 to open the menu.
+1. Press `3` to open the menu.
 2. Select Service then select Factory Setting.
 3. Enter the password. This is the last 4 digits of the serial number. This is found on a sticker on the side of the pump.
-Set each digit then use 5 to progress to the next digit. Press 1 to enter the password. 
+Set each digit then use `5` to progress to the next digit. Press `1` to enter the password. 
 
 <img width="429" height="250" alt="image" src="https://github.com/user-attachments/assets/f4ed59b1-5577-454d-aeae-ab2b7f81229f" />
 
-4. Press 1 to confirm factory reset.
+4. Press `1` to confirm factory reset.
 
 
 ## Pump installation & Operation
