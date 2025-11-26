@@ -43,7 +43,70 @@ This CM02 card will control a Prominent Gamma XL dosing pump. The dose rate of t
 5. Switch on the CM02.\
 The card will be automatically detected. To confirm this, the EnviroHub installer app will display `dose 0.0l/hr` on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
+## Pump installation & Operation
+### Cables
+<p align="center">
+<img src="https://github.com/user-attachments/assets/b3177b4b-2a4c-41a7-903a-02c63c20ad36" width=40%>
+</p>
+
+1. Connect the power cable and the universal control cable.
+2. If required, connect the config I/O cable too.
+
+Only one port is compatible with each cable but take care to not damage the fittings.
+
+### Hoses
+Connect two 12x9mm PTFE hoses to each pump: suction and discharge. A 6x4mm PTFE hose will need to be temporarily connected to the bleed port for priming.
+<p align="center">
+<img src="https://github.com/user-attachments/assets/112bd3a7-cd4d-4902-8490-4de7747775b3" width=40%>
+</p>
+
+1. Cut the hose end perpendicular and slide the fittings onto the hose in the order shown.
+2. Push the hosetail fully into the hose.
+3. Insert a gasket / O-ring and screw the hose fitting onto the pump. Check the gasket is seated properly.
+> [!NOTE]
+> Hand tighten only. Do not use tools to tighten hose fittings.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/fb6535ec-dee9-433f-ba90-a18bdfe476e0" width=25%>
+<img width=10%>
+<img src="https://github.com/user-attachments/assets/6706b3f8-1020-4b99-b4aa-dadce477c86f" width=45%>
+</p>
+
+### Pump priming
+1. Connect 12x9 PTFE hoses to the suction and discharge. Connect 6x4 hose to the bleed outlet.
+2. Open the bleed valve two full turns.
+3. Press and hold the priming button (`5`) on the pump. The pump will begin priming.
+4. Continue holding the priming button until the hoses immediately above / below the pump head are filled with fluid. 
+5. Close the bleed valve and continue holding the priming button for another 5 seconds.
+
+The pump is now primed.
+* If air bubbles are present in the hoses immediately upstream / downstream of the pump head, then repeat the priming process.
+* Air bubbles in the rest of the hose are normal at low flowrates and will not impact operation.
+
+> [!NOTE]
+> If a multifunction valve is connected to the pump discharge, connect 12x9 to the multifunction bypass line instead of 6x4 to the bleed port. Use the red knob to open the bypass instead of the bleed valve.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/2818712d-b771-4717-9074-8f4d88d0a1f1" width=15%>
+</p>
+
+### Pump operation
+> [!WARNING]
+> Pumps will usually be supplied with settings pre-configured and ready to run. Settings should not be changed.
+
+Connect cables and power as instructed and the pump will be ready to prime & dose.\
+ProMinent Gamma XL pumps are diaphragm pumps and typically make loud noises and clicks in normal operation as the actuating solenoid moves. They can also be dry-run for long periods without damage. 
+
+#### Stop button
+The stop button on the pump overrides the control signal input. If the stop button has been pressed, a stop and a hand icon are shown in the top left of the display.\
+Press the stop button again to remove this override.
+<p align="center">
+<img src="https://github.com/user-attachments/assets/9287e11f-2f82-4fbb-bdc2-edccd881bf59" width=5%>
+</p>
+
 ## Pump interface & Settings
+If required, settings on the pump can be changed as below.
+
 ### Pump interface
 <p align="center">
 <img src="https://github.com/user-attachments/assets/a8507fec-74ac-45a4-8f4c-756a371dccbb" width=30%>
@@ -62,9 +125,9 @@ The card will be automatically detected. To confirm this, the EnviroHub installe
 
 ### Standard settings
 > [!WARNING]
-> Changing of pump settings may cause unexpected dosing behaviour and can be challenging to troubleshoot.
+> Do not change pump settings. This may cause unexpected dosing behaviour and complicate troubleshooting.
 
-All ProMinent pumps should be configured as below to be compatibles with a CM02. This is a standardised configuration to avoid unexpected dosing behaviour.
+All ProMinent pumps should be configured as below to be compatible with a CM02. This is a standardised configuration to avoid unexpected dosing behaviour.
 
 1. Run a [factory reset](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#factory-reset)
 2. Apply the settings listed below
@@ -110,62 +173,7 @@ Set each digit then use `5` to progress to the next digit. Press `1` to enter th
 4. Press `1` to confirm factory reset.
 
 
-## Pump installation & Operation
-### Cables
-<p align="center">
-<img src="https://github.com/user-attachments/assets/b3177b4b-2a4c-41a7-903a-02c63c20ad36" width=40%>
-</p>
 
-1. Connect the power cable and the universal control cable.
-2. If required, connect the config I/O cable too.
-
-Only one port is compatible with each cable but take care to not damage the fittings.
-
-### Hoses
-Connect two 12x9mm PTFE hoses to each pump: suction and discharge. A 6x4mm PTFE hose will need to be temporarily connected to the bleed port for priming.
-<p align="center">
-<img src="https://github.com/user-attachments/assets/112bd3a7-cd4d-4902-8490-4de7747775b3" width=40%>
-</p>
-
-1. Cut the hose end perpendicular and slide the fittings onto the hose in the order shown.
-2. Push the hosetail fully into the hose.
-3. Insert a gasket / O-ring and screw the hose fitting onto the pump. Check the gasket is seated properly.
-> [!NOTE]
-> Hand tighten only. Do not use tools to tighten hose fittings.
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/fb6535ec-dee9-433f-ba90-a18bdfe476e0" width=25%>
-<img width=10%>
-<img src="https://github.com/user-attachments/assets/6706b3f8-1020-4b99-b4aa-dadce477c86f" width=45%>
-</p>
-
-### Pump priming
-If a multifunction valve is connected to the pump discharge, connect 12x9 to the multifunction bypass line instead of 6x4 to the bleed port and use the red knob to open the bypass instead of the bleed valve.
-
-1.	Connect 12x9 hoses to the suction and discharge. Connect 6x4 hose to the bleed outlet.
-2.	Open the bleed valve two full turns.
-3.	Press and hold the priming button (5) on the pump. The pump will begin priming.
-4.	Continue holding the priming button until the hoses immediately above / below the pump head are filled with fluid. 
-5.	Close the bleed valve and continue holding the priming button for another 5 seconds.
-
-The pump is now primed.
-•	If air bubbles are present in the hoses immediately upstream / downstream of the pump head, then repeat the priming process.
-•	Air bubbles in the rest of the hose are normal at low flowrates and will not impact operation.
-
-<img width="227" height="342" alt="image" src="https://github.com/user-attachments/assets/2818712d-b771-4717-9074-8f4d88d0a1f1" />
-
-### Pump operation
-The pump settings should be configured before delivery to the customer.
-Customers should not change settings to avoid unexpected dosing behaviour.
-
-ProMinent Gamma XL pumps typically make loud noises and clicks in normal operation. They can also be dry-run without damage. 
-
-Stop button
-The stop button on the pump overrides the control signal input. If the stop button has been pressed, a stop and a hand icon are shown in the top left of the display.
- 
-<img width="38" height="20" alt="image" src="https://github.com/user-attachments/assets/9287e11f-2f82-4fbb-bdc2-edccd881bf59" />
-
-Press the stop button again to remove this override.
 
 
 ### Pump Troubleshooting
