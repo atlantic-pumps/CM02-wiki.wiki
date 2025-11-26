@@ -2,7 +2,7 @@ A list of common queries is provided below. If you are unable to find your issue
 
 1. [CM02 troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#cm02)
 2. [Senteos Portal troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#senteos)
-3. [ProMinent Pump troubleshooting]()
+3. [ProMinent Pump troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#pump-troubleshooting)
 
 ***
 
