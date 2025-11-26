@@ -70,18 +70,18 @@ All pumps should be configured as below to be compatible with a CM02:
 
 ||||||
 | :---: | --- | --- | --- | --- |
-| > Menu (`3`) | > Settings	| > Mode	| > Analogue	| 4-20mA |
-| | | > Automatic	| > On	|||
-| | | > Calibrate	| > Calibr. factor	| 100% ||
-| | | > System	| > Behaviour on start	| Always on |
-| | | > Config I/Os	| 1 not used. 2 not used. 3 not used	|
-| | > Service	| > Display	| > Contrast	| > 0% |
+| > Menu (`3`) | > `Settings`	| > `Mode`	| > `Analogue`	| `4-20mA` |
+| | | > `Automatic`	| > `On`	|||
+| | | > `Calibrate`	| > `Calibr. factor`	| `100%` ||
+| | | > `System`	| > `Behaviour on start`	| `Always on` |
+| | | > `Config I/Os`	| `1 not used. 2 not used. 3 not used`	|
+| | > `Service`	| > `Display`	| > `Contrast`	| > `0%` |
 
 ### Factory reset
 A factory reset will reset most parameters including the following:
 
 | Parameter | Reset to |
-| :---: | --- |
+| :---: | :---: |
 | Mode | Manual |
 | Automatic | On |
 | Metering pressure | 7 bar. (or default for other pump sizes) |
@@ -92,7 +92,7 @@ A factory reset will reset most parameters including the following:
 Some settings are unaffected by a factory reset. These include:
 
 | Parameter | Notes |
-| :---: | --- |
+| :---: | :---: |
 | Stop button | If stop button was pressed before the reset, it will remain stopped. |
 | Calibration factor | Not reset |
 | Config I/Os | Not reset |
@@ -102,8 +102,7 @@ To reset to factory default:
 2. Select Service then select Factory Setting.
 3. Enter the password. This is the last 4 digits of the serial number. This is found on a sticker on the side of the pump.
 Set each digit then use `5` to progress to the next digit. Press `1` to enter the password. 
-
-<img width="429" height="250" alt="image" src="https://github.com/user-attachments/assets/f4ed59b1-5577-454d-aeae-ab2b7f81229f" />
+<img src="https://github.com/user-attachments/assets/f4ed59b1-5577-454d-aeae-ab2b7f81229f" width=30%>
 
 4. Press `1` to confirm factory reset.
 
@@ -114,6 +113,7 @@ Set each digit then use `5` to progress to the next digit. Press `1` to enter th
 
 1. Connect the power cable and the universal control cable.
 2. If required, connect the config I/O cable too.
+
 Only one port is compatible with each cable but take care to not damage the fittings.
 
 ### Hoses
