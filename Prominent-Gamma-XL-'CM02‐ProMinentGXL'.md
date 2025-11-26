@@ -121,11 +121,11 @@ If required, settings on the pump can be changed as below.
 | 4 | Start/Stop | Stop overrides control input signal |
 | 5 | Priming button | Press & hold to prime pump |
 
-### Standard settings
+### Standard configuration
 > [!WARNING]
 > Do not change pump settings. This may cause unexpected dosing behaviour and complicate troubleshooting.
 
-All ProMinent pumps should be configured as below to be compatible with a CM02. This is a standardised configuration to avoid unexpected dosing behaviour.
+All ProMinent pumps should be setup in this standardised configuration to be compatible with a CM02.
 
 1. Run a [factory reset](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#factory-reset)
 2. Apply the settings listed below
