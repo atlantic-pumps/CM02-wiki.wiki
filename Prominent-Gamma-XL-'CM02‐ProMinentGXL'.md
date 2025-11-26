@@ -1,6 +1,3 @@
-> [!NOTE]
-> This page is in development.
-
 |||
 | ---: | --- |
 | **Component name** | ProMinent Gamma XL dosing pump |
@@ -13,11 +10,11 @@
 ## Summary
 This CM02 card will control a Prominent Gamma XL dosing pump. The dose rate of the pump is controlled by the card and transmitted as an analogue 4-20mA signal.
 
-|||
-| :---: | --- |
-|C1.|[CM02 Wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#wiring--setup-instructions)|
-|C2.|[Pump wiring and settings]()|
-|C3.|[Pump installation & operation]()|
+* [CM02 Wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#wiring--setup-instructions)
+* [Pump Installation & Operation]()
+* [Pump Interface and Settings]()
+* [Pump Troubleshooting]()
+
 
 ## CM02 Wiring instructions
 > [!WARNING]
@@ -153,7 +150,7 @@ A factory reset will reset most parameters including the following:
 | Behaviour on start | Last state |
 | Priming time | 1 second |
 
-Some settings are unaffected by a factory reset. These include:
+Some parameters are unaffected by a factory reset. These include:
 
 | Parameter | Notes |
 | :---: | :---: |
@@ -172,17 +169,13 @@ Set each digit then use `5` to progress to the next digit. Press `1` to enter th
 
 4. Press `1` to confirm factory reset.
 
-
-
-
-
-### Pump Troubleshooting
-•	Confirm the emergency stop is reset and the dosing selector switch is turned on.
-•	Confirm the HMI screen / EnviroHub Installer app shows a non-zero dose rate is expected.
-•	Has the stop button on the pump been pressed? This is indicated by a hand symbol in the top left of the display.
+## Pump Troubleshooting
+* Confirm the emergency stop is reset and the dosing selector switch is turned on.
+* Confirm the HMI screen / EnviroHub Installer app shows a non-zero dose rate is expected.
+* Has the stop button on the pump been pressed? This is indicated by a hand symbol in the top left of the display.
 The stop button overrides all control inputs. Press the stop button again to remove the override.
-•	Reprime the pumps if air bubbles are present in the hoses immediately above / below the pump head.
-•	If pump settings have been changed, a factory reset may be required. Contact Atlantic Pumps for more assistance.
-•	Disconnect the left orange cable from the pump (the config I/O cable). This cable sends error outputs to the CM02 so if the pump now runs, the Config I/O errors may be set incorrectly. Set them all to unused.
+* Reprime the pumps if air bubbles are present in the hoses immediately above / below the pump head.
+* If pump settings have been changed, a factory reset may be required. Contact Atlantic Pumps for more assistance.
+* Disconnect the left orange cable from the pump (the config I/O cable). This cable sends error outputs to the CM02 so if the pump now runs, the Config I/O errors may be set incorrectly. Set them all to unused.
 
  
