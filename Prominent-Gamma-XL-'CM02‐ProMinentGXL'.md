@@ -11,7 +11,7 @@
 This CM02 card will control a Prominent Gamma XL dosing pump. The dose rate of the pump is controlled by the card and transmitted as an analogue 4-20mA signal.
 
 * [CM02 Wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#cm02-wiring-instructions)
-* [Pump Installation & Operation]()
+* [Pump Installation & Operation](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#pump-installation--operation)
 * [Pump Interface and Settings]()
 * [Pump Troubleshooting]()
 
