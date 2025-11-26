@@ -95,6 +95,9 @@ The pump is now primed.
 Connect cables and power as instructed and the pump will be ready to prime & dose.\
 ProMinent Gamma XL pumps are diaphragm pumps and typically make loud noises and clicks in normal operation as the actuating solenoid moves. They can also be dry-run for long periods without damage. 
 
+#### Calibration
+ProMinent pumps do not require calibration for fluids with viscosity similar to water.
+
 #### Stop button
 The stop button on the pump overrides the control signal input. If the stop button has been pressed, a stop and a hand icon are shown in the top left of the display.\
 Press the stop button again to remove this override.
