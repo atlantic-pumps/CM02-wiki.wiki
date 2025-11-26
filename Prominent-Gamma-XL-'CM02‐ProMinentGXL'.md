@@ -12,7 +12,7 @@ This CM02 card will control a Prominent Gamma XL dosing pump. The dose rate of t
 
 * [CM02 Wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#cm02-wiring-instructions)
 * [Pump Installation & Operation](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#pump-installation--operation)
-* [Pump Interface and Settings]()
+* [Pump Interface and Settings](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#pump-interface--settings)
 * [Pump Troubleshooting]()
 
 
