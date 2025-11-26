@@ -11,7 +11,7 @@
 
 ***
 ## Summary
-This will control a Prominent Gamma XL dosing pump. The dose rate of the pump is controlled via this card and errors are outputted from the pump to the CM02 for: diaphragm rupture, no fluid in diaphragm (air lock or no chemical to dose) and a general error.
+This CM02 card will control a Prominent Gamma XL dosing pump. The dose rate of the pump is controlled by the card and transmitted as an analogue 4-20mA signal.
 
 |||
 | :---: | --- |
@@ -19,7 +19,7 @@ This will control a Prominent Gamma XL dosing pump. The dose rate of the pump is
 |C2.|[Pump wiring and settings]()|
 |C3.|[Pump installation & operation]()|
 
-## Wiring & setup instructions
+## CM02 Wiring instructions
 > [!WARNING]
 > Disconnect power from the CM02 before inserting cards.
 
@@ -44,33 +44,26 @@ This will control a Prominent Gamma XL dosing pump. The dose rate of the pump is
 The card will be automatically detected. To confirm this, the EnviroHub installer app will display `dose 0.0l/hr` on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 ## Pump wiring & Settings
-
-> [!NOTE]
-> This page is in development.
+### Pump interface
 
 <img src="https://github.com/user-attachments/assets/a8507fec-74ac-45a4-8f4c-756a371dccbb" width=20%>
 
-|Label | Function|
-| :---: | --- |
-| A | Header |
-| B | Primary display |
-| C | Secondary display |
-| 1 | Press to select. Rotate to scroll menus / change values |
-| 2 | Previous page |
-| 3 | Menu |
-| 4 | Start/Stop (Stop overrides control signal inputs) |
-| 5 | Priming button |
-
-### Main display
-| Display region | Info displayed | Controls |
+|Label | Function | Notes |
 | :---: | --- | --- |
-| A | Pump state – running, paused or stopped. Mode. Discharge back pressure | Play icon: pump running. Stop and Pause icons: dose rate input signal is zero. Stop and Hand icons: stop button (`4`) has been pressed | 
-| B | Pump dose rate. Time | Scroll `1` to switch between displays |
-| C | Pump data such as total cycles, total pumped volume, etc | Long press `1` then scroll to select values to be displayed |
+| A | Pump status: Running, Paused or Stopped; Mode; Discharge pressure | Play icon: pump running. Stop _and_ Pause icons: dose rate input signal is zero. Stop _and_ Hand icons: stop button (`4`) has been pressed
+| B | Primary display: Pump dose rate; Time | Scroll `1` to switch between displays |
+| C | Secondary display: Additional data such as total cycles, total pumped volume, etc | Long press `1` then scroll to select values to be displayed |
+| 1 | Select / Edit | Press to select. Rotate to scroll menus / change values |
+| 2 | Previous page | |
+| 3 | Menu | Open Settings menu |
+| 4 | Start/Stop | Stop overrides control input signal |
+| 5 | Priming button | Press & hold to prime pump |
 
 ### Default settings
-All pumps dispatched by Atlantic Pumps should be configured to have identical settings.
-Do not change settings except for those listed here.
+> [!WARNING]
+> Avoid changing pump settings where possible to prevent unexpected dosing behaviour and to aid troubleshooting.
+
+To configure a pump to be ready to connect to a CM02:
 
 1. Run a factory reset
 2. Apply the settings listed below
