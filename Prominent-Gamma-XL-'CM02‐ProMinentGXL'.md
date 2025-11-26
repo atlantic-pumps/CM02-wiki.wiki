@@ -65,7 +65,7 @@ The card will be automatically detected. To confirm this, the EnviroHub installe
 
 All pumps should be configured as below to be compatible with a CM02:
 
-1. Run a factory reset
+1. Run a [factory reset](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#factory-reset)
 2. Apply the settings listed below
 
 ||||||
