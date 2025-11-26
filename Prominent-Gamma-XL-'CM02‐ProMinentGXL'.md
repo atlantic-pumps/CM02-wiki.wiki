@@ -45,8 +45,9 @@ The card will be automatically detected. To confirm this, the EnviroHub installe
 
 ## Pump interface & Settings
 ### Pump interface
-
-<img src="https://github.com/user-attachments/assets/a8507fec-74ac-45a4-8f4c-756a371dccbb" width=20%>
+<p align="center">
+<img src="https://github.com/user-attachments/assets/a8507fec-74ac-45a4-8f4c-756a371dccbb" width=30%>
+</p>
 
 |Label | Function | Notes |
 | :---: | --- | --- |
@@ -97,19 +98,23 @@ Some settings are unaffected by a factory reset. These include:
 | Calibration factor | Not reset |
 | Config I/Os | Not reset |
 
-To reset to factory default:
+To run a factory reset:
 1. Press `3` to open the menu.
 2. Select Service then select Factory Setting.
 3. Enter the password. This is the last 4 digits of the serial number. This is found on a sticker on the side of the pump.
 Set each digit then use `5` to progress to the next digit. Press `1` to enter the password. 
+<p align="center">
 <img src="https://github.com/user-attachments/assets/f4ed59b1-5577-454d-aeae-ab2b7f81229f" width=30%>
+</p>
 
 4. Press `1` to confirm factory reset.
 
 
 ## Pump installation & Operation
 ### Cables
-<img width="396" height="277" alt="image" src="https://github.com/user-attachments/assets/b3177b4b-2a4c-41a7-903a-02c63c20ad36" />
+<p align="center">
+<img src="https://github.com/user-attachments/assets/b3177b4b-2a4c-41a7-903a-02c63c20ad36" width=30%>
+</p>
 
 1. Connect the power cable and the universal control cable.
 2. If required, connect the config I/O cable too.
@@ -118,11 +123,15 @@ Only one port is compatible with each cable but take care to not damage the fitt
 
 ### Hoses
 Connect two 12x9mm PTFE hoses to each pump: suction and discharge. A 6x4mm PTFE hose will need to be temporarily connected to the bleed port for priming.
-<img width="501" height="271" alt="image" src="https://github.com/user-attachments/assets/112bd3a7-cd4d-4902-8490-4de7747775b3" />
+<p align="center">
+<img src="https://github.com/user-attachments/assets/112bd3a7-cd4d-4902-8490-4de7747775b3" width=30%>
+</p>
+
 1. Cut the hose end perpendicular and slide the fittings onto the hose in the order shown.
 2. Push the hosetail fully into the hose.
 3. Insert a gasket / O-ring and screw the hose fitting onto the pump. Check the gasket is seated properly.
-Note: Hand tighten only. Do not use tools to tighten hose fittings.
+> [!WARNING]
+> Hand tighten only. Do not use tools to tighten hose fittings.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/fb6535ec-dee9-433f-ba90-a18bdfe476e0" width=30%>
