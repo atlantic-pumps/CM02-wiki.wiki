@@ -176,7 +176,7 @@ Set each digit then use `5` to progress to the next digit. Press `1` to enter th
 * Has the stop button on the pump been pressed? This is indicated by a hand symbol in the top left of the display.
 The stop button overrides all control inputs. Press the stop button again to remove the override.
 * Reprime the pumps if air bubbles are present in the hoses immediately above / below the pump head.
-* If pump settings have been changed, a factory reset may be required. Contact Atlantic Pumps for more assistance.
+* If pump settings have been changed, a [factory reset](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#factory-reset) may be required.
 * Disconnect the left orange cable from the pump (the config I/O cable). This cable sends error outputs to the CM02 so if the pump now runs, the Config I/O errors may be set incorrectly. Set them all to unused.
 
  
