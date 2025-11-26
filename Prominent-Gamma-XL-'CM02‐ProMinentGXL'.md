@@ -43,7 +43,7 @@ This CM02 card will control a Prominent Gamma XL dosing pump. The dose rate of t
 5. Switch on the CM02.\
 The card will be automatically detected. To confirm this, the EnviroHub installer app will display `dose 0.0l/hr` on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
-## Pump wiring & Settings
+## Pump interface & Settings
 ### Pump interface
 
 <img src="https://github.com/user-attachments/assets/a8507fec-74ac-45a4-8f4c-756a371dccbb" width=20%>
@@ -59,11 +59,11 @@ The card will be automatically detected. To confirm this, the EnviroHub installe
 | 4 | Start/Stop | Stop overrides control input signal |
 | 5 | Priming button | Press & hold to prime pump |
 
-### Default settings
+### Standard settings
 > [!WARNING]
 > Avoid changing pump settings where possible to prevent unexpected dosing behaviour and to aid troubleshooting.
 
-To configure a pump to be ready to connect to a CM02:
+All pumps should be configured as below to be compatible with a CM02:
 
 1. Run a factory reset
 2. Apply the settings listed below
