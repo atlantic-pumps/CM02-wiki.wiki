@@ -145,7 +145,13 @@ The following sections are optional.
    - Select `Add another lamp state` and input the condition and colour that the lamp should show when that condition is met.
 
 ### To remove a parameter
+#### For a parameter with recorded data
+If a parameter has any recorded data associated with it, it should not be deleted. If deleted, the parameter will re-create itself a few minutes later. Instead, untick "show graph" in the parameter settings instead to hide the parameter from the user's portal display.
+This will also disable alerts.
+
+#### For a parameter with no recorded data
+If a parameter has no data recorded, it can be deleted.
 1. After logging in to the admin portal, select `Parameters` on the left.  This will show a list of existing parameters.
 2. Use the search bar at the top of the page to find the parameter to be deleted.
 3. Select the parameter name and then select `Delete` in the lower right.
-</details>
+This specific parameter will be deleted.
