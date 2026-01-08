@@ -147,7 +147,6 @@ The following sections are optional.
 ### To remove a parameter
 #### For a parameter with recorded data
 If a parameter has any recorded data associated with it, it should not be deleted. If deleted, the parameter will re-create itself a few minutes later. Instead, untick "show graph" in the parameter settings instead to hide the parameter from the user's portal display.
-This will also disable alerts.
 
 #### For a parameter with no recorded data
 If a parameter has no data recorded, it can be deleted.
