@@ -51,4 +51,5 @@ To display the measured value on the Senteos portal as depth of fluid instead of
 | :---:| :---: | :---:|
 | Fluid depth = (Distance between sensor face and base of container) - (Measured distance) | Distance between sensor face and base of container | -1 |
 
+#### For an IBC
 For a standard 1m<sup>3</sup> plastic IBC, the distance from the base of the tank to the top is 960mm. Add the distance between the sensor face and the top of the tank to get the total offset value. 
