@@ -103,7 +103,7 @@ Refer to the [turbidity troubleshooting](https://github.com/atlantic-pumps/CM02-
 * Does the HMI screen / EnviroHub Installer app show a non-zero dose rate is expected? Dose rate signal to pump must be non-zero.
 * Has the stop button on the pump been pressed? This is indicated by a hand symbol in the top left of the display.
 The stop button overrides all control inputs. Press the stop button again to remove the override.
-* Is the pump primed? The pump head must be full of fluid. [Reprime the pump]() if air bubbles are present in the hoses immediately above / below the pump head. (Air bubbles in the hose further from the pump can remain without affecting dosing.)
+* Is the pump primed? The pump head must be full of fluid. [Reprime the pump](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#pump-priming) if air bubbles are present in the hoses immediately above / below the pump head. (Air bubbles in the hose further from the pump can remain without affecting dosing.)
 * Have pump settings been changed? They may need to be reset to a [standard configuration](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#standard-configuration).
 * Are the error outputs set incorrectly? This may stop the pump unexpectedly. Disconnect the left, orange cable from the pump (the config I/O cable). This cable sends error outputs to the CM02 so if the pump now runs, the Config I/O errors may be set incorrectly. Edit the pump settings to set them all to unused.
 
