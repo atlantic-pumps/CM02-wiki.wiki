@@ -74,7 +74,9 @@ The Phathom S40-SWW turbidity sensor can be recalibrated by your EnviroHub provi
 
 ### C10. Depth / Distance troubleshooting
 * Is the sensor wired to the CM02 correctly? Check the [wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Distance-%E2%80%90-Vega-Vegapuls-C21-radar-level-sensor:-'CM02%E2%80%90VegapulsC21')
-* Is the sensor free from obstructions? The sensor face must not be submerged. 
+* When did the reading change? The CM02 updates the reading once per minute.
+* Is the sensor free from obstructions? The sensor face must not be submerged in water and the detection region of the sensor must be clear of surfaces that may reflect ultrasound and cause interference. The plastic of an IBC will not cause interference as long as the sensor is located towards the centre away from the edges of the container.
+* Is the sensor scaling correct? When the sensor was unboxed, was the scaling checked? Follow the [instructions here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Distance-%E2%80%90-Vega-Vegapuls-C21-radar-level-sensor:-'CM02%E2%80%90VegapulsC21'#calibration) if not.
 * For depth measurement, is the Senteos portal setup correctly? A basic distance measurement is converted to a depth measurement with an offset and a multiplier. This value is set by the Senteos portal admin of your company or of your CM02 provider. Refer to the instructions on [parameter setup](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-%E2%80%90-Setup-&-remove-entities#setup--remove-parameters).
 
 
