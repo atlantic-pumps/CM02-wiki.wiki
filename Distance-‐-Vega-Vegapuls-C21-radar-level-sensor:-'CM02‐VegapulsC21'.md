@@ -20,9 +20,6 @@ This will connect a Vega Vegapuls C21 radar level sensor to the CM02 and give th
 > [!WARNING]
 > Disconnect power from the CM02 before inserting cards.
 
-> [!NOTE]
-> Sensor settings should not be changed from factory defaults.
-
 1. If mounting the sensor on IBC, position the sensor as shown with the logo in the matching orientation. This is to prevent interference from the framework.
 
 <p align="center">
