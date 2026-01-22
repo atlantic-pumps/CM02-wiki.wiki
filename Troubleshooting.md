@@ -101,14 +101,14 @@ The stop button overrides all control inputs. [Press the stop button](https://gi
 * Are the error outputs set incorrectly? This may stop the pump unexpectedly. Disconnect the left, orange cable from the pump (the config I/O cable). This cable sends error outputs to the CM02 so if the pump now runs, the Config I/O errors may be set incorrectly. Reset the pump to a [standard configuration](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#standard-configuration).
 
 ### C14. Total suspended solids (TSS) troubleshooting
-* Is the sensor wired to the CM02 correctly? Check the [wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Conductivity:-ECS20-'CM02%E2%80%90Conductivity')
+* Is the sensor wired to the CM02 correctly? Check the [wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW:-'CM02%E2%80%90Phathom')
 * Has the water sample been analysed in a lab? TSS is measured via turbidity. A lab analysis is required to determine the multiplier that maps NTU measured onto milligrams per litre.
 * Is the multiplier set correctly on the Senteos portal? This value is set by the Senteos portal admin of your company or of your CM02 provider. Refer to the instructions on [parameter setup](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-%E2%80%90-Setup-&-remove-entities#setup--remove-parameters).\
 Refer to the [turbidity troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c8-turbidity-not-measuring-correctly) for further advice.
 
 ### C15. Turbidity troubleshooting
 * Is the water dirty? If the sensor is measuring high turbidity, check the water clarity to confirm this is an incorrect reading before troubleshooting.
-* Is the sensor wired to the CM02 correctly? Check the [wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW:-'CM02%E2%80%90Phathom')
+* Is the sensor wired to the CM02 correctly? Check the [wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Aqualabo-Sensor:-'CM02%E2%80%90Turbidity')
 * Is the sensor dirty? Remove the sensor from the installation and clean the sensor window.
 * Is the sensor installed correctly? The sensor tip must be fully submerged and if installed in a pipe, the tip should protrude into the pipe cross-section to prevent air bubbles collecting.
 * Is the sensor faulty? Remove the sensor from the installation, clean the sensor window and submerge in clean water. The sensor reading should drop to below 100 NTU.
