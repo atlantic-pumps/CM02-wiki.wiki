@@ -173,7 +173,8 @@ Set each digit then use `5` to progress to the next digit. Press `1` to enter th
 
 4. Press `1` to confirm factory reset.
 
-## Pump Troubleshooting
+## [Pump Troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting)
+
 * Confirm the emergency stop is reset and the dosing selector switch is turned on.
 * Confirm the HMI screen / EnviroHub Installer app shows a non-zero dose rate is expected.
 * Has the stop button on the pump been pressed? This is indicated by a hand symbol in the top left of the display.
