@@ -6,6 +6,7 @@
 | **Component image** | <img src="https://github.com/user-attachments/assets/3256b76f-9658-4cf8-9663-d84df8c293a9" width=30%>
 | **CM02 card required** | `CM02-Turbidity`|
 | **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/1f3752a9-4aba-4f87-82e0-75be652d05e0" width=45%> |
+| **Max Pressure** | 5 bar |
 
 ***
 ## Summary
