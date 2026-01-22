@@ -61,7 +61,7 @@ To use the app, the sensor must be disconnected from the CM02 and connected to a
 | Other | Unconnected |
 
 2. Install and open the VEGA Tools app. Check Bluetooth on your device is turned on.
-3. Select `Setup`. (A login is not required.)
+3. Select `Setup & Diagnosis`. (A login is not required.)
 4. Available sensors will display. Select the sensor to connect.
 5. Enter the bluetooth password. This is a 6 digit code printed on the sensor.
 6. Once connected, select `Setup` then `Adjustment`.
