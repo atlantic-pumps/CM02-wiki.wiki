@@ -70,7 +70,7 @@ To use the app, the sensor must be disconnected from the CM02 and connected to a
 
 The sensor is ready to use and this setting will need to be set again.
 <p align="center">
-<img src="https://github.com/user-attachments/assets/cc40cb6d-4c37-41fa-bee2-1be7c4660dd6" width=30%>
+<img src="https://github.com/user-attachments/assets/9d6296f3-8d71-45a7-aad7-e9cd76fc3a11" width=30%>
 </p>
 
 ### Senteos
