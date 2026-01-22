@@ -45,7 +45,33 @@ This will connect a Vega Vegapuls C21 radar level sensor to the CM02 and give th
 The card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 ### Calibration
-No calibration is required. Sensor settings must not be changed or outputs may not be compatible with CM02.
+No calibration is required.
+
+When first unboxed, the sensor scaling should be checked. This is not required for any subsequent use once set.
+To check / change the scaling, requires bluetooth connection to the sensor using the [VEGA Tools app](https://play.google.com/store/apps/details?id=com.vega.seriennrsuche&hl=en_GB) (not the EnviroHub Installer app).
+
+To use the app, the sensor must be disconnected from the CM02 and connected to a 24V DC supply instead. This is because the CM02 only supplies power to the sensor once per minute to take a reading, then disconnects power, which will disrupt the bluetooth connection to the sensor.
+
+1. Connect the sensor to the 24V DC supply as below:
+
+| Wire colour | `24V DC` Terminals |
+| :---: | :---:|
+| Brown | + |
+| Blue | - |
+| Other | Unconnected |
+
+2. Install and open the VEGA Tools app. Check Bluetooth on your device is turned on.
+3. Select `Setup`. (A login is not required.)
+4. Available sensors will display. Select the sensor to connect.
+5. Enter the bluetooth password. This is a 6 digit code printed on the sensor.
+6. Once connected, select `Setup` then `Adjustment`.
+7. Confirm / Change the maximum value is `15.0 metres`.
+8. Close the app to disconnect.
+
+The sensor is ready to use and this setting will need to be set again.
+<p align="center">
+<img src="https://github.com/user-attachments/assets/cc40cb6d-4c37-41fa-bee2-1be7c4660dd6" width=30%>
+</p>
 
 ### Senteos
 The sensor measures the distance between the surface and the top surface of the fluid. This can be easily converted to show the depth of the fluid instead on Senteos. Apply a scaling factor and offset in the setup page for this specific parameter on the Senteos portal.
