@@ -41,13 +41,15 @@ This will connect a Vega Vegapuls C21 radar level sensor to the CM02 and give th
 6. Switch on the CM02.\
 The card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
+The sensor output will update once per minute.
+
 ### Calibration
 No calibration is required.
 
 When first unboxed, the sensor scaling should be checked. This is not required for any subsequent use once set.
-To check / change the scaling, requires bluetooth connection to the sensor using the [VEGA Tools app](https://play.google.com/store/apps/details?id=com.vega.seriennrsuche&hl=en_GB) (not the EnviroHub Installer app).
+Checking the scaling will require bluetooth connection to the sensor using the [VEGA Tools app](https://play.google.com/store/apps/details?id=com.vega.seriennrsuche&hl=en_GB) (not the EnviroHub Installer app).
 
-To use the app, the sensor must be disconnected from the CM02 and connected to a 24V DC supply instead. This is because the CM02 only supplies power to the sensor once per minute to take a reading, then disconnects power, which will disrupt the bluetooth connection to the sensor.
+**To use the VEGA app, the sensor must be disconnected from the CM02 and connected to a 24V DC supply instead.** The CM02 only supplies power to the sensor once per minute to take a reading, then disconnects power, which would disrupt the bluetooth connection to the sensor.
 
 1. Connect the sensor to the 24V DC supply as below:
 
@@ -67,7 +69,7 @@ To use the app, the sensor must be disconnected from the CM02 and connected to a
 
 The sensor is ready to use and this setting will need to be set again.
 <p align="center">
-<img src="https://github.com/user-attachments/assets/9d6296f3-8d71-45a7-aad7-e9cd76fc3a11" width=30%>
+<img src="https://github.com/user-attachments/assets/9d6296f3-8d71-45a7-aad7-e9cd76fc3a11" width=20%>
 </p>
 
 ### Senteos
