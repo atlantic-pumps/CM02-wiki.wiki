@@ -63,29 +63,35 @@ The Phathom S40-SWW turbidity sensor can be recalibrated by your EnviroHub provi
 * Is the CM02 card faulty? Incorrect readings may be caused by a CM02 card fault. Replace the CM02 card.
 
 ### C8. Conductivity troubleshooting
+* Is the sensor wired to the CM02 correctly? Check the [wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Conductivity:-ECS20-'CM02%E2%80%90Conductivity')
 * Is the sensor aperture blocked? The hole in the end of the probe must be clear of obstructions for conductivity measurements.
 * Is the sensor inserted far enough into the pipe? The circular aperture must be clear of the pipe wall. This will also reduce the frequency of aperture blockages.
 * Is the sensor aperture aligned with the flow? The sensor should be rotated so that the aperture is aligned for flow to pass through it along the pipe.
 
 ### C9. Dissolved oxygen / Redox troubleshooting
+* Is the sensor wired to the CM02 correctly? Check the [wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dissolved-Oxygen-%E2%80%90-In%E2%80%90Situ-RDOBlue-probe:-'CM02%E2%80%90RDOBlue')
 * Is the probe tip installed correctly? The sensor should be fully submerged and the tip should protrude into the pipe cross-section to prevent air bubbles collecting.
 
 ### C10. Depth / Distance troubleshooting
+* Is the sensor wired to the CM02 correctly? Check the [wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Distance-%E2%80%90-Vega-Vegapuls-C21-radar-level-sensor:-'CM02%E2%80%90VegapulsC21')
 * Is the sensor free from obstructions?
 * For depth measurement, is the Senteos portal setup correctly? A basic distance measurement is converted to a depth measurement with an offset and a multiplier. This value is set by the Senteos portal admin of your company or of your CM02 provider. Refer to the instructions on [parameter setup](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-%E2%80%90-Setup-&-remove-entities#setup--remove-parameters).
 
 ### C11. Flow troubleshooting
+* Is the sensor wired to the CM02 correctly? Check the [wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP')
 * Is the pulse per volume on the flowmeter set correctly? This must match the expected pulse per volume on the CM02. The default value on the CM02 is 100 litres (0.1 m<sup>3</sup>) per pulse.
 * Is the flowmeter full of water? The flowmeter will read incorrectly in a partially filled pipeline. `Empty pipe mode` should be switched on in the flowmeter settings. The flowmeter should be installed in a location where continual, full submersion is guaranteed.
 * Is the flowmeter installed correctly? Typically flowmeters require straight pipe length upstream equal to five pipe diameters and downstream of <sup>3</sup> pipe diameters. Siemens MAG flowmeters may operate correctly with less.
 
 ### C12. pH troubleshooting
 * Is there a reason for the pH to be high / low? The reading may be correct. Check if there is a reason for the pH to be this value such as recent water pollution.
+* Is the sensor wired to the CM02 correctly? Check the [wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410:-'CM02%E2%80%90PH1')
 * Is the sensor installed correctly? The sensor tip must be fully submerged and if installed in a pipe, the tip should protrude into the pipe cross-section to prevent air bubbles collecting. The optimum installation angle is 5 degrees from horizontal to prolong the life of the sensor but it will function at any angle steeper than this.
 * Has the sensor dried out? This will likely be indicated by a pH reading that does not change. The sensor tip of a pH probe must be kept wet because a sensor will stop functioning if it dries out. A dry sensor might be revived by soaking the pH sensor in clean water for 1 hour. If not, the sensor must be replaced.
 * Is the probe calibrated? Refer to the [pH sensor calibration instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410:-'CM02%E2%80%90PH1'#ph-calibration).
 
 ### C13. ProMinent Pump troubleshooting
+* Is the sensor wired to the CM02 correctly? Check the [wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL')
 * Is the control panel emergency stop reset and the dosing selector switch is turned on?
 * Does the HMI screen / EnviroHub Installer app show a non-zero dose rate is expected? Dose rate signal to pump must be non-zero.
 * Has the stop button on the pump been pressed? This is indicated by a hand symbol in the top left of the display.
@@ -95,28 +101,18 @@ The stop button overrides all control inputs. [Press the stop button](https://gi
 * Are the error outputs set incorrectly? This may stop the pump unexpectedly. Disconnect the left, orange cable from the pump (the config I/O cable). This cable sends error outputs to the CM02 so if the pump now runs, the Config I/O errors may be set incorrectly. Reset the pump to a [standard configuration](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#standard-configuration).
 
 ### C14. Total suspended solids (TSS) troubleshooting
+* Is the sensor wired to the CM02 correctly? Check the [wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Conductivity:-ECS20-'CM02%E2%80%90Conductivity')
 * Has the water sample been analysed in a lab? TSS is measured via turbidity. A lab analysis is required to determine the multiplier that maps NTU measured onto milligrams per litre.
 * Is the multiplier set correctly on the Senteos portal? This value is set by the Senteos portal admin of your company or of your CM02 provider. Refer to the instructions on [parameter setup](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-%E2%80%90-Setup-&-remove-entities#setup--remove-parameters).\
 Refer to the [turbidity troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c8-turbidity-not-measuring-correctly) for further advice.
 
 ### C15. Turbidity troubleshooting
 * Is the water dirty? If the sensor is measuring high turbidity, check the water clarity to confirm this is an incorrect reading before troubleshooting.
+* Is the sensor wired to the CM02 correctly? Check the [wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW:-'CM02%E2%80%90Phathom')
 * Is the sensor dirty? Remove the sensor from the installation and clean the sensor window.
 * Is the sensor installed correctly? The sensor tip must be fully submerged and if installed in a pipe, the tip should protrude into the pipe cross-section to prevent air bubbles collecting.
 * Is the sensor faulty? Remove the sensor from the installation, clean the sensor window and submerge in clean water. The sensor reading should drop to below 100 NTU.
 * Is the CM02 card faulty? Install a replacement card. 
-
-
-
-
-
-
-
-
-
-
-
-
 
 ***
 
