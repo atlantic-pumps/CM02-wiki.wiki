@@ -81,5 +81,5 @@ The sensor measures the distance between the surface and the top surface of the 
 | Distance between sensor face and base of container | -1 |
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/aa252273-7bc6-42e3-937d-342f15bdd7da" width=30%>
+<img src="https://github.com/user-attachments/assets/aa252273-7bc6-42e3-937d-342f15bdd7da" width=40%>
 </p>
