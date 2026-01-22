@@ -15,14 +15,14 @@ A list of common queries is provided below. If you are unable to find your issue
 |C5.|[USB cannot connect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c5-usb-cannot-connect-for-firmware-update)|
 |C6.|[Core board screen doesn't work](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c6-core-board-screen-doesnt-work)|
 |C7.|[Sensor is not calibrated](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c7-sensor-is-not-calibrated)|
-|C8.|[Conductivity](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c14-conductivity-not-measuring-correctly)|
-|C9.|[Dissolved oxygen / Redox](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c12-dissolved-oxygen-or-redox-not-measuring-correctly)|
-|C10.|[Depth / Distance](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c13-depth--distance-not-measuring-correctly)|
-|C11.|[Flow](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c9-flow-not-measuring-correctly)|
-|C12.|[pH](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c10-ph-not-measuring-correctly)|
-|C13.|[ProMinent Pump]()
-|C14.|[Total suspended solids (TSS)](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c11-total-suspended-solids-tss-not-measuring-correctly)|
-|C15.|[Turbidity](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c8-turbidity-not-measuring-correctly)|
+|C8.|[Conductivity](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c8-conductivity-troubleshooting)|
+|C9.|[Dissolved oxygen / Redox](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c9-dissolved-oxygen--redox-troubleshooting)|
+|C10.|[Depth / Distance](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c10-depth--distance-troubleshooting)|
+|C11.|[Flow](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c11-flow-troubleshooting)|
+|C12.|[pH](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c12-ph-troubleshooting)|
+|C13.|[ProMinent Pump](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c13-prominent-pump-troubleshooting)|
+|C14.|[Total suspended solids (TSS)](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c14-total-suspended-solids-tss-troubleshooting)|
+|C15.|[Turbidity](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c15-turbidity-troubleshooting)|
 
 
 
