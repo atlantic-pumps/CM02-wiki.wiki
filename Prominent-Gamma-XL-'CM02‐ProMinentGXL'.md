@@ -14,7 +14,7 @@ A 0730 pump can deliver 30 litre/hour at 7 bar.
 * [CM02 Wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#cm02-wiring-instructions)
 * [Pump Installation & Operation](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#pump-installation--operation)
 * [Pump Interface and Settings](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#pump-interface--settings)
-* [Pump Troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#pump-troubleshooting)
+* [Pump Troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c13-prominent-pump-troubleshooting)
 
 
 ## CM02 Wiring instructions
@@ -172,15 +172,3 @@ Set each digit then use `5` to progress to the next digit. Press `1` to enter th
 </p>
 
 4. Press `1` to confirm factory reset.
-
-## [Pump Troubleshooting](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting)
-
-* Confirm the emergency stop is reset and the dosing selector switch is turned on.
-* Confirm the HMI screen / EnviroHub Installer app shows a non-zero dose rate is expected.
-* Has the stop button on the pump been pressed? This is indicated by a hand symbol in the top left of the display.
-The stop button overrides all control inputs. Press the stop button again to remove the override.
-* Reprime the pumps if air bubbles are present in the hoses immediately above / below the pump head.
-* If pump settings have been changed, they may need to be reset to a [standard configuration](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#standard-configuration).
-* Disconnect the left orange cable from the pump (the config I/O cable). This cable sends error outputs to the CM02 so if the pump now runs, the Config I/O errors may be set incorrectly. Set them all to unused.
-
- 
