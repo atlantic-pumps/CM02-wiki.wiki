@@ -15,8 +15,8 @@ A list of common queries is provided below. If you are unable to find your issue
 |C3.|[Poor / no network connection](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c3-poor--no-network-connection)|
 |C4.|[App cannot connect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c4-app-cannot-connect)|
 |C5.|[USB cannot connect](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c5-usb-cannot-connect-for-firmware-update)|
-|C6.|[Core board screen doesn't work](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c6-core-board-screen-doesnt-work)|
-|C7.|[Sensor is not calibrated](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c7-sensor-is-not-calibrated)|
+|C6.|[Core board screen](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c6-core-board-screen-doesnt-work)|
+|C7.|[Sensor calibration](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c7-sensor-is-not-calibrated)|
 |C8.|[Conductivity](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c8-conductivity-troubleshooting)|
 |C9.|[Dissolved oxygen / Redox](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c9-dissolved-oxygen--redox-troubleshooting)|
 |C10.|[Depth / Distance](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting/#c10-depth--distance-troubleshooting)|
@@ -60,7 +60,8 @@ On newer versions, the antennas may be glued to the top internal face of the enc
 * Is the lid sensor obstructed? The core board includes a lid sensor that will switch off the screen when the enclosure lid is closed to save power. This is located between card slots 11 & 12. Check that no wires are obstructing this sensor and causing the screen to remain switched off when the lid is removed.
 
 ### C7. Sensor is not calibrated
-* Can the sensor be calibrated? pH probes are the only sensor types that should be calibrated by the user. They will require periodic recalibration - refer to the instructions on [pH sensor calibration](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410:-'CM02%E2%80%90PH1'#ph-calibration).\
+* Can the sensor be calibrated? pH probes will require periodic recalibration - refer to the instructions on [pH sensor calibration](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410:-'CM02%E2%80%90PH1'#ph-calibration).\
+The VEGA Puls C21 sensor for distance measurement require [setup when unboxed](https://github.com/atlantic-pumps/CM02-wiki/wiki/Distance-%E2%80%90-Vega-Vegapuls-C21-radar-level-sensor:-'CM02%E2%80%90VegapulsC21'#calibration) but not calibration after this. 
 The Phathom S40-SWW turbidity sensor can be recalibrated by your EnviroHub provider. No other sensor type can be recalibrated by the user during their product life.
 * Is the CM02 card faulty? Incorrect readings may be caused by a CM02 card fault. Replace the CM02 card.
 
