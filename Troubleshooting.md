@@ -6,6 +6,8 @@ A list of common queries is provided below. If you are unable to find your issue
 ***
 
 # CM02 & Hardware Troubleshooting
+> Updating firmware to the latest version on the core board and individual cards is recommended for troubleshooting.
+
 |||
 | :---: | --- |
 |C1.|[CM02 will not switch on](https://github.com/atlantic-pumps/CM02-wiki/wiki/Troubleshooting#c1-cm02-will-not-switch-on)|
