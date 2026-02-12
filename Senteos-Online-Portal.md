@@ -1,5 +1,5 @@
 > [!TIP]
-> For admin information please click [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Online-Portal-%E2%80%90-Admin)
+> For Administrator guidance please click [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Online-Portal-%E2%80%90-Admin)
 ## Overview
 ![Senteos_device_1_med](https://github.com/user-attachments/assets/1eeaf94a-e446-4566-9547-ffa8adab97d6)
 
