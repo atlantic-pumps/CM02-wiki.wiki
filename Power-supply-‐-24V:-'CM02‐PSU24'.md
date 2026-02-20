@@ -1,4 +1,8 @@
 ***
+> [!WARNING]
+> **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
+
+
 |||
 | ---: | --- |
 | **Component name** | 24V Power Supply |
@@ -22,9 +26,6 @@ Reverse voltage rectification is included. Overcurrent protection is also includ
 > A power supply card is required for the CM02 to function.
 
 ## Wiring & setup instructions
-> [!WARNING]
-> Disconnect power from the CM02 before inserting cards.
-
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
 2. Connect the wires from the turbidity sensor into the terminals on the `CM02-PSU24` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
