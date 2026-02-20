@@ -1,4 +1,8 @@
 ***
+> [!WARNING]
+> **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
+
+
 |||
 | ---: | --- |
 | **Component name** | Actuated valve 24VDC |
@@ -17,9 +21,6 @@ This will connect a wide range of 24VDC actuated valves to be controlled by the 
 * A separate 24VDC supply is required direct to this card.
 
 ## Wiring & setup instructions
-> [!WARNING]
-> Disconnect power from the CM02 before inserting cards.
-
 1. Feed the cable from the valve through the appropriate gland in the CM02 enclosure.
 2. Connect the wires from the valve into the terminals on the `CM02-Valve24DC` card. Use a small flathead screwdriver to depress the orange tab on each terminal as the wires are inserted.
 
