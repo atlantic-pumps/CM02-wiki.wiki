@@ -1,4 +1,7 @@
 ***
+> [!WARNING]
+> **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
+
 |||
 | ---: | --- |
 | **Component name** | Siemens MAG 8000 |
@@ -16,11 +19,8 @@ This will connect a Siemens MAG 8000 flowmeter to the CM02. It counts pulses fro
 > The manual for the MAG 8000 can be found [here](https://cache.industry.siemens.com/dl/files/781/109769781/att_993156/v1/A5E03071515-AFen_MAG_8000_OI_en-US.pdf). Refer to page 35 for wiring instructions.
 
 ## Wiring & setup instructions
-> [!WARNING] 
-> Disconnect power from the CM02 before inserting cards.
-
 1. Feed the signal cable from flow meter through the appropriate gland in the CM02 enclosure.
-3. Connect the wires from the flow meter sensor into the terminals on the `FlowP` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+2. Connect the wires from the flow meter sensor into the terminals on the `FlowP` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
 | Flow meter terminal | CM02 FlowP-B terminal|
 | :---: | :---: |
@@ -30,9 +30,9 @@ This will connect a Siemens MAG 8000 flowmeter to the CM02. It counts pulses fro
 
 > A designated earth terminal will provided on the `FlowP` card in a future update.
 
-5. Insert the card into a card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
-6. Terminate all other wires that are unused to ensure they cannot cause shorting.
-7. Switch on the CM02.\
+3. Insert the card into a card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
+4. Terminate all other wires that are unused to ensure they cannot cause shorting.
+5. Switch on the CM02.\
 The CM02 will automatically detect the flow card is inserted. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
 
 
