@@ -1,4 +1,8 @@
 ***
+> [!WARNING]
+> **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
+
+
 |||
 | ---: | --- |
 | **Component name** | Phathom S40-SWW quadbeam turbidity sensor |
@@ -16,9 +20,6 @@ Total suspended solids is also measured via turbidity. Lab analysis of a sample 
 > This sensor is dimensionally incompatible with the Envirohub Monitoring Unit (MU) range. Please use the [Aqualabo Turbidity sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Aqualabo-Sensor) for this application.
 
 ## Wiring & setup instructions
-> [!WARNING]
-> Disconnect power from the CM02 before inserting cards.
-
 1. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure.
 2. Connect the wires from the turbidity sensor into the terminals on the `CM02-Phathom` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
