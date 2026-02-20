@@ -1,6 +1,6 @@
 ***
 > [!WARNING]
-> Power MUST be disconnected for 10+ seconds from the CM02 before inserting/removing cards.
+> **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
 
 |||
 | ---: | --- |
