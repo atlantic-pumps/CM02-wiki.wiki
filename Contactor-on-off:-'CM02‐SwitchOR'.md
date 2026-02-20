@@ -1,4 +1,7 @@
 ***
+> [!WARNING]
+> **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
+
 |||
 | ---: | --- |
 | **Component name** | Generic actuator e.g. agitator, pump|
@@ -20,9 +23,6 @@ The maximum switched output is 2.0A 250V AC / 30V DC. The input can accept volta
 * Both input terminals feature clamp diodes to limit damage when incorrectly connected.
 
 ## Wiring & setup instructions
-> [!WARNING]
-> Disconnect power from the CM02 before inserting cards.
-
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
 2. Connect the wires from the actuator into the terminals on the card `CM02-SwitchOR`. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
