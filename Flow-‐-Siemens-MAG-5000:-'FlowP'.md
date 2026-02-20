@@ -1,4 +1,8 @@
 ***
+> [!WARNING]
+> **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
+
+
 |||
 | ---: | --- |
 | **Component name** | Siemens MAG 5000 (24V & 230V)|
@@ -16,9 +20,6 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 > The manual for the MAG 5000 can be found [here](https://cache.industry.siemens.com/dl/files/683/109810683/att_1103281/v1/A5E02338368en_MAG_5000-6000_OI_en-US.pdf). Refer to page 38 for wiring instructions.
 
 ## Wiring & setup instructions
-> [!WARNING] 
-> Disconnect power from the CM02 before inserting cards.
-
 1. Connect the flowmeter terminals to the power supply. This power supply can be the CM02 core board or an external supply.
 
 | 24V Flow meter terminals | 24V Power supply terminals|
