@@ -1,4 +1,7 @@
 ***
+> [!WARNING]
+> **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
+
 |||
 | ---: | --- |
 | **Component name** | 4G Module |
@@ -17,8 +20,7 @@ This requires a SIM card with a minimum monthly data limit of 500MB. The antenna
 * Antennas use IPEX connections.
 
 ## Wiring & setup instructions
-> [!WARNING] 
-> Disconnect power from the CM02 before inserting cards. \
+> [!NOTE] 
 > This card should be inserted in either **card slot 12 or 15** with the antennas towards the outside edge (top or right) of the enclosure.
 
 The 4G card is supplied as a stack of two PCBs: the base card includes a SIM card slot and the upper card has two PCB antennas attached.
