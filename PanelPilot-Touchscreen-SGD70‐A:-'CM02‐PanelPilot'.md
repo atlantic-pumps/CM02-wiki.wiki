@@ -1,4 +1,8 @@
 ***
+> [!WARNING]
+> **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
+
+
 |||
 | ---: | --- |
 | **Component name** | PanelPilot Touchscreen Display SGD70-A|
@@ -19,9 +23,6 @@ This will connect a PanelPilot display to the CM02. The display can be used to d
 
 
 ## Wiring & setup instructions
-> [!WARNING]
-> Disconnect power from the CM02 before inserting cards.
-
 1. Confirm the PanelPilot screen has been programmed before installation.
 2. Feed the cable from the screen through the appropriate gland in the CM02 enclosure.
 3. Connect the wires from the screen into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
