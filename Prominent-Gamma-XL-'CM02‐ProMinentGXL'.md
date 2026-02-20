@@ -1,4 +1,8 @@
 |||
+> [!WARNING]
+> **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
+
+
 | ---: | --- |
 | **Component name** | ProMinent Gamma XL dosing pump |
 | **Function** | Chemical dosing |
@@ -18,9 +22,6 @@ A 0730 pump can deliver 30 litre/hour at 7 bar.
 
 
 ## CM02 Wiring instructions
-> [!WARNING]
-> Disconnect power from the CM02 before inserting cards.
-
 1. Feed the pump cables through the appropriate glands in the CM02 enclosure.
 2. Connect the wires from the sensor into the terminals on the `CM02-ProMinentGXL` card. The config IO port is the leftmost port on the pump. The external control port is the middle port on the pump.
 
