@@ -1,4 +1,8 @@
 ***
+> [!WARNING]
+> **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
+
+
 |||
 | ---: | --- |
 | **Component name** | Generic input e.g. Machine selector switch|
@@ -19,9 +23,6 @@ The input can accept voltages of 3-30V DC and is high impedance pulled down. A l
 * Both input terminals feature clamp diodes to limit damage when incorrectly connected.
 
 ## Wiring & setup instructions
-> [!WARNING]
-> Disconnect power from the CM02 before inserting cards.
-
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
 2. Connect the wires from the actuator into the terminals on the card `CM02-Switch`. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
