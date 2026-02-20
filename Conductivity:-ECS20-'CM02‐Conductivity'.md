@@ -1,4 +1,8 @@
 ***
+> [!WARNING]
+> **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
+
+
 |||
 | ---: | --- |
 | **Component name** | ECS20 conductivity probe |
@@ -12,9 +16,6 @@
 This will connect an ECS20 conductivity probe to the CM02 and output conductivity in microsiemens.
 
 ## Wiring & setup instructions
-> [!WARNING]
-> Disconnect power from the CM02 before inserting cards.
-
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
 2. Connect the wires from the sensor into the terminals on the `CM02-Conductivity` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
 
