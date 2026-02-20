@@ -1,4 +1,8 @@
 ***
+> [!WARNING]
+> **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
+
+
 |||
 | ---: | --- |
 | **Component name** | 110V-230V AC Power Supply |
@@ -21,9 +25,6 @@ Overcurrent protection is included so the card will shutoff in case of overload 
 > A power supply card is required for the CM02 to function.
 
 ## Wiring & setup instructions
-> [!WARNING]
-> Disconnect power from the CM02 before inserting cards.
-
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
 2. Connect the wires from the turbidity sensor into the terminals on the `CM02-PSUAC` card.
 
