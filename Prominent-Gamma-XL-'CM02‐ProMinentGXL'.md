@@ -1,8 +1,8 @@
-|||
+
 > [!WARNING]
 > **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
 
-
+|||
 | ---: | --- |
 | **Component name** | ProMinent Gamma XL dosing pump |
 | **Function** | Chemical dosing |
