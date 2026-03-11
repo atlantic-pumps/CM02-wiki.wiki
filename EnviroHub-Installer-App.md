@@ -1,6 +1,3 @@
->[!NOTE]
-Currently the EnviroHub Installer app is only available on Android. An iOS version will be released in a future update.
-
 <p align="center">
 <img src="https://github.com/user-attachments/assets/bfa6941a-28b3-4db6-a76e-8b85f2aabb61" width=40%>
 </p>
