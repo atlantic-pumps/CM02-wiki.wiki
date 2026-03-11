@@ -6,11 +6,11 @@ Chemical dose rates can be remotely changed via the Senteos portal. This is cont
 The CM02 chemical doserate is proportional to other measured inputs  such as flowrate or turbidity. The doserate is adjusted by changing the proportional scaling factor that is applied to these measured inputs. 
 The dose rate is a negative fluid proportion, so for example:
 
-| Proportional factor | Dose ratio | Note |
-| :---: | :---: | --- |
-| -1 | 1:1 | The amount of chemical dosed is equal to the volume of water |
-| -0.1| 10:1 | The amount of chemical dosed is 1/10th of the volume of water |
-| -0.00005 | 20000:1 | 50 parts per million of water is dosed |
+| Proportional factor | Dose ratio | Note | Example |
+| :---: | :---: | --- | --- |
+| -1 | 1:1 | Volume of chemical dosed is equal to the volume of water | 1m<sup>3</sup> chemical per 1m<sup>3</sup> infeed |
+| -0.1| 10:1 | Volume of chemical dosed is 1/10th of the volume of water | 0.1m<sup>3</sup> chemical per 1m<sup>3</sup> infeed |
+| -0.00005 | 20000:1 | 50 parts of chemical is dosed per million parts of water | 50ml chemical per 1m<sup>3</sup> infeed |
 
 <details>
 <summary> Why is the factor negative? </summary>
