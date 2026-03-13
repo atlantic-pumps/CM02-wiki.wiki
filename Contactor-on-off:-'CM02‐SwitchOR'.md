@@ -12,15 +12,18 @@
 
 ***
 ## Summary
-This will provide a 0V contact relay output for items such as generators, AC contactors etc.. It also provides one input for feedback, e.g. overload trip.\
-The maximum switched output is 2.0A 250V AC / 30V DC. The input can accept voltages of 3-30V DC and is high impedance pulled down. A low current 24V output is provided so that switches and 0V contacts can be connected between the two terminals.\
-`CM02-SwitchOR` and `CM02-SwitchOM` are similar cards. `CM02-SwitchOR` should be used by default because it has a separate power supply unlike the `CM02-SwitchOM` so the total current that can be switched by the CM02 is not limited by the supply to the CM02 core board. `CM02-SwitchOM` should be used for frequently switching applications such as solenoids.
+This will provide a 0V contact relay output for items such as generators, AC contactors etc.. It also provides one input for feedback, e.g. overload trip. A low current 24V output is provided so that switches and 0V contacts can be connected between the two terminals.
+
+`CM02-SwitchOR` and `CM02-SwitchOM` are both contactor on/off cards - `CM02-SwitchOR` uses a relay and `CM02-SwitchOM` uses a mosfet.\
+`CM02-SwitchOR` should be used by default because the power supply of the switched component is separate to the CM02 supply.\
+`CM02-SwitchOM` should be used for frequently switching applications such as solenoids.
 
 ### Electrical specification
+* Switched output: 2.0A 250V AC / 30V DC
 * Input: 3 – 30V DC +/- 5%
 * Input sink current: up to 3mA
-* Output current: up to 2.0A
-* Both input terminals feature clamp diodes to limit damage when incorrectly connected.
+* Low current 24V output
+* Clamp diodes on both input terminals to prevent damage from incorrect connections.
 
 ## Wiring & setup instructions
 1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
