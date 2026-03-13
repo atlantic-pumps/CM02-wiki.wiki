@@ -13,7 +13,7 @@
 ***
 ## Summary
 This will provide a 4G network connection for the CM02 so that data can be transmitted to and received from the Senteos online portal.\
-This requires a SIM card with a minimum monthly data limit of 500MB. The antennas can be upgraded for areas with poor signal.\
+This requires a SIM card with a minimum monthly data limit of 500MB. The antennas can be upgraded for areas with poor signal.
 > [!NOTE] 
 > The 4G Module is paired with the core board it is supplied with and should not be swapped. Contact the supplier of your EnviroHub equipment if this is required. SIM cards can be swapped between 4G modules.
 
