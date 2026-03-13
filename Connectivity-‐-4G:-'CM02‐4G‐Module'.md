@@ -13,7 +13,8 @@
 ***
 ## Summary
 This will provide a 4G network connection for the CM02 so that data can be transmitted to and received from the Senteos online portal.\
-This requires a SIM card with a minimum monthly data limit of 500MB. The antennas can be upgraded for areas with poor signal.
+This requires a SIM card with a minimum monthly data limit of 500MB. The antennas can be upgraded for areas with poor signal.\
+
 
 ### Electrical specification
 * EM radiation details please see FCC ID 2AJYU-8PYA007
@@ -22,6 +23,7 @@ This requires a SIM card with a minimum monthly data limit of 500MB. The antenna
 ## Wiring & setup instructions
 > [!NOTE] 
 > This card should be inserted in either **card slot 12 or 15** with the antennas towards the outside edge (top or right) of the enclosure.
+> The 4G Module is paired with the core board it is supplied with and should not be swapped. SIM cards can be swapped between 4G modules.
 
 The 4G card is supplied as a stack of two PCBs: the base card includes a SIM card slot and the upper card has two PCB antennas attached.
 1. Stack the two PCBs if not already connected and connect the antennas. The orientation must be correct - edges of the PCB cards should align.
