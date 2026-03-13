@@ -32,4 +32,3 @@ The CM02 will automatically detect the flow card is inserted. To confirm this, t
 
 ### Calibration
 No calibration is required.\
-[Diagram CM02 flow card terminals labelled]
