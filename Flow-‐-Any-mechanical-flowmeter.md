@@ -32,3 +32,4 @@ The CM02 will automatically detect the flow card is inserted. To confirm this, t
 
 ### Calibration
 No calibration is required.\
+Confirm flow per pulse from flowmeter matches the value expected by the CM02.
