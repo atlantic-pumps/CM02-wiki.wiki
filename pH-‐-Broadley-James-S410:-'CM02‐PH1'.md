@@ -31,7 +31,8 @@ The pH card will be automatically detected. To confirm this, the installer app w
 5. The pH sensor will require calibration for use. Refer to the calibration instructions.
 
 ## pH Calibration
-
+> [!NOTE]
+> At least two buffer solutions should be used, ideally three.
 1. Submerge the detector end of the pH sensor into one of three buffer solutions - pH 4.01, pH 7.00, or pH 10.01.
 2. Open the `EnviroHub Installer app` and press `Search`. A list of CM02 devices within range should appear, labelled as `EHCM02-XXX` where `XXX` is the serial number of the CM02 device.
 3. Press `Connect`. Wait for up to 15 seconds for all peripheral data to appear on the app.
