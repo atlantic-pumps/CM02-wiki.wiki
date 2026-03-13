@@ -17,11 +17,12 @@ This card counts pulses from the flow meter. The default scaling is 100 litres (
 ## Wiring & setup instructions
 1. Feed the signal cable from flow meter through the appropriate gland in the CM02 enclosure.
 2. Connect the wires from the flow meter sensor into the terminals on the `FlowP` card.
+The wires from the flowmeter are unpolarised so can be connected either way round into the return / source terminals
 
-| Flow meter terminal | CM02 card --- terminal|
+| Flow meter terminal | CM02 `FlowP` terminal|
 | :---: | :---: |
-| -- | R |
-| -- | S |
+| Either | R |
+| Either | S |
 
 3. Insert the card into a card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
 4. Terminate all other wires that are unused to ensure they cannot cause shorting.
