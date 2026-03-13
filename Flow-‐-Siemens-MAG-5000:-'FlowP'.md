@@ -35,7 +35,7 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 | Earth/Ground | Earth/Ground |
 
 2. Feed the signal cable from flow meter through the appropriate gland in the CM02 enclosure.
-3. Connect the wires from the flow meter sensor into the terminals on the `FlowP` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+3. Connect the wires from the flow meter sensor into the terminals on the `FlowP` card.
 
 | Flow meter terminal | CM02 FlowP-B terminal|
 | :---: | :---: |
