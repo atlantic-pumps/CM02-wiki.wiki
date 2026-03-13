@@ -5,9 +5,9 @@
 | ---: | --- |
 | **Component name** | Mechanical Flowmeter |
 | **Function** | Flow measurement |
-| **Component image** | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%>
-| **CM02 card required** | `---`|
-| CM02 card image | <img src="https://github.com/user-attachments/assets/51b4d5bc-a9ec-4b75-92c5-a39bacf31cd5" width=30%> |
+| **Component image** | <img src="https://github.com/user-attachments/assets/376c24db-c8d6-4b09-80d2-2d1ca9d7944f" width=30%>
+| **CM02 card required** | `FlowP`|
+| CM02 card image | <img src="https://github.com/user-attachments/assets/58cf5e43-d80c-4ae5-be35-5cb228e05217" width=45%> |
 
 ***
 ## Summary
