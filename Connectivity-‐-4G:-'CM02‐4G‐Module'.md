@@ -28,11 +28,6 @@ This requires a SIM card with a minimum monthly data limit of 500MB. The antenna
 
 The 4G card is supplied as a stack of two PCBs: the base card includes a SIM card slot and the upper card has two PCB antennas attached.
 1. Stack the two PCBs if not already connected and connect the antennas. The orientation must be correct - edges of the PCB cards should align.
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/b03a9cf7-113b-4e3f-85e2-d166718706f6" width=30%>
-</p>
-
 2. Insert a SIM card into the `CM02-4G-Module` card.
 3. Insert the card into slot 12 or 15 on the board with the USB port towards the bottom of the enclosure. This slot allocation & orientation is required to allow clearance for the double stacked PCB.
 4. Cables within the enclosure in close proximity to the 4G antennas will cause interference. Reroute other cables through other glands if necessary to maintain distance between them and the 4G antennas. 
