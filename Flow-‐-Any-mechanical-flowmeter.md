@@ -1,5 +1,6 @@
-> [!NOTE]
-> This page is under development
+> [!WARNING]
+> **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
+
 ***
 |||
 | ---: | --- |
@@ -12,26 +13,21 @@
 ***
 ## Summary
 This card counts pulses from the flow meter. The default scaling is 100 litres (0.1 m3) per pulse.
-> [!NOTE]
-> Note that the pulse duration from the flowmeter must be set to 25 milliseconds or greater. This can be viewed / modified in the flowmeter setup. By default, the factory setting is 66 milliseconds.
 
 ## Wiring & setup instructions
-> [!WARNING] 
-> Disconnect power from the CM02 before inserting cards.\
-> Card must be inserted in correct orientation and location. See [____].\
->Flow per pulse on the flowmeter must match the value used in the CM02.
 1. Feed the signal cable from flow meter through the appropriate gland in the CM02 enclosure.
-2. Select a flow card (labelled `---`)
-3. Connect the wires from the flow meter sensor into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+2. Connect the wires from the flow meter sensor into the terminals on the `FlowP` card.
 
 | Flow meter terminal | CM02 card --- terminal|
 | :---: | :---: |
-| -- | -- |
-| -- | -- |
+| -- | R |
+| -- | S |
 
-5. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
+3. Insert the card into a card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
+4. Terminate all other wires that are unused to ensure they cannot cause shorting.
 6. Switch on the CM02.\
-The CM02 will automatically detect the sensor card is inserted. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
+The CM02 will automatically detect the flow card is inserted. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
+
 
 ### Calibration
 No calibration is required.\
