@@ -19,7 +19,7 @@ This will connect the Werma midi or mini tricolour 24V DC beacon to the CM02 for
 * Outputs polyfused at 500mA.
 
 ## Wiring & setup instructions
-Connect the beacon for 'tricolour' operation.
+**Connect the beacon for 'tricolour' operation.**
 
 1. Feed the cable from the beacon through the appropriate gland in the CM02 enclosure.
 2. Connect the wires from the valve into the terminals on the `CM02-Beacon` card. Use a small flathead screwdriver to depress the orange tab on each terminal as the wires are inserted.
