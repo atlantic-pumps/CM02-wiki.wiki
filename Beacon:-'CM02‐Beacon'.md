@@ -6,7 +6,7 @@
 | ---: | --- |
 | **Component name** | Werma Tricolour Beacon 24V DC |
 | **Function** | Beacon status alerts |
-| **Component image** | <img src="https://github.com/user-attachments/assets/3629ba02-2ac4-4e53-87ca-949f51427576" width=30%>
+| **Component image** | <img src="https://github.com/user-attachments/assets/63e304ee-7284-424d-9777-bb4538de24a8" width=30%>
 | **CM02 card required** | `CM02-Beacon`|
 | **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/aa66b753-d136-4b01-abf5-30e79fc5e32a" width=45%> |
 
