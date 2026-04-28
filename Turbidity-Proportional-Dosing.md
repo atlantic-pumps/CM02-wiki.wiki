@@ -1,3 +1,5 @@
+Note Requires CM02 core board and 4G Module updated to April 2026 or later
+
 ## Setup
 CM02 card requirement is same as standard TU02, with turbidity card being required not optional.
 On the EnviroHub Installer App, run the ‘TU02 Turbidity’ configurator.
