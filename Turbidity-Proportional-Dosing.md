@@ -1,19 +1,24 @@
-Note Requires CM02 core board and 4G Module updated to April 2026 or later
+> [!NOTE]
+> Requires both CM02 core board and 4G Module to be updated to April 2026 or later.
 
 ## Setup
 CM02 card requirement is same as standard TU02, with turbidity card being required not optional.
-On the EnviroHub Installer App, run the ‘TU02 Turbidity’ configurator.
 
-1	CM02-PH1	pH	Same as standard TU02
-2	CM02-FlowP	Flowrate	
-3	CM02-Switch	Selector switch input	
-4	CM02-SwitchOR	Pump output and floatswitch input	
-5	CM02-SwitchOM	Solenoid output	
-6	CM02-Dose85MP5	2x Dosing pumps	
-7	CM02-SwitchOR	Agitator output	
-8	CM02-PSU24	24V DC power supply	
-9	CM02-4G Module	4G connectivity	
-10	CM02	Turbidity	Additional
+1. Insert all cards listed and in the order shown (refer to (System Configurations)[https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#system-configurations] for more information on card order).
+2. On the EnviroHub Installer App, run the `TU02 Turbidity` configurator.
+
+| Order | CM02 Card | Function | |
+|:---:|:---:|:---:|:---:|
+| 1	| `CM02-PH1`	| pH	| Same as standard TU02
+| 2	| `CM02-FlowP`	| Flowrate	| Same as standard TU02
+| 3	| `CM02-Switch`	| Selector switch input	| Same as standard TU02
+| 4	| `CM02-SwitchOR`	| Pump output and floatswitch input	| Same as standard TU02
+| 5	| `CM02-SwitchOM`	| Solenoid output	| Same as standard TU02
+| 6	| `CM02-Dose85MP5`	| 2x Dosing pumps	| Same as standard TU02
+| 7	| `CM02-SwitchOR`	| Agitator output	| Same as standard TU02
+| 8	| `CM02-PSU24`	| 24V DC power supply	| Same as standard TU02
+| 9	| `CM02-4G Module`	| 4G connectivity	| Same as standard TU02
+| 10	| `CM02-Turbidity` | Turbidity	| Additional
 
 
 ## Dose rate
