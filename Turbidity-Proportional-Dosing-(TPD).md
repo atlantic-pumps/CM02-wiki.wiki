@@ -1,6 +1,9 @@
 > [!NOTE]
 > Requires both CM02 core board and 4G Module to be updated to April 2026 or later.
 
+> [!NOTE]
+> Senteos & the EnviroHub Installer App are awaiting an update to view and edit this new TPD rule-type. In the state machine, the dose rate rule will show as blank until this update.
+
 By default, chemical dosing on an EnviroHub TU02 is proportional to flow. This can now be changed to dosing proportional to turbidity too.
 
 | Application | Dosing | Units |
@@ -13,12 +16,15 @@ By default, chemical dosing on an EnviroHub TU02 is proportional to flow. This c
 
 For chemicals with density similar to that of water, this is close to **mg per litre per NTU**.
 
-
 ## Setup
 The CM02 card requirement is the same as for a standard EnviroHub TU02, with a turbidity card being required not optional.
 
 1. Insert all cards listed and in the order shown (refer to [System Configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#system-configurations) for more information on card order).
 2. On the EnviroHub Installer App, run the `TU02 Turbidity` configurator.
+
+<img src="https://github.com/user-attachments/assets/61af5b8d-b1e7-4613-8322-b16fb9a7014e" width=20%>
+
+<br><br>
 
 | Order | CM02 Card | Function | |
 |:---:|:---:|:---:|:---:|
@@ -32,6 +38,3 @@ The CM02 card requirement is the same as for a standard EnviroHub TU02, with a t
 | 8	| `CM02-PSU24`	| 24V DC power supply	| Same as standard TU02
 | 9	| `CM02-4G Module`	| 4G connectivity	| Same as standard TU02
 | 10	| `CM02-Turbidity` | Turbidity	| Additional
-
-## Notes
-* Senteos & the EnviroHub Installer App are awaiting an update to view and edit this new TPD rule-type. In the state machine, the dose rate rule will show as blank until this update.
