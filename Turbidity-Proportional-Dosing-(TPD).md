@@ -16,6 +16,13 @@ By default, chemical dosing on an EnviroHub TU02 is proportional to flow. This c
 
 For chemicals with density similar to that of water, this is close to **mg per litre per NTU**.
 
+The dose rate proportional factor should be inputted as a negative value.
+| Proportional factor | Dose ratio | Note | Example |
+| :---: | :---: | --- | --- |
+| -1 | 1:1 | Volume of chemical dosed is equal to the volume of water per NTU| 1m<sup>3</sup> chemical per 1m<sup>3</sup> infeed per NTU|
+| -0.1| 10:1 | Volume of chemical dosed is 1/10th of the volume of water per NTU| 0.1m<sup>3</sup> chemical per 1m<sup>3</sup> infeed per NTU|
+| -0.00005 | 20000:1 | 50 parts of chemical is dosed per million parts of water per NTU| 50ml chemical per 1m<sup>3</sup> infeed per NTU|
+
 ## Setup
 The CM02 card requirement is the same as for a standard EnviroHub TU02, with a turbidity card being required not optional.
 
