@@ -32,9 +32,9 @@ All values in the state machine can be edited:
 * New state machines can be recreated.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/b674cace-e4da-48ea-9bfa-88a9d48b175d" width=40%>
+<img src="https://github.com/user-attachments/assets/b674cace-e4da-48ea-9bfa-88a9d48b175d" width=45%>
 <img width=10%>
-<img src="https://github.com/user-attachments/assets/b0206647-9b7e-4b55-9921-5b744920bced" width=40%>
+<img src="https://github.com/user-attachments/assets/b0206647-9b7e-4b55-9921-5b744920bced" width=35%>
 </p>
 
 
