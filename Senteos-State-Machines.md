@@ -32,16 +32,11 @@ All values in the state machine can be edited:
 * New state machines can be recreated.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/ad7f03db-f493-4d34-a5e4-facb4c03ee54" width=30%>
+<img src="https://github.com/user-attachments/assets/b674cace-e4da-48ea-9bfa-88a9d48b175d" width=30%>
 <img width=10%>
-<img src="https://github.com/user-attachments/assets/74f9ae80-184a-4f5e-911b-d3ba0dd9e606" width=38%>
+<img src="https://github.com/user-attachments/assets/b0206647-9b7e-4b55-9921-5b744920bced" width=38%>
 </p>
 
-<p align="center">
-<img src="https://github.com/user-attachments/assets/23e7bc72-a89d-4dd2-809d-3bfb4fe4b7fc" width=40%>
-<img width=10%>
-<img src="https://github.com/user-attachments/assets/982e81b4-5e50-4cd5-9171-e5fc4de79597" width=40%>
-</p>
 
 ### Change a dose rate
 ### 
