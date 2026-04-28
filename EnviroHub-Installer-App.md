@@ -91,6 +91,7 @@ To modify or create a new state machine:
 
 ## Configurators
 Configurators are used to configure the CM02 device to a preset system type such as an EnviroHub HL150 or TU02.
+This will create state machine setup.
 
 > [!NOTE]
 > Standard configurations can also be applied via USB where configuration via the app is not possible. See the instructions on [configuration via USB](https://github.com/atlantic-pumps/CM02-wiki/wiki/Configuration-via-USB).
