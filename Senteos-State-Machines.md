@@ -46,7 +46,7 @@ All values in the state machine can be edited:
 </p>
 
 ### Device syncing
-When any change is saved to the state machine on the Senteos Portal, the updated state machine is sent to the CM02. Once the CM02 is online and received the update successfully, it will send a confirmation back to the Senteos Portal to confirm the state machine has been updated.
+When any change is saved to the state machine on the Senteos Portal, the updated state machine is sent to the CM02. Once the CM02 is online and has applied the update successfully, it will send a confirmation back to the Senteos Portal.
 
 The portal will show this as `Desired Config` and `Reported Config`:
 * `Reported Config` is the last state machine confirmed to be running on the CM02.
