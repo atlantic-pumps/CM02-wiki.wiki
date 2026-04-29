@@ -105,3 +105,5 @@ The pH limits are set in the `Sparger` state machine.
 <img width=5%>
 <img src="https://github.com/user-attachments/assets/cfb23994-6ca3-4f02-9271-56ee0433d454" width=35%>
 </p>
+
+7. Save the changes. The change will show as `Desired Config` until the CM02 confirms it has made the change.
