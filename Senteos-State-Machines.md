@@ -1,3 +1,6 @@
+> [!CAUTION]
+> DO NOT USE SENTEOS STATE MACHINES FEATURE UNTIL ADVISED OTHERWISE. 29/04/2026
+
 > [!NOTE]
 > State machine viewing & editing on Senteos requires both the CM02 core board and 4G Module to be updated to April 2026 or later.
 
