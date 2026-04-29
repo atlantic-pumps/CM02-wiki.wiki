@@ -38,4 +38,4 @@ A page titled `"XYZ Company" Administration` should be displayed.
 ### [1. Setup & remove entities (companies, sites, users, devices & parameters)](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-%E2%80%90-Setup-&-remove-entities)
 ### [2. Change dose rate via an action](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-Admin-%E2%80%90-Dose-Rate-Changes)
 ### [3. Configure Turbidity-Proportional-Dosing](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-Proportional-Dosing-(TPD))
-### [4. View & edit State Machines]()
+### [4. View & edit State Machines](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-State-Machines)
