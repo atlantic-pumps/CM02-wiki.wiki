@@ -8,7 +8,7 @@ The CM02 uses state machines to define its control logic. A state machine has a 
 
 In most cases, the [EnviroHub Installer App](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App) should be used to configure a device to a preset state machine. State machines can now also be viewed, as well as manually created and edited, via the Senteos Portal.
 
-* [Update dose rate on a standard TU02]()
+* [Update dose rate on a standard TU02](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-State-Machines#update-dose-rate-on-a-standard-tu02)
 * [Update pH setpoint on a standard TU02]()
 
 ## View a state machine via Senteos
