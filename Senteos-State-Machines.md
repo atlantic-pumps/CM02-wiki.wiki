@@ -78,7 +78,7 @@ The dose rates are set in the `Dosing` state machine as proportional constants i
 <img src="https://github.com/user-attachments/assets/68b060ae-6e19-4217-b71c-ee5c8e7530de" width=30%>
 </p>
 
-5. Save the changes. The change will show as `Desired Config` until the CM02 confirms it has made the change.
+5. Save the changes. The change will show as `Desired Config` until the CM02 confirms the change has been applied.
 
 ### Changing a pH limit on a standard TU02
 The pH limits are set in the `Sparger` state machine.
@@ -106,4 +106,4 @@ The pH limits are set in the `Sparger` state machine.
 <img src="https://github.com/user-attachments/assets/cfb23994-6ca3-4f02-9271-56ee0433d454" width=35%>
 </p>
 
-7. Save the changes. The change will show as `Desired Config` until the CM02 confirms it has made the change.
+7. Save the changes. The change will show as `Desired Config` until the CM02 confirms the change has been applied.
