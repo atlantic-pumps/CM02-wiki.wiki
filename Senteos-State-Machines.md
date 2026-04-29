@@ -9,7 +9,7 @@ The CM02 uses state machines to define its control logic. A state machine has a 
 In most cases, the [EnviroHub Installer App](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App) should be used to configure a device to a preset state machine. State machines can now also be viewed, as well as manually created and edited, via the Senteos Portal.
 
 ## View a state machine via Senteos
-The state machine will display blank until either:
+On Senteos, the state machine will display blank until either:
 * On the EnviroHub Installer App, any change is made to the state machine and then no further changes for 1 min. CM02 then sends this data to Senteos.
 * On Senteos, any state machine edits are made to the blank state machine. Press send on Senteos
 
