@@ -146,11 +146,11 @@ The pH limits are set in the `Sparger` state machine.
 
 1. Connect to the CM02 via the app.
 2. Go to `State Machines` > `Sparger` > `On` > `Conditions`
-3. `Condition 000010` is the desired pH setpoint. Note the values for `Peripheral Serial`, `Setpoint` and `go to State __`. (The `Peripheral serial` will differ from the value shown in the images.)
+3. `Condition 00010` is the desired discharge pH. Record the values for `Peripheral Serial`, `Setpoint` and `go to State __`. (The `Peripheral serial` will differ from the value shown in the images.)
 4. Select `Add Condition`.
-5. Input the desired pH level `setpoint`.
+5. Input the new desired pH `setpoint`.
 6. Input the `Peripheral Serial` and `go to State` values as noted previously and select `Submit`.
-7. Confirm the new condition matches the previous pH setpoint condition, with the setpoint value changed. Then delete the previous condition.
+7. Confirm the new condition matches the previous pH setpoint condition, with the setpoint value updated. Then delete the previous condition.
 
 <p align="center">
 <img src="" width=45%>
@@ -159,7 +159,7 @@ The pH limits are set in the `Sparger` state machine.
 </p>
 
 8. Next, go to `State Machines` > `Sparger` > `Off` > `Conditions`
-9. `Condition 000007` is pH at which sparging starts. Follow the same method as before by creating a new condition with values for `Peripheral Serial`, and `go to State` to match the existing `Condition 00007`. The `Setpoint` value should be set pH0.5 higher than the pH setpoint updated in the previous step.
-10. 7. Confirm the new condition matches the previous pH setpoint condition, with the setpoint value changed. Then delete the previous condition.
+9. `Condition 00007` is the pH at which sparging starts. Follow the same method as above by creating a new condition with values for `Peripheral Serial`, and `go to State` to match the existing `Condition 00007`. The `Setpoint` value should be set pH0.5 higher than the pH setpoint updated in the previous step.
+10. Confirm the new condition matches the previous pH setpoint condition, with the setpoint value changed. Then delete the previous condition.
 
 The pH setpoint is now updated.
