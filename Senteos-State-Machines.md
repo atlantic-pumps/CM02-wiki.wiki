@@ -73,9 +73,9 @@ The dose rates are set in the `Dosing` state machine as proportional constants i
 4. `Rule 8` is the coagulant dose rate. `Rule 9` is the flocculant dose rate. To change the dose rate, update the `P-value`. **Do not change any other values.** (The `Peripheral serial` will differ from the values shown in the images.) Refer to this [dose rates page](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-Admin-%E2%80%90-Dose-Rate-Changes) for more info on units of the dose rate.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/6739fe2a-cde8-4263-adcf-1add0bf5caee" width=20%>
+<img src="https://github.com/user-attachments/assets/6739fe2a-cde8-4263-adcf-1add0bf5caee" width=30%>
 <img width=5%>
-<img src="https://github.com/user-attachments/assets/68b060ae-6e19-4217-b71c-ee5c8e7530de" width=20%>
+<img src="https://github.com/user-attachments/assets/68b060ae-6e19-4217-b71c-ee5c8e7530de" width=30%>
 </p>
 
 5. Save the changes. The change will show as `Desired Config` until the CM02 confirms it has made the change.
