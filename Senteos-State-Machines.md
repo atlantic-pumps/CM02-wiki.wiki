@@ -10,7 +10,7 @@ In most cases, the [EnviroHub Installer App](https://github.com/atlantic-pumps/C
 
 ## View a state machine via Senteos
 On Senteos, the state machine will display blank until either:
-* On the EnviroHub Installer App, any change is made to the state machine and then no further changes for 1 min. CM02 then sends this data to Senteos.
+* On the EnviroHub Installer App, any change is made to the state machine, e.g. a configurator is run, and then no further changes for 1 min. The CM02 then sends this data to Senteos.
 * On Senteos, any state machine edits are made to the blank state machine. Press send on Senteos
 
 
