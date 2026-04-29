@@ -141,7 +141,7 @@ These instructions assume a standard TU02 configuration has been applied.
 
 The pH limits are set in the `Sparger` state machine.
 
-* The pH level condition in the `On` state determines when sparging turns off. This pH value is the desired pH.
+* The pH level condition in the `On` state determines when sparging turns off. This pH value is the desired discharge pH.
 * The pH level condition in the `Off` state determines when sparging turns on. This is typically set pH0.5 higher than the desired pH value to prevent sparging rapidly switching on/off.
 
 1. Connect to the CM02 via the app.
