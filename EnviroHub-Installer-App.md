@@ -12,6 +12,7 @@ The app can be found on the [Google Play Store](https://play.google.com/store/ap
 4. [Configurators](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#configurators)
 5. [Card parameters](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#card-parameters)
 6. [Firmware updates](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#firmware-updates)
+7. [Update pH setpoint](Confirm the new condition matches the previous pH setpoint condition. Then delete the previous condition.)
 
 ## Connect to a device
 The CM02 must be switched on.
@@ -136,6 +137,8 @@ The update is now complete.
 </p>
 
 ### Update pH setpoint
+These instructions assume a standard TU02 configuration has been applied.
+
 The pH limits are set in the `Sparger` state machine.
 
 * The pH level condition in the `On` state determines when sparging turns off. This pH value is the desired pH.
