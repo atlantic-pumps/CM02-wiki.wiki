@@ -15,6 +15,9 @@ In most cases, the [EnviroHub Installer App](https://github.com/atlantic-pumps/C
 * [Update pH setpoint on a standard TU02](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-State-Machines#update-ph-setpoint-on-a-standard-tu02)
 
 ## View a state machine via Senteos
+> [!CAUTION]
+> **DO NOT USE SENTEOS STATE MACHINES FEATURE UNTIL ADVISED OTHERWISE. 29/04/2026**
+
 On Senteos, the state machine will display blank until either:
 * On the EnviroHub Installer App, any change is made to the state machine, e.g. a configurator is run, and then no further changes for 1 minute. The CM02 then sends this data to Senteos.
 * On Senteos, any state machine edits are made and saved to the blank state machine.
@@ -34,6 +37,9 @@ On Senteos, the state machine will display blank until either:
 </p>
 
 ## Edit a state machine via Senteos
+> [!CAUTION]
+> **DO NOT USE SENTEOS STATE MACHINES FEATURE UNTIL ADVISED OTHERWISE. 29/04/2026**
+
 > [!WARNING]
 > Care must be taken when editing state machines, particularly on live devices. The state machine setup process will not verify for errors or conflicts in rules and conditions so unexpected behaviour may occur.
 
