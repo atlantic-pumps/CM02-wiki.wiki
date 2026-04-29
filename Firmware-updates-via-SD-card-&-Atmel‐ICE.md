@@ -30,7 +30,7 @@ This method will update the CM02 core board bootloaders as well as the firmware.
 7. In the unzipped folder, open and run the file named `run-this.exe`. (Select `More info` and `Run anyway` if popup window appear.)
 8. The CM02 will shutdown whilst the update is in progress then restart after approximately 10 seconds.
 9. Check that the firmware version displayed on the CM02 screen or in the app is now as expected. Then switch off the device once more to reinsert the cards.
-10. Reinsert all cards and switch on the device.  The update is now complete.
+10. Disconnect power whilst reinserting all cards and switch on the device.  The update is now complete.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/f95511e0-67a2-408d-b4b8-56058116cb05" width=50%>
