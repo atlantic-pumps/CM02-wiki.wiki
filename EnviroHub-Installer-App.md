@@ -137,5 +137,16 @@ The update is now complete.
 <img src="https://github.com/user-attachments/assets/1d0a87dc-1dcf-4909-99b1-206ccb226a95" width=30%>
 </p>
 
-## Updates Log
-Refer to the [updates log](https://github.com/atlantic-pumps/CM02-wiki/wiki/Updates-Log) for a record of all updates to the CM02 and the Senteos portal.
+## Update dose rate
+These instructions apply for a standard TU02 configuration.
+1. Connect to the CM02 device.
+2. Select `State Machines` > `Dosing` > `On` > `Rules`.
+3. `Rule 8` is the coagulant dose rate. `Rule 9` is the flocculant dose rate.
+
+
+
+
+## Update pH setpoint
+These instructions apply for a standard TU02 configuration.
+
+
