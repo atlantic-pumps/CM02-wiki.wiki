@@ -52,10 +52,11 @@ The portal will show this as `Desired Config` and `Reported Config`:
 * `Reported Config` is the last state machine confirmed to be running on the CM02.
 * `Desired Config` is the last state machine instruction that was sent. The CM02 has not yet updated with this change if this is still showing.
 
-The `desired` version will only show if it is different to the `reported`.
+The `Desired Config` will only show if it is different to the `Reported Config`.
 
-
-[IMAGE]
+<p align="center">
+<img src="https://github.com/user-attachments/assets/73fa49df-9a61-4566-a936-8561550e2109" width=30%>
+</p>
 
 ### Changing a dose rate on a standard TU02
 The dose rates are set in the `Dosing` state machine as proportional constants in a PID rule.
@@ -69,7 +70,7 @@ The dose rates are set in the `Dosing` state machine as proportional constants i
 <img src="https://github.com/user-attachments/assets/a485371e-a571-4fdc-a2ae-48ba5766175b" width=41%>
 </p>
 
-4. `Rule 8` is the coagulant dose rate. `Rule 9` is the flocculant dose rate. To change the dose rate, update the `P-value`. **Do not change any other values.** The serial number field will differ from the values shown in the images. Refer to this [dose rates page](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-Admin-%E2%80%90-Dose-Rate-Changes) for more info on units of the dose rate.
+4. `Rule 8` is the coagulant dose rate. `Rule 9` is the flocculant dose rate. To change the dose rate, update the `P-value`. **Do not change any other values.** (The `Peripheral serial` will differ from the values shown in the images.) Refer to this [dose rates page](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-Admin-%E2%80%90-Dose-Rate-Changes) for more info on units of the dose rate.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/6739fe2a-cde8-4263-adcf-1add0bf5caee" width=20%>
@@ -88,19 +89,19 @@ The pH limits are set in the `Sparger` state machine.
 1. Open the state machine.
 2. Select `Edit`.
 3. Expand `Sparger` then expand the `On` state.
-4. `Condition 10` is the desired pH level. Update the `Setpoint` to the desired value. **Do not change any other values.** The serial number field will differ from the value shown in the images.
+4. `Condition 10` is the desired pH level. Update the `Setpoint` to the desired value. **Do not change any other values.** (The `Peripheral serial` will differ from the value shown in the images.)
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/b674cace-e4da-48ea-9bfa-88a9d48b175d" width=40%>
+<img src="https://github.com/user-attachments/assets/6c4632eb-49e3-48a5-99b0-8d1901799f70" width=45%>
 <img width=5%>
-<img src="https://github.com/user-attachments/assets/b0206647-9b7e-4b55-9921-5b744920bced" width=45%>
+<img src="https://github.com/user-attachments/assets/0603a675-b109-4aed-ad8b-e9e383e8981f" width=35%>
 </p>
 
-3. Expand `Sparger` then expand the `Off` state.
-4. `Condition 7` is the pH at which sparging starts. The `Setpoint` should be set pH0.5 higher than the pH setpoint updated in the previous step. **Do not change any other values.** The serial number field will differ from the value shown in the images.
+5. Expand `Sparger` then expand the `Off` state.
+6. `Condition 7` is the pH at which sparging starts. The `Setpoint` should be set pH0.5 higher than the pH setpoint updated in the previous step. **Do not change any other values.** (The `Peripheral serial` will differ from the value shown in the images.)
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/b674cace-e4da-48ea-9bfa-88a9d48b175d" width=40%>
+<img src="https://github.com/user-attachments/assets/f46d9957-f4f3-42b0-bdde-5109475aefc7" width=45%>
 <img width=5%>
-<img src="https://github.com/user-attachments/assets/b0206647-9b7e-4b55-9921-5b744920bced" width=45%>
+<img src="https://github.com/user-attachments/assets/cfb23994-6ca3-4f02-9271-56ee0433d454" width=35%>
 </p>
