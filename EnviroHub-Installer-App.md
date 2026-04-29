@@ -12,7 +12,7 @@ The app can be found on the [Google Play Store](https://play.google.com/store/ap
 4. [Configurators](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#configurators)
 5. [Card parameters](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#card-parameters)
 6. [Firmware updates](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#firmware-updates)
-7. [Update pH setpoint](Confirm the new condition matches the previous pH setpoint condition. Then delete the previous condition.)
+7. [Update pH setpoint](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#update-ph-setpoint)
 
 ## Connect to a device
 The CM02 must be switched on.
