@@ -134,3 +134,29 @@ The update is now complete.
 <p align="center">
 <img src="https://github.com/user-attachments/assets/1d0a87dc-1dcf-4909-99b1-206ccb226a95" width=30%>
 </p>
+
+### Update pH setpoint
+The pH limits are set in the `Sparger` state machine.
+
+* The pH level condition in the `On` state determines when sparging turns off. This pH value is the desired pH.
+* The pH level condition in the `Off` state determines when sparging turns on. This is typically set pH0.5 higher than the desired pH value to prevent sparging rapidly switching on/off.
+
+1. Connect to the CM02 via the app.
+2. Go to `State Machines` > `Sparger` > `On` > `Conditions`
+3. `Condition 000010` is the desired pH setpoint. Note the values for `Peripheral Serial`, `Setpoint` and `go to State __`. (The `Peripheral serial` will differ from the value shown in the images.)
+4. Select `Add Condition`.
+5. Input the desired pH level `setpoint`.
+6. Input the `Peripheral Serial` and `go to State` values as noted previously and select `Submit`.
+7. Confirm the new condition matches the previous pH setpoint condition, with the setpoint value changed. Then delete the previous condition.
+
+<p align="center">
+<img src="" width=45%>
+<img width=5%>
+<img src="" width=35%>
+</p>
+
+8. Next, go to `State Machines` > `Sparger` > `Off` > `Conditions`
+9. `Condition 000007` is pH at which sparging starts. Follow the same method as before by creating a new condition with values for `Peripheral Serial`, and `go to State` to match the existing `Condition 00007`. The `Setpoint` value should be set pH0.5 higher than the pH setpoint updated in the previous step.
+10. 7. Confirm the new condition matches the previous pH setpoint condition, with the setpoint value changed. Then delete the previous condition.
+
+The pH setpoint is now updated.
