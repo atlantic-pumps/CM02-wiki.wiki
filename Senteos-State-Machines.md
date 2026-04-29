@@ -54,7 +54,11 @@ The portal will show this as `Desired Config` and `Reported Config`:
 
 The `desired` version will only show if it is different to the `reported`.
 
-### Change a TU02 dose rate
+
+[IMAGE]
+
+### Changing a dose rate on a standard TU02
+The dose rates are set in the `Dosing` state machine as proportional constants in a PID rule.
 1. Open the state machine.
 2. Select `Edit`.
 3. Expand `Dosing` then expand the `On` state.
@@ -65,7 +69,7 @@ The `desired` version will only show if it is different to the `reported`.
 <img src="https://github.com/user-attachments/assets/a485371e-a571-4fdc-a2ae-48ba5766175b" width=41%>
 </p>
 
-4. `Rule 8` is the coagulant dose rate. `Rule 9` is the flocculant dose rate. To change the dose rate, update the `P-value`. **Do not change any other values.**
+4. `Rule 8` is the coagulant dose rate. `Rule 9` is the flocculant dose rate. To change the dose rate, update the `P-value`. **Do not change any other values.** The serial number field will differ from the values shown in the images. Refer to this [dose rates page](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-Admin-%E2%80%90-Dose-Rate-Changes) for more info on units of the dose rate.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/6739fe2a-cde8-4263-adcf-1add0bf5caee" width=20%>
@@ -75,9 +79,16 @@ The `desired` version will only show if it is different to the `reported`.
 
 5. Save the changes. The change will show as `Desired Config` until the CM02 confirms it has made the change.
 
-### Change a pH setpoint
+### Changing a pH limit on a standard TU02
+The pH limits are set in the `Sparger` state machine.
+
+* The pH level condition in the `On` state determines when CO2 sparging turns off. This pH value is the desired pH.
+* The pH level condition in the `Off` state determines when CO2 sparging turns on. This is typically set pH0.5 higher than the desired pH value to prevent sparging rapidly switching on/off.
+
 1. Open the state machine.
 2. Select `Edit`.
+3. Expand `Sparger` then expand the `On` state.
+4. `Condition 10` is the desired pH level. Update the `Setpoint` to the desired value. **Do not change any other values.** The serial number field will differ from the value shown in the images.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/b674cace-e4da-48ea-9bfa-88a9d48b175d" width=40%>
@@ -85,7 +96,11 @@ The `desired` version will only show if it is different to the `reported`.
 <img src="https://github.com/user-attachments/assets/b0206647-9b7e-4b55-9921-5b744920bced" width=45%>
 </p>
 
-3. Expand `Sparger` then expand the `On` state.
-4. 
+3. Expand `Sparger` then expand the `Off` state.
+4. `Condition 7` is the pH at which sparging starts. The `Setpoint` should be set pH0.5 higher than the pH setpoint updated in the previous step. **Do not change any other values.** The serial number field will differ from the value shown in the images.
 
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/b674cace-e4da-48ea-9bfa-88a9d48b175d" width=40%>
+<img width=5%>
+<img src="https://github.com/user-attachments/assets/b0206647-9b7e-4b55-9921-5b744920bced" width=45%>
+</p>
