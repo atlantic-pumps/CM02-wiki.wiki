@@ -83,8 +83,8 @@ The dose rates are set in the `Dosing` state machine as proportional constants i
 ### Changing a pH limit on a standard TU02
 The pH limits are set in the `Sparger` state machine.
 
-* The pH level condition in the `On` state determines when CO2 sparging turns off. This pH value is the desired pH.
-* The pH level condition in the `Off` state determines when CO2 sparging turns on. This is typically set pH0.5 higher than the desired pH value to prevent sparging rapidly switching on/off.
+* The pH level condition in the `On` state determines when sparging turns off. This pH value is the desired pH.
+* The pH level condition in the `Off` state determines when sparging turns on. This is typically set pH0.5 higher than the desired pH value to prevent sparging rapidly switching on/off.
 
 1. Open the state machine.
 2. Select `Edit`.
