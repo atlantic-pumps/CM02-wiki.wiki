@@ -1,6 +1,3 @@
-> [!NOTE]
-> This feature is only available with CM02.
-
 Chemical dose rates can be remotely changed via the Senteos portal. This is controlled via an _Action_ which needs to be creating and configured to trigger a dose rate change.
 
 The CM02 chemical doserate is proportional flowrate. The doserate is adjusted by changing the proportional scaling factor that is applied to these measured inputs.
