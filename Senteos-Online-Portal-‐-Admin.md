@@ -1,5 +1,5 @@
 An admin user of the Senteos Online Portal has access rights to the management of the portal for their company. This user type is able to add, remove 
-and manage companies, sites, devices and users as well as modify other settings such as configuring action buttons.
+and manage companies, sites, devices and users as well as modify other settings such as configuring action buttons and editing state machines.
 
 ## User types
 The following user types are available within the Senteos portal:
