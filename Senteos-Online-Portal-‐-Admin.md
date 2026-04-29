@@ -1,6 +1,13 @@
 An admin user of the Senteos Online Portal has access rights to the management of the portal for their company. This user type is able to add, remove 
 and manage companies, sites, devices and users as well as modify other settings such as configuring action buttons and editing state machines.
 
+#### [1. Setup & remove entities (companies, sites, users, devices & parameters)](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-%E2%80%90-Setup-&-remove-entities)
+#### [2. Change dose rate via an action](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-Admin-%E2%80%90-Dose-Rate-Changes)
+#### [3. Configure Turbidity-Proportional-Dosing](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-Proportional-Dosing-(TPD))
+#### [4. View & edit State Machines](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-State-Machines)
+
+***
+
 ## User types
 The following user types are available within the Senteos portal:
 <p align="center">
@@ -32,7 +39,7 @@ A page titled `"XYZ Company" Administration` should be displayed.
   <img width=40% src="https://github.com/user-attachments/assets/801ac6a7-9de3-4c94-a174-8768053bb1cf">
 </p>
 
-***
+
 
 # Instructions
 ### [1. Setup & remove entities (companies, sites, users, devices & parameters)](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-%E2%80%90-Setup-&-remove-entities)
