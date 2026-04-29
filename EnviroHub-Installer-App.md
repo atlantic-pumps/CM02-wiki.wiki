@@ -12,8 +12,6 @@ The app can be found on the [Google Play Store](https://play.google.com/store/ap
 4. [Configurators](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#configurators)
 5. [Card parameters](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#card-parameters)
 6. [Firmware updates](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#firmware-updates)
-7. Update dose rate
-8. Update pH setpoint
 
 ## Connect to a device
 The CM02 must be switched on.
@@ -136,17 +134,3 @@ The update is now complete.
 <p align="center">
 <img src="https://github.com/user-attachments/assets/1d0a87dc-1dcf-4909-99b1-206ccb226a95" width=30%>
 </p>
-
-## Update dose rate
-These instructions apply for a standard TU02 configuration.
-1. Connect to the CM02 device.
-2. Select `State Machines` > `Dosing` > `On` > `Rules`.
-3. `Rule 8` is the coagulant dose rate. `Rule 9` is the flocculant dose rate.
-
-
-
-
-## Update pH setpoint
-These instructions apply for a standard TU02 configuration.
-
-
