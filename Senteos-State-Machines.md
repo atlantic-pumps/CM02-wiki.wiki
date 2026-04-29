@@ -61,7 +61,7 @@ The `Desired Config` will only show if it is different to the `Reported Config`.
 <img src="https://github.com/user-attachments/assets/73fa49df-9a61-4566-a936-8561550e2109" width=30%>
 </p>
 
-### Changing a dose rate on a standard TU02
+### Update dose rate on a standard TU02
 The dose rates are set in the `Dosing` state machine as proportional constants in a PID rule.
 1. Open the state machine.
 2. Select `Edit`.
@@ -83,7 +83,7 @@ The dose rates are set in the `Dosing` state machine as proportional constants i
 
 5. Save the changes. The change will show as `Desired Config` until the CM02 confirms the change has been applied.
 
-### Changing a pH limit on a standard TU02
+### Update pH setpoint on a standard TU02
 The pH limits are set in the `Sparger` state machine.
 
 * The pH level condition in the `On` state determines when sparging turns off. This pH value is the desired pH.
