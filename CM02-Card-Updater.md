@@ -19,15 +19,14 @@ Requires
 2. Open the app on your computer.
 3. The app will prompt for WiFi details if the device has not previously been connected to the network.
 4. The app will connect via Bluetooth to the device. It will continue retrying until connected.
-5. Wait for the device to initialise.
-6. Select `Open` to open the drawer.
-7. Insert a CM02 card to be updated. Cards should slot into the cutout in the drawer with only gentle pressure - force should not be required.
-8. Confirm the card is seated flat and select `Update card`.
+5. Select `Open` to open the drawer.
+7. Insert a CM02 card into the cutout in the drawer. Only gentle pressure should be needed without force.
+8. Check the card is seated flat and select `Update card`.
 9. The device will close the drawer and begin updating the card. Status updates plus details on power consumption and serial numbers will display on the app.
 10. An update should take about 30 seconds. The drawer will reopen once complete and the card can be removed.
 11. Insert a new card to update or select `Close and Finish` to close the drawer.
 
 ### Notes
-* If a card has not been initially programmed, it cannot be updated until this is completed. The app will display if an unprogrammed card is detected.
+* If a card has not been initially programmed, it cannot be updated until programmed. The app will display if an unprogrammed card is detected.
 * If bluetooth connection is lost, the desktop app will attempt to reconnect.
 * The drawer will close when the app window is closed.
