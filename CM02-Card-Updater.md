@@ -5,7 +5,7 @@ To update the CM02 core board, the [EnviroHub Installer app](https://github.com/
 <p align="center">
 <img src="https://github.com/user-attachments/assets/772d69ff-30ad-444f-8b0d-52ccea3a0523" width=20%>
 <img width=10%>
-<img src="https://github.com/user-attachments/assets/3dbeac55-96d6-4969-b579-649731aabfb4" width=40%>
+<img src="https://github.com/user-attachments/assets/5b62238c-0e1b-4a57-bd69-490e8b45f8c6" width=40%>
 </p>
 
 ## Setup
@@ -24,6 +24,7 @@ Requires:
 7. The drawer will close and the card update will begin. Status updates will display on screen.
 8. An update should take about 30 seconds. The drawer will reopen once complete and the card can be removed. Details on power consumption and serial numbers will display on screen.
 9. Insert a new card to update or select `Close and Finish` to close the drawer.
+
 
 ### Notes
 * If a card has not been initially programmed, it cannot be updated until programmed. The app will highlight if an unprogrammed card is detected.
