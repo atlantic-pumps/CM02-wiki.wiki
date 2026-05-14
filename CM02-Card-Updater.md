@@ -26,5 +26,5 @@ Requires:
 9. Insert a new card to update or select `Close and Finish` to close the drawer.
 
 ### Notes
-* If a card has not been initially programmed, it cannot be updated until programmed. The app will display if an unprogrammed card is detected.
+* If a card has not been initially programmed, it cannot be updated until programmed. The app will highlight if an unprogrammed card is detected.
 * If bluetooth connection is lost, the desktop app will attempt to reconnect.
