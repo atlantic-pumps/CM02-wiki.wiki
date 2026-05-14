@@ -2,18 +2,20 @@ The CM02 Card Updater is used to update any CM02 card to the latest firmware ver
 
 To update the CM02 core board, the EnviroHub Installer app should be used instead.
 
-[image]
-<img width="3294" height="2301" alt="AppUser1b" src="https://github.com/user-attachments/assets/3dbeac55-96d6-4969-b579-649731aabfb4" />
-<img width="3294" height="2301" alt="AppUser1b" src="https://github.com/user-attachments/assets/3dbeac55-96d6-4969-b579-649731aabfb4" />
+<p align="center">
+<img src="https://github.com/user-attachments/assets/772d69ff-30ad-444f-8b0d-52ccea3a0523" width=20%>
+<img width=10%>
+<img src="https://github.com/user-attachments/assets/3dbeac55-96d6-4969-b579-649731aabfb4" width=40%>
+</p>
 
 ## Setup
-Requires
+Requires:
 * CM02 Card Updater
 * Power supply - 65W 20V USB-C. (Power supply with lower power output or voltage is unsuitable.)
 * Desktop companion app
 
-1. Download the app to your computer to run the card updater.
-[link to app]
+1. Download the app to your computer to control the Card Updater.
+**[link to app]**
 2. Connect the power cable to the rear of the card updater.
 
 ## Usage
