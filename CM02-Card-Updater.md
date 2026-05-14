@@ -3,6 +3,8 @@ The CM02 Card Updater is used to update any CM02 card to the latest firmware ver
 To update the CM02 core board, the EnviroHub Installer app should be used instead.
 
 [image]
+<img width="3294" height="2301" alt="AppUser1b" src="https://github.com/user-attachments/assets/3dbeac55-96d6-4969-b579-649731aabfb4" />
+<img width="3294" height="2301" alt="AppUser1b" src="https://github.com/user-attachments/assets/3dbeac55-96d6-4969-b579-649731aabfb4" />
 
 ## Setup
 Requires
