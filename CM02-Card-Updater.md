@@ -15,9 +15,9 @@ Requires:
 * Desktop companion app for PC. Download here [**link to app**]
 
 ## Usage
-1. Connect power to the USB port at the rear of the card updater.
-2. Open the app on your computer. The app will prompt for WiFi details if the device has not previously been connected to the network.
-3. The app will connect via Bluetooth to the Card Updater. It will continue retrying until connected.
+1. Connect power to the USB port at the rear of the card updater. Open the app on your computer.
+2. The app will connect via Bluetooth to the Card Updater. It will continue retrying until connected.
+3. The app will prompt for WiFi details if the device has not previously been connected to the network.
 4. Once connected, select `Open` to open the drawer.
 5. Insert a CM02 card into the cutout in the drawer. Only gentle pressure should be needed without force. Check the card is seated flat.
 6. Select `Update card`.
