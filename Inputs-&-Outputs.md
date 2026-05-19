@@ -115,7 +115,7 @@ For standard systems that do require a configuration, a set list of cards must b
 |2|`CM02-FlowP`|Flowrate|
 |3|`CM02-Switch`|Selector switch input|
 |4|`CM02-SwitchOR`|Pump output and floatswitch input|
-|5|`CM02-SwitchOM`|Solenoid output|
+|5|`CM02-SwitchOM`|Solenoid output and CO2 floatswitch input|
 |6|`CM02-Dose85MP5`|2x Dosing pumps|
 |7|`CM02-SwitchOR`|Agitator output|
 |8|`CM02-PSU24`|24V DC power supply|
