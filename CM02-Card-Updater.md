@@ -12,7 +12,7 @@ To update the CM02 core board, the [EnviroHub Installer app](https://github.com/
 Requires:
 * CM02 Card Updater
 * Power supply - 65W 20V USB-C. (Power supply with lower power output or voltage is unsuitable.)
-* Desktop companion app for PC. [Download here](https://github.com/user-attachments/files/28005217/EnviroHub-CM02-ProgJig.zip)
+* Desktop companion app for PC.
 
 ## Usage
 **Summary: Connect the app, open the drawer, insert a card & press update.**
