@@ -15,7 +15,7 @@ Requires:
 * Desktop companion app for PC. [Download here](https://github.com/user-attachments/files/28005217/EnviroHub-CM02-ProgJig.zip)
 
 ## Usage
-Summary: Connect the app, open the drawer, insert a card & press update.
+**Summary: Connect the app, open the drawer, insert a card & press update.**
 
 1. Connect power to the USB port at the rear of the card updater. Open the app on your computer.
 2. The app will connect via Bluetooth to the Card Updater. It will continue retrying until connected.
