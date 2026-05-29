@@ -6,7 +6,7 @@ By default, chemical dosing on an EnviroHub TU02 is proportional to flow. This c
 | Application | Dosing | Units |
 | :---: | :---: | --- |
 |EnviroHub TU02 (standard)|Proportional to flow|m3 of chemical per m3 of water|
-|EnviroHub TU02 (TPD) |Proportional to turbidity (and flow)|m3 of chemical per m3 of water per NTU|
+|EnviroHub TU02 (TPD) |Proportional to turbidity and flow|m3 of chemical per m3 of water per NTU|
 
 * For a constant flowrate, dosing is proportional to turbidity.
 * If there is no flow, dosing will stop.
