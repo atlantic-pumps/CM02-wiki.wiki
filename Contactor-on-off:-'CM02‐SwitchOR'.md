@@ -8,8 +8,9 @@
 | **Function** | Actuator on/off |
 | **Component image** | NA
 | **CM02 card required** | `CM02-SwitchOR`|
-| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/3094a91d-916d-41d0-a0ee-a9e2925c254f" width=45%> 
-Newer card versions also include NC |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/3094a91d-916d-41d0-a0ee-a9e2925c254f" width=45%> |
+|| Newer card versions also include a terminal for NC |
+
 
 ***
 ## Summary
@@ -36,6 +37,7 @@ This will provide a 0V contact relay output for items such as generators, AC con
 | Negative | COM |
 | Feedback input | Return |
 | Output signal | Source|
+|| NC (Newer cards only) |
 
 3. Terminate all other wires that are unused to ensure they cannot cause shorting.
 > [!NOTE]
