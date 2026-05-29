@@ -1,5 +1,5 @@
-> [!INFO]
-> fdsfdsf
+> [!NOTE]
+> **Version 1 will soon be replaced to rectify reliability issues with internal mechanisms.**
 
 The CM02 Card Updater is used to update any CM02 card to the latest firmware version.
 
