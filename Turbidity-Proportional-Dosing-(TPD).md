@@ -41,5 +41,5 @@ The CM02 card requirement is the same as for a standard EnviroHub TU02, with a t
 | 6	| `CM02-Dose85MP5`	| 2x Dosing pumps	| Same as standard TU02
 | 7	| `CM02-SwitchOR`	| Agitator output	| Same as standard TU02
 | 8	| `CM02-PSU24`	| 24V DC power supply	| Same as standard TU02
-| 9	| `CM02-4G Module`	| 4G connectivity	| Same as standard TU02
-| 10	| `CM02-Turbidity` | Turbidity	| Additional
+| 9	| `CM02-Turbidity` | Turbidity	| Additional
+| 10	| `CM02-4G Module`	| 4G connectivity	| Same as standard TU02
