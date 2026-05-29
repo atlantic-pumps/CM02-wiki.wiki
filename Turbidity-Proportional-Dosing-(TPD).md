@@ -1,9 +1,6 @@
 > [!NOTE]
 > Requires both CM02 core board and 4G Module to be updated to April 2026 or later.
 
-> [!NOTE]
-> Senteos & the EnviroHub Installer App are awaiting an update to view and edit this new TPD rule-type. In the state machine, the dose rate rule will show as blank until this update.
-
 By default, chemical dosing on an EnviroHub TU02 is proportional to flow. This can now be changed to dosing proportional to turbidity too.
 
 | Application | Dosing | Units |
