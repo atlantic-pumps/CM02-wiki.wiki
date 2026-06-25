@@ -20,18 +20,15 @@ The slider is latched and released by pushing it towards the CM02 card.
 > [!WARNING]
 > The pogo pins are delicate and should be treated carefully. To protect them, the slider should be retracted into the housing at all times when not in use.
 
-
 1. Connect power to the USB port at the side of the card updater. The display screen will start.
-2. The device will prompt for WiFi details if it has not previously been connected to the network.
-3. Retract the slider into the housing if the pins are extended out of the housing.
-4. Insert a CM02 card. The terminals should face towards you so that the 7x programming pads on the card face the slider.
-5. Push the slider to latch it into position. 
-6. Select `Update card` on the screen.
+2. Retract the slider into the housing if the pins are extended out of the housing.
+3. Insert a CM02 card. The terminals should face towards you so that the 7x programming pads on the card face the slider.
+4. Push the slider to latch it into position. 
+5. Select `Update card` on the screen.
+6. The device will prompt for WiFi details if it has not previously been connected to the network.
 7. The card update will begin. Status updates will display on screen and an update should take about 10 seconds.
-9. Push the slider to release the latch.
-10. Remove the CM02 card
-
-
+8 Push the slider to release the latch.
+9. Remove the CM02 card
 
 ### Notes
 * If a card has not been initially programmed, it cannot be updated until programmed.
