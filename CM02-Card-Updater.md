@@ -15,23 +15,27 @@ To update the CM02 core board, the [EnviroHub Installer app](https://github.com/
 Requires:
 * CM02 Card Updater
 * Power supply - 65W 20V USB-C. (Power supply with lower power output or voltage is unsuitable.)
-* Desktop companion app for PC.
 
 ## Usage
-**Summary: Connect the app, open the drawer, insert a card & press update.**
+The device uses pogo pins on a latching slider to make contact with programming contact on the CM02 card.
+The slider is latched and released by pushing it towards the CM02 card. 
 
-1. Connect power to the USB port at the rear of the card updater. Open the app on your computer.
-2. The app will connect via Bluetooth to the Card Updater. It will continue retrying until connected.
-3. The app will prompt for WiFi details if the device has not previously been connected to the network.
-4. Once connected, select `Open` to open the drawer.
-5. Insert a CM02 card into the cutout in the drawer. Only gentle pressure should be needed without force. Check the card is seated flat.
-6. Select `Update card`.
-7. The drawer will close and the card update will begin. Status updates will display on screen.
-8. An update should take about 30 seconds. The drawer will reopen once complete and the card can be removed. Details on power consumption and serial numbers will display on screen.
-9. Insert a new card to update or select `Close and Finish` to close the drawer.
+[!WARNING]
+>> The pogo pins are delicate and should be treated carefully. To protect them, the slider should be retracted into the housing at all times when not in use.
+
+
+1. Connect power to the USB port at the side of the card updater. The display screen will start.
+2. The device will prompt for WiFi details if it has not previously been connected to the network.
+3. Retract the slider into the housing if the pins are extended out of the housing.
+4. Insert a CM02 card. The terminals should face towards you so that the 7x programming pads on the card face the slider.
+5. Push the slider to latch it into position. 
+6. Select `Update card` on the screen.
+7. The card update will begin. Status updates will display on screen and an update should take about 10 seconds.
+9. Push the slider to release the latch.
+10. Remove the CM02 card
+
 
 
 ### Notes
-* If a card has not been initially programmed, it cannot be updated until programmed. The app will highlight if an unprogrammed card is detected.
-* If bluetooth connection is lost, the desktop app will attempt to reconnect.
-* Check no other Bluetooth devices are connected to your PC.
+* If a card has not been initially programmed, it cannot be updated until programmed.
+* An internet connection is required.
