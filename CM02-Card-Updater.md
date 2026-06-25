@@ -1,6 +1,3 @@
-> [!NOTE]
-> **Version 1 will soon be replaced to rectify reliability issues with internal mechanisms.**
-
 The CM02 Card Updater is used to update any CM02 card to the latest firmware version.
 
 To update the CM02 core board, the [EnviroHub Installer app](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#firmware-updates) should be used instead.
@@ -20,8 +17,8 @@ Requires:
 The device uses pogo pins on a latching slider to make contact with programming contact on the CM02 card.
 The slider is latched and released by pushing it towards the CM02 card. 
 
-[!WARNING]
->> The pogo pins are delicate and should be treated carefully. To protect them, the slider should be retracted into the housing at all times when not in use.
+> [!WARNING]
+> The pogo pins are delicate and should be treated carefully. To protect them, the slider should be retracted into the housing at all times when not in use.
 
 
 1. Connect power to the USB port at the side of the card updater. The display screen will start.
