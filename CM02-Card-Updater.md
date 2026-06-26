@@ -3,9 +3,8 @@ The CM02 Card Updater is used to update any CM02 card to the latest firmware ver
 To update the CM02 core board, the [EnviroHub Installer app](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#firmware-updates) should be used instead.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/d87ccc34-e984-4104-a1d8-c1ce22771f22" width=25%>
+<img src="https://github.com/user-attachments/assets/84e62388-933e-4f95-b209-13db323b4980" width=25%>
 </p>
-
 
 ## Setup
 Requires:
