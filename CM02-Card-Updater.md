@@ -12,7 +12,7 @@ Requires:
 * Power supply - 65W 20V USB-C. (Power supply with lower power output or voltage is unsuitable.)
 
 ## Usage
-The device uses pogo pins on a latching slider to make contact with programming contacts on the CM02 card.
+The device uses a CM02 card socket and pogo pins on a latching slider to make contact with programming contacts on the CM02 card.
 The slider is latched and released by pushing it towards the CM02 card. 
 
 > [!WARNING]
@@ -20,7 +20,7 @@ The slider is latched and released by pushing it towards the CM02 card.
 
 1. Connect power to the USB port at the side of the card updater. The display screen will start.
 2. Retract the slider into the housing if the pins are extended out of the housing.
-3. Insert a CM02 card. The terminals should face towards you so that the 7x programming pads on the card face the slider.
+3. Insert a CM02 card into the socket on the top of the device. The card terminals should face towards you so that the 7x programming pads on the card face to the left.
 4. Push the slider to latch it into position. 
 5. Select `Update card` on the screen.
 6. The device will prompt for WiFi details if it has not previously been connected to the network.
