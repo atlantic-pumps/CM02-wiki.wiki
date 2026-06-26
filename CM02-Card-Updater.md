@@ -12,7 +12,7 @@ Requires:
 * Power supply - 65W 20V USB-C. (Power supply with lower power output or voltage is unsuitable.)
 
 ## Usage
-The device uses pogo pins on a latching slider to make contact with programming contact on the CM02 card.
+The device uses pogo pins on a latching slider to make contact with programming contacts on the CM02 card.
 The slider is latched and released by pushing it towards the CM02 card. 
 
 > [!WARNING]
@@ -25,7 +25,7 @@ The slider is latched and released by pushing it towards the CM02 card.
 5. Select `Update card` on the screen.
 6. The device will prompt for WiFi details if it has not previously been connected to the network.
 7. The card update will begin. Status updates will display on screen and an update should take about 10 seconds.
-8 Push the slider to release the latch.
+8. Push the slider to release the latch.
 9. Remove the CM02 card
 
 ### Notes
