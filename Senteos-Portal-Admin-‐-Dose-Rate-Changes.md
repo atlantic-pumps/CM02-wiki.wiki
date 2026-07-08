@@ -20,7 +20,9 @@ Once logged in, you can proceed to adding an action which will trigger dose rate
 2. Select `Add Action` in the top right.
 3. Select the EnviroHub number in the `Device` field e.g. `envirohub500`
 4. Type `Coag dose rate` in the `Name` field or similar to reflect the purpose of the dose rate.
-5. In the `Parameter serial` field type `RPP` followed by the rule number (found in the app). For example, on a CM02 configured to a TU02 setup, `RPP8` would be for coagulant dose rate change or `RPP9` for flocculant.
+5. In the `Parameter serial` field type `RPP` followed by the rule number (found in the app):
+* On a TU02 configuration, `RPP8` would be for coagulant dose rate change or `RPP9` for flocculant.
+* On a DU02 configuration, `RPP9` would be pump 1, `RPP10` would be pump 2 and `RPP11` would be pump 3.
 6. For `Type` select `Analogue`.
 7. For `Input type` select `Number`.
 8. Leave `Units` blank.
