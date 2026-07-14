@@ -135,6 +135,15 @@ For standard systems that do require a configuration, a set list of cards must b
 |9|`CM02-Turbidity`| Turbidity |
 |10|`CM02-4G Module`| 4G connectivity |
 
+## EnviroHub HD01 Hydrodem
+| Order | CM02 Card | Function |
+| :---: | :---: | :---: |
+|1|`CM02-PH`| pH probe |
+|2|`CM02-SwitchOM-B`|  Sparger |
+|3|`CM02-SwitchOM`| Beacon |
+|4|`CM02-PSUAC 110V`|110V AC power supply |
+|5|`CM02-SwitchOR`| 4G Connectivity |
+
 ## EnviroHub CT01
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
