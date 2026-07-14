@@ -1,8 +1,5 @@
-> [!CAUTION]
-> **DO NOT USE SENTEOS STATE MACHINES FEATURE UNTIL ADVISED OTHERWISE. 29/04/2026**
-
 > [!NOTE]
-> State machine viewing & editing on Senteos requires both the CM02 core board and 4G Module to be updated to April 2026 or later.
+> State machine viewing & editing on Senteos requires both the CM02 core board and 4G Module to be updated to July 2026 or later.
 
 > [!NOTE]
 > To view or edit state machines, a user must have Admin permissions.
@@ -15,12 +12,10 @@ In most cases, the [EnviroHub Installer App](https://github.com/atlantic-pumps/C
 * [Update pH setpoint on a standard TU02](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-State-Machines#update-ph-setpoint-on-a-standard-tu02)
 
 ## View a state machine via Senteos
-> [!CAUTION]
-> **DO NOT USE SENTEOS STATE MACHINES FEATURE UNTIL ADVISED OTHERWISE. 29/04/2026**
-
 On Senteos, the state machine will display blank until either:
-* On the EnviroHub Installer App, any change is made to the state machine, e.g. a configurator is run, and then no further changes for 1 minute. The CM02 then sends this data to Senteos.
 * On Senteos, any state machine edits are made and saved to the blank state machine.
+* Or on the EnviroHub Installer App, any change is made to the state machine, e.g. a configurator is run or a rule is edited. After a 1 minute delay to allow editing to be completed, the CM02 then sends this data to display on Senteos.
+
 
 
 1. Go to the Device page
@@ -37,9 +32,6 @@ On Senteos, the state machine will display blank until either:
 </p>
 
 ## Edit a state machine via Senteos
-> [!CAUTION]
-> **DO NOT USE SENTEOS STATE MACHINES FEATURE UNTIL ADVISED OTHERWISE. 29/04/2026**
-
 > [!WARNING]
 > Care must be taken when editing state machines, particularly on live devices. The state machine setup process will not verify for errors or conflicts in rules and conditions so unexpected behaviour may occur.
 
@@ -62,15 +54,16 @@ When any change is saved to the state machine on the Senteos Portal, the updated
 
 The portal will show this as `Desired Config` and `Reported Config`:
 * `Reported Config` is the last state machine confirmed to be running on the CM02.
-* `Desired Config` is the last state machine instruction that was sent. The CM02 has not yet updated with this change if this is still showing.
-
-The `Desired Config` will only show if it is different to the `Reported Config`.
+* `Desired Config` is the last state machine instruction that was sent. This view is only shown if the CM02 has not yet updated with the latest requested change.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/73fa49df-9a61-4566-a936-8561550e2109" width=30%>
 </p>
 
 ### Update dose rate on a standard TU02
+> [!NOTE]
+> Editing dose rate on any other system will be similar, but the rule numbers may be different.
+
 The dose rates are set in the `Dosing` state machine as proportional constants in a PID rule.
 1. Open the state machine.
 2. Select `Edit`.
@@ -93,6 +86,9 @@ The dose rates are set in the `Dosing` state machine as proportional constants i
 5. Save the changes. The change will show as `Desired Config` until the CM02 confirms the change has been applied.
 
 ### Update pH setpoint on a standard TU02
+> [!NOTE]
+> Editing setpoints on any other system will be similar, but the condition numbers may be different.
+
 The pH limits are set in the `Sparger` state machine.
 
 * The pH level condition in the `On` state determines when sparging turns off. This pH value is the desired pH.
