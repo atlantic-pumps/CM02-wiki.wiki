@@ -2,7 +2,7 @@
 > Requires both CM02 core board and 4G Module to be updated to July 2026 or later.
 
 > [!NOTE]
-> When viewed in the EnviroHub Installer App, dose rate rules will currently display as blank for turbidity proportional dosing. This will be corrected in a future update. The dose can be checked, confirmed & edited via Senteos in the State Machine viewer. If the dose rate rule is shown in the `Reported Config`, then this confirms the rule is present and running, regardless of it not being displayed in the App.
+> When viewed in the EnviroHub Installer App, dose rate rules will currently display as blank for turbidity proportional dosing. This will be corrected in a future update. The dose rate can be checked, confirmed & edited via Senteos in the State Machine viewer. If the dose rate rule is shown in the Senteos `Reported Config`, then this confirms the rule is present and running, regardless of it not being displayed in the App.
 
 By default, chemical dosing on an EnviroHub TU02 is proportional to flow. This can now be changed to include dosing proportional to turbidity also.
 
