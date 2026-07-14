@@ -30,8 +30,7 @@ The CM02 card requirement is the same as for a standard EnviroHub TU02, with a t
 
 3. The system will now operate as per a standard TU02, apart from this modification to dosing.
 
-<br>
-
+### Cards required
 | Order | CM02 Card | Function | |
 |:---:|:---:|:---:|:---:|
 | 1	| `CM02-PH1`	| pH	| Same as standard TU02
