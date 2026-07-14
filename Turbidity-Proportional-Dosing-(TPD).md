@@ -28,9 +28,9 @@ The CM02 card requirement is the same as for a standard EnviroHub TU02, with a t
 2. On the EnviroHub Installer App, run the `TU02 Turbidity` configurator.
 <img src="https://github.com/user-attachments/assets/61af5b8d-b1e7-4613-8322-b16fb9a7014e" width=25%>
 
-3. The system will now operate as per a standard TU02, but with TPD applied.
+3. The system will now operate as per a standard TU02, apart from this modification to dosing.
 
-<br><br>
+<br>
 
 | Order | CM02 Card | Function | |
 |:---:|:---:|:---:|:---:|
