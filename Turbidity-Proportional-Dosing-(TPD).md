@@ -1,5 +1,5 @@
 > [!NOTE]
-> Requires both CM02 core board and 4G Module to be updated to April 2026 or later.
+> Requires both CM02 core board and 4G Module to be updated to July 2026 or later.
 
 By default, chemical dosing on an EnviroHub TU02 is proportional to flow. This can now be changed to include dosing proportional to turbidity also.
 
