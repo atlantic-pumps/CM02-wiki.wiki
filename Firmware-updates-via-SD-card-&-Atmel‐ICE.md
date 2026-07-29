@@ -19,6 +19,9 @@
 </p>
 
 ### Firmware update via Atmel-ICE
+> [!WARNING]
+> Update via Atmel has been removed as of 29/07/2026
+
 This method will update the CM02 core board bootloaders as well as the firmware.
 1. Remove all cards from the CM02 apart from the power supply card.
 2. Connect the `SAM` port on the Atmel-ICE to the 10 pin header on the CM02 core board (to the right of the USB connector).
