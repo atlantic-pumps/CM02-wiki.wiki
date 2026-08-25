@@ -140,7 +140,7 @@ For standard systems that do require a configuration, a set list of cards must b
 | :---: | :---: | :---: |
 |1|`CM02-PH`| pH probe |
 |2|`CM02-SwitchOM-B`|  Sparger |
-|3|`CM02-SwitchOM`| Beacon |
+|3|`CM02-Beacon`| Beacon |
 |4|`CM02-PSUAC 110V`|110V AC power supply |
 |5|`CM02-SwitchOR`| 4G Connectivity |
 
