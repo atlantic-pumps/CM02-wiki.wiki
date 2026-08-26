@@ -169,17 +169,17 @@ For standard systems that do require a configuration, a set list of cards must b
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
 |1|`CM02-FlowP`|Flow for Valve 1|
-|2|`CM02-FlowP`|Flow for Valve 1|
-|3|`CM02-FlowP`|Flow for Valve 1|
-|4|`CM02-FlowP`|Flow for Valve 1|
-|5|`CM02-FlowP`|Flow for Valve 1|
-|6|`CM02-FlowP`|Flow for Valve 1|
+|2|`CM02-FlowP`|Flow for Valve 2|
+|3|`CM02-FlowP`|Flow for Valve 3|
+|4|`CM02-FlowP`|Flow for Valve 4|
+|5|`CM02-FlowP`|Flow for Valve 5|
+|6|`CM02-FlowP`|Flow for Valve 6|
 |7|`CM02-Valve24DC`|Valve 1|
-|8|`CM02-Valve24DC`|Valve 1|
-|9|`CM02-Valve24DC`|Valve 1|
-|10|`CM02-Valve24DC`|Valve 1|
-|11|`CM02-Valve24DC`|Valve 1|
-|12|`CM02-Valve24DC`|Valve 1|
+|8|`CM02-Valve24DC`|Valve 2|
+|9|`CM02-Valve24DC`|Valve 3|
+|10|`CM02-Valve24DC`|Valve 4|
+|11|`CM02-Valve24DC`|Valve 5|
+|12|`CM02-Valve24DC`|Valve 6|
 |13|`CM02-PanelPilot`|Panelpilot screen|
 |14|`CM02-PSU24`|24V DC power supply|
 
