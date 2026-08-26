@@ -157,6 +157,32 @@ For standard systems that do require a configuration, a set list of cards must b
 |8|`CM02-PH1`| pH probe|
 |9|`CM02-4G Module`| 4G connectivity |
 
+## EnviroHub Sludge Discharge - 1 valve
+| Order | CM02 Card | Function |
+| :---: | :---: | :---: |
+|1|`CM02-FlowP`|Flow for Valve 1|
+|2|`CM02-Valve24DC`|Valve 1|
+|3|`CM02-PanelPilot`|Panelpilot screen|
+|4|`CM02-PSU24`|24V DC power supply|
+
+## EnviroHub Sludge Discharge - 6 valves
+| Order | CM02 Card | Function |
+| :---: | :---: | :---: |
+|1|`CM02-FlowP`|Flow for Valve 1|
+|2|`CM02-FlowP`|Flow for Valve 1|
+|3|`CM02-FlowP`|Flow for Valve 1|
+|4|`CM02-FlowP`|Flow for Valve 1|
+|5|`CM02-FlowP`|Flow for Valve 1|
+|6|`CM02-FlowP`|Flow for Valve 1|
+|7|`CM02-Valve24DC`|Valve 1|
+|8|`CM02-Valve24DC`|Valve 1|
+|9|`CM02-Valve24DC`|Valve 1|
+|10|`CM02-Valve24DC`|Valve 1|
+|11|`CM02-Valve24DC`|Valve 1|
+|12|`CM02-Valve24DC`|Valve 1|
+|13|`CM02-PanelPilot`|Panelpilot screen|
+|14|`CM02-PSU24`|24V DC power supply|
+
 ## EnviroHub HL150
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
