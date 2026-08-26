@@ -19,8 +19,6 @@ A power card & header cable are integrated to connect to CM02 core boards.
 > [!WARNING]
 > The pogo pins are delicate and should be treated carefully. To protect them, the slider should be retracted into the housing at all times when not in use.
 
-The device will prompt for WiFi details if it has not previously been connected to the network.
-
 ### Update a CM02 card
 1. Connect power to the USB port at the side of the card updater. The display screen will start.
 2. Retract the slider into the housing if the pins are extended out of the housing.
@@ -39,6 +37,6 @@ The device will prompt for WiFi details if it has not previously been connected 
 
 
 ### Notes
-* An internet connection is required.
+* An internet connection is required. The device will prompt for WiFi details if it has not previously been connected to the network.
 * Do not remove/insert cards during programming.
 * If a card has not been initially programmed, it cannot be updated until programmed.
