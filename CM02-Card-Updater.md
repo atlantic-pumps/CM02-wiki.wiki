@@ -39,6 +39,6 @@ The device will prompt for WiFi details if it has not previously been connected 
 
 
 ### Notes
-* If a card has not been initially programmed, it cannot be updated until programmed.
 * An internet connection is required.
 * Do not remove/insert cards during programming.
+* If a card has not been initially programmed, it cannot be updated until programmed.
