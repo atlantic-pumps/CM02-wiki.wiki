@@ -15,7 +15,8 @@
 ***
 ## Summary
 This will provide one input. \
-The input can accept voltages of 3-30V DC and is high impedance pulled down. A low current 3.3V output is provided so that switches and 0V contacts can be connected between the two terminals.
+The input can accept voltages of 3-30V DC and is high impedance pulled down. A low current 3.3V output supply is provided if required.\
+Any card labelled "Selector Switch" will show as a machine selector switch on the Senteos portal. Configurators for systems containing a selector switch will label this automatically and the label can also be manually set in the EnviroHub Installer app.
 
 ### Electrical specification
 * Input: 3 – 30V DC +/- 5%
