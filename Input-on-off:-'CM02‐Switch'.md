@@ -5,7 +5,7 @@
 
 |||
 | ---: | --- |
-| **Component name** | Generic input e.g. Machine selector switch|
+| **Component name** | Digital input e.g. Machine selector switch|
 | **Function** | On/off |
 | **Component image** | <img src="https://github.com/user-attachments/assets/5bb8dd0b-b9ca-430c-9e08-4e592f95285c" width=20%>
 | **CM02 card required** | `CM02-Switch`|
