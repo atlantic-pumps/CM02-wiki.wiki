@@ -13,11 +13,10 @@
 
 ***
 ## Summary
-This will connect an ECS20 conductivity probe to the CM02 and output conductivity in microsiemens.
+Connect an ECS20 conductivity probe and output conductivity in microsiemens.
 
 ## Wiring & setup instructions
-1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
-2. Connect the wires from the sensor into the terminals on the `CM02-Conductivity` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+1. Connect the sensor into the terminals on the `CM02-Conductivity` card.
 
 > [!WARNING]
 > Take care to not confuse the two yellow wires. One is paired with a clear wire, one is individual.
@@ -32,10 +31,9 @@ This will connect an ECS20 conductivity probe to the CM02 and output conductivit
 | Yellow (paired) | Yel |
 | Yellow Green | GND |
 
-3. Terminate all other wires that are unused to ensure they cannot cause shorting.
-4. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-5. Switch on the CM02.\
-The card will be automatically identified. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
+3. Terminate unused wires to prevent shorting.
+4. Insert the card into the CM02 core board, with the _terminals towards the outer edge of the enclosure_.
+5. Switch on the CM02 and check the card is shown on the cycling display on the core board screen.
 
 ### Calibration
 No calibration is required.
