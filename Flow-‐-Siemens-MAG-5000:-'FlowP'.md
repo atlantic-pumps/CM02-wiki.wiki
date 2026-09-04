@@ -9,7 +9,9 @@
 | **Function** | Flow measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/28c5a8b4-cb3a-4931-ae2a-98d95eafd0e3" width=30%>
 | **CM02 card required** | `FlowP`|
-| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/58cf5e43-d80c-4ae5-be35-5cb228e05217" width=45%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/58cf5e43-d80c-4ae5-be35-5cb228e05217" width=45%> <img width=3%> <img src="https://github.com/user-attachments/assets/da942d42-9ccd-491c-93dd-1558f831f8bb" width=45%> |
+
+
 
 ***
 ## Summary
