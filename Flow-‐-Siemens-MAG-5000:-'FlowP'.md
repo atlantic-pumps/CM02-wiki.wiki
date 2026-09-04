@@ -43,9 +43,10 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 | 57 | R |
 | 56 | S |
 
-3. Terminate unused wires to prevent shorting.
-4. Insert the card into the CM02 core board, with the _terminals towards the outer edge of the enclosure_.
-5. Switch on the CM02 and check the card is shown on the cycling display on the core board screen.
+3. Set the pulse-per-volume dial on the `FlowP` card to match the flowmeter output (newer cards only).
+4. Terminate unused wires to prevent shorting.
+5. Insert the card into the CM02 core board, with the _terminals towards the outer edge of the enclosure_.
+6. Switch on the CM02 and check the card is shown on the cycling display on the core board screen.
 
 
 <p align="center">
