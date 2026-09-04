@@ -9,16 +9,15 @@
 | **Function** | Turbidity measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/3256b76f-9658-4cf8-9663-d84df8c293a9" width=30%>
 | **CM02 card required** | `CM02-Turbidity`|
-| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/1f3752a9-4aba-4f87-82e0-75be652d05e0" width=45%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/1f3752a9-4aba-4f87-82e0-75be652d05e0" width=45%> <img width=3%> <img src="https://github.com/user-attachments/assets/a67b1773-925c-4798-b51f-59598226cf39" width=45%>|
 | **Max Pressure** | 5 bar |
 
 ***
 ## Summary
-This will connect an Aqualabo turbidity sensor to the CM02 and give a reading in NTU.
+Connect an Aqualabo turbidity sensor to output turbidity in NTU.
 
 ## Wiring & setup instructions
-1. Feed the turbidity sensor cable through the appropriate gland in the CM02 enclosure.
-2. Connect the wires from the turbidity sensor into the terminals on the `CM02-Turbidity` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+1. Connect the turbidity sensor into the terminals on the `CM02-Turbidity` card.
 
 | Wire colour | `Turbidity` Terminals|
 | :---: | :---:|
@@ -27,10 +26,9 @@ This will connect an Aqualabo turbidity sensor to the CM02 and give a reading in
 | Green | Green |
 | Red | Red |
 
-3. Terminate all other unused wire colours and insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
-4. Insert the turbidity card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-5. Switch on the CM02.\
-The turbidity card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
+2. Terminate unused wires to prevent shorting and insulate or remove any exposed length of the metal stranded sheath to prevent shorting.
+3. Insert the card into the CM02 core board, with the _terminals towards the outer edge of the enclosure_.
+4. Switch on the CM02 and check the card is shown on the cycling display on the core board screen.
 
 ### Cable extension
 The cable supplied with the Aqualabo turbidity sensor may not be long enough for the application and the cable recommended for any extension is EN50575. This will contain wire colour identification that matches the colours used in the sensor cable. This is preferable over H07 cable to avoid confusion with non-matching colours.
