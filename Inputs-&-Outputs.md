@@ -45,6 +45,8 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 | Distance / Depth | [Vega Vegapuls C21 radar level sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/Distance-%E2%80%90-Vega-Vegapuls-C21-radar-level-sensor:-'CM02%E2%80%90VegapulsC21') | `CM02-VegapulsC21` | mm | 
 | Flow | [Siemens MAG 5000](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP') | `FlowP` | m<sup>3</sup>/hr, litre/sec |
 | Flow | [Siemens MAG 8000](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-8000:-'FlowP') | `FlowP` | m<sup>3</sup>/hr, litre/sec |
+| Flow | [Siemens FMT020](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-FMT020:-'FlowP') | `FlowP` | m<sup>3</sup>/hr, litre/sec |
+
 | Flow | [Any mechanical flowmeter](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Any-mechanical-flowmeter) | `FlowP` | m<sup>3</sup>/hr, litre/sec |
 | pH | [Broadley James pH sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410:-'CM02%E2%80%90PH1') | `CM02-PH1` | pH |
 | Redox | [Khrone ORP 1590 probe](https://github.com/atlantic-pumps/CM02-wiki/wiki/Redox-%E2%80%90-Khrone-ORP-1590-probe:-'CM02%E2%80%90ORP1590') | `CM02-ORP1590` | ORP, mV |
