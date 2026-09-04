@@ -13,7 +13,7 @@
 
 ***
 ## Summary
-This will connect a PanelPilot display to the CM02. The display can be used to display current system states and readings to the user and send inputs to the CM02 via the touchscreen. The display can be customised with features such as buttons, readings, images, control sequences & password protection.
+Connect a PanelPilot touch display. The display can be used to display current system states and readings to the user and send inputs to the CM02 via the touchscreen. The display can be customised with features such as buttons, readings, images, control sequences & password protection.
 
 > [!NOTE]
 > Displays require setup by Atlantic Pumps before installation. PanelPilot displays are not ready to use from the factory.
@@ -24,8 +24,7 @@ This will connect a PanelPilot display to the CM02. The display can be used to d
 
 ## Wiring & setup instructions
 1. Confirm the PanelPilot screen has been programmed before installation.
-2. Feed the cable from the screen through the appropriate gland in the CM02 enclosure.
-3. Connect the wires from the screen into the terminals on the card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+2. Connect the screen into the terminals on the card.
 
 | Screen terminals | `CM02-PanelPilot` Terminals|
 | :---: | :---:|
@@ -34,7 +33,6 @@ This will connect a PanelPilot display to the CM02. The display can be used to d
 | TB4 B | B |
 | TB1 0V | - |
 
-4. Terminate all other wires that are unused to ensure they cannot cause shorting.
-5. Insert the card into a card slot on the CM02 core board with the _cable terminals towards the nearest, outer edge of the enclosure_.
-6. Switch on the CM02.\
-The screen card will be automatically detected. To confirm this, the EnviroHub Installer app will display the new connection on the home screen and the core board screen will add this to the cycling display of status updates.
+3. Terminate unused wires to prevent shorting.
+4. Insert the card into the CM02 core board, with the _terminals towards the outer edge of the enclosure_.
+5. Switch on the CM02 and check the card is shown on the cycling display on the core board screen.
