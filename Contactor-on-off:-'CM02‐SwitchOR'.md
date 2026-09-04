@@ -8,7 +8,7 @@
 | **Function** | Actuator on/off |
 | **Component image** | NA
 | **CM02 card required** | `CM02-SwitchOR`|
-| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/ecf22f78-3d94-4e29-87e7-aa5bbba57baa" width=45%> <img src="https://github.com/user-attachments/assets/e615401e-19bd-4b96-8c64-b06c6ae0dd7f" width=45%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/ecf22f78-3d94-4e29-87e7-aa5bbba57baa" width=45%> <img width=3%> <img src="https://github.com/user-attachments/assets/e615401e-19bd-4b96-8c64-b06c6ae0dd7f" width=45%> |
 
 
 ***
