@@ -9,7 +9,7 @@
 | **Function** | Dosing pump on/off |
 | **Component image** | <img src="https://github.com/user-attachments/assets/c7507650-3f75-44e1-bbf1-e9507d154723" width=30%>
 | **CM02 card required** | `CM02-Dose85MP5` |
-| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/df6e872b-07d6-4a26-bd7a-fca30ef00b1b" width=45%> <img src="https://github.com/user-attachments/assets/4a160aac-d4ed-458c-bcdc-b4e98884248b"  width=45%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/df6e872b-07d6-4a26-bd7a-fca30ef00b1b" width=45%> <img width=3%> <img src="https://github.com/user-attachments/assets/4a160aac-d4ed-458c-bcdc-b4e98884248b"  width=45%> |
 
 
 
