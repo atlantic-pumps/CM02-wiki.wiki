@@ -17,7 +17,7 @@ The device uses a CM02 card socket and a latching slider to make contact with pr
 A power card & header cable are integrated to connect to CM02 core boards.
 
 > [!WARNING]
-> The pogo pins are delicate and should be treated carefully. To protect them, the slider should be retracted into the housing at all times when not in use.
+> Do NOT disconnect / connect CM02 core or cards when the connecting sockets/cables are powered.
 
 ### Update a CM02 card
 1. Connect power to the USB port at the side of the card updater. The display screen will start.
@@ -34,7 +34,9 @@ A power card & header cable are integrated to connect to CM02 core boards.
 2. Connect the power card and header cable to the CM02 core. Similar to installing cards into the CM02, the cable of the power card should be towards the nearest edge of the core/enclosure.
 3. On screen, select `CM02 Core` then `Start`. Status updates will display on screen and an update should take up to 60 seconds.
 4. Once the update is complete, disconnect the CM02 core.
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/5b45da1e-3cd9-4a81-86d9-d7a5fd0b36ed" width=25%>
+</p>
 
 ### Notes
 * An internet connection is required. The device will prompt for WiFi details if it has not previously been connected to the network.
