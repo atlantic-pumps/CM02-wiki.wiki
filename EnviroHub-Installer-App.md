@@ -106,27 +106,11 @@ All parameter inputs & outputs from cards inserted into the CM02 are on the devi
 If a pH sensor is connected, the calibration process can be started by selecting `Calibrate`. Refer to the [calibration instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410:-'CM02%E2%80%90PH1'#ph-calibration) for more information.
 
 ## Firmware updates
-Regular updates are released to both the CM02 core and cards. The CM02 core can be updated via the EnviroHub Installer app or the card updater rig. CM02 cards can only be updated via a card updater rig.
+Regular updates are released to both the CM02 core and cards.
 
-The current firmware version can be found on the device homepage of the EnviroHub Installer app or on the screen of the CM02 core board. The recommended method to update the firmware on a CM02 core board is via the EnviroHub Installer app. This can be completed without opening the enclosure of the CM02.
+|||
+|:---:|---|
+|CM02 Core|Update via the App or [Card Updater](https://github.com/atlantic-pumps/CM02-wiki/wiki/CM02-Card-Updater)|
+|CM02 Card| Update via [Card Updater](https://github.com/atlantic-pumps/CM02-wiki/wiki/CM02-Card-Updater) only|
 
-For instances where this is not possible, such as the CM02 does not have a 4G card or working SIM card, firmware can also be updated via SD card, or via an Atmel-ICE to update the bootloaders as well as the firmware. Instructions can be found on this page on [alternative firmware update methods](https://github.com/atlantic-pumps/CM02-wiki/wiki/Firmware-updates-via-SD-card-&-Atmel%E2%80%90ICE).
-
-### Update via the app
->[!NOTE]
-> This method requires an Android device with Bluetooth and a 4G module installed in the CM02.
-1. Connect power to the CM02 and wait at least 1 minute before continuing.
-2. Select `Search`.  A list of CM02 devices within range should appear, labelled as `EHCM02-XXX` where `XXX` is the serial number of the CM02 device.
-3. Select `Connect` and wait for up to 15 seconds for all peripheral data to appear on the screen.
-4. Select `Firmware Version`.
-6. Select the arrow to the right of `Firmware Version` and wait up to 10 seconds for the `Latest firmware version` to display.
-7. If the latest firmware version is newer than the current firmware version, an `Update` button will appear. 
->[!IMPORTANT]
-> Do not press the `Update` button immediately. Wait at least 10 seconds after the `Update` button appears before selecting it.
-8. Select `Update`. The app will not show any feedback, but the CM02 core board screen will display `Updating`.
-9. The download should be complete after approximately 1 minute. The CM02 screen will restart.
-The update is now complete.
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/1d0a87dc-1dcf-4909-99b1-206ccb226a95" width=30%>
-</p>
+The current firmware version installed on the CM02 core is shown at the top of the device homepage of the EnviroHub Installer app (and on the core board screen). If a newer firmware version is available, an update option will appear. (This requires a 4G connection.)
