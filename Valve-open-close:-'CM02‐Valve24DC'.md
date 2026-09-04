@@ -9,20 +9,20 @@
 | **Function** | Valve actuation |
 | **Component image** | <img src="https://github.com/user-attachments/assets/370ad68a-ab8d-47a3-bfd4-e26baa7b5677" width=30%>
 | **CM02 card required** | `CM02-Valve24DC`|
-| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/b183c205-6e47-4174-bb40-dda8b1583892" width=45%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/b183c205-6e47-4174-bb40-dda8b1583892" width=45%> <img src="https://github.com/user-attachments/assets/3ece0756-50f4-450b-801d-d5743a9a0c18" width=45%> |
 
 
 ***
 ## Summary
-This will connect a wide range of 24VDC actuated valves to be controlled by the CM02.
+Connect a wide range of 24VDC actuated valves.
 
 ### Electrical specification
 * Up to 24VDC 1.5A can be supplied via this card.
 * A separate 24VDC supply is required direct to this card.
+* Positive or negative switching.
 
 ## Wiring & setup instructions
-1. Feed the cable from the valve through the appropriate gland in the CM02 enclosure.
-2. Connect the wires from the valve into the terminals on the `CM02-Valve24DC` card. Use a small flathead screwdriver to depress the orange tab on each terminal as the wires are inserted.
+1. Connect the valve into the terminals on the `CM02-Valve24DC` card.
 
 > [!NOTE]
 > This card is compatible with a wide range of valves, each requiring different supplies & signals. Refer to the valve datasheet for wiring requirements.\
@@ -42,9 +42,9 @@ NC (normally closed) should be connected to the default state that the valve sho
 | `Fully Open` | FO |
 | `Fully Closed` | FC |
 
-4. Set the toggle switch to either `Positive` or `Negative`, dependent upon whether the valve requires positive or negative supply.
+4. Set the jumper (or toggle switch on rev A) to either `Positive` or `Negative`, dependent upon whether the valve requires positive or negative supply.
 5. Terminate any other unused wires to prevent shorting.
 > [!NOTE]
 > Actuator cards including the `CM02-Valve24DC` must be inserted in the correct position on the core board. This is for the CM02 to identify the correct output where more than one of the same card is installed. Refer to the card locations for [standard configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#standard-setup-configurations).
-6. Insert the valve card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-7. Switch on the CM02. The valve card will be automatically detected and the status of the valve will be shown on the Senteos portal and on the app.
+4. Insert the card into the CM02 core board, with the _terminals towards the outer edge of the enclosure_.
+5. Switch on the CM02 and check the card is shown on the cycling display on the core board screen.
