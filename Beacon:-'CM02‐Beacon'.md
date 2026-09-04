@@ -12,17 +12,16 @@
 
 ***
 ## Summary
-This will connect the Werma midi or mini tricolour 24V DC beacon to the CM02 for alerting purposes.
+For the Werma midi or mini tricolour 24V DC beacon
 
 ### Electrical specification
-* This card will supply 24V DC and up to 135mA to the Werma beacon.
+* Card supplies 24V DC up to 135mA to the Werma beacon
 * Outputs polyfused at 500mA.
 
 ## Wiring & setup instructions
 **Connect the beacon for 'tricolour' operation.**
 
-1. Feed the cable from the beacon through the appropriate gland in the CM02 enclosure.
-2. Connect the wires from the valve into the terminals on the `CM02-Beacon` card. Use a small flathead screwdriver to depress the orange tab on each terminal as the wires are inserted.
+1. Connect the wires from the beacon into the terminals on the `CM02-Beacon` card. Use a small flathead screwdriver to depress the orange tab on each terminal as the wires are inserted.
 
 | Connection | `CM02-Beacon` Terminals |
 | :---: | :---:|
@@ -30,6 +29,6 @@ This will connect the Werma midi or mini tricolour 24V DC beacon to the CM02 for
 | X1 | X1 |
 | X2 | X2 |
 
-3. Terminate any other unused wires to prevent shorting.
-4. Insert the valve card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-5. Switch on the CM02. The beacon card will be automatically detected and the status of the beacon will be shown on the Senteos portal and on the app.
+2. Terminate unused wires to prevent shorting.
+3. Insert the card into the CM02 core board, with the cable towards the outer edge of the enclosure.
+4. Switch on the CM02. The beacon card will be automatically detected and the status of the beacon will be shown on the Senteos portal and on the app.
