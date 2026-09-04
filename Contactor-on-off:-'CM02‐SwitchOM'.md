@@ -14,7 +14,7 @@
 ## Summary
 A 24V DC switched relay output and an input for a feedback signal, e.g. overload trip, with a low current 24V output if required.
 
-`CM02-SwitchOR` and `CM02-SwitchOM` are both contactor on/off cards - `CM02-SwitchOR` uses a **relay** and `CM02-SwitchOM` uses a **MOSFET**.\
+`CM02-SwitchOR` and `CM02-SwitchOM` are both contactor on/off cards - `CM02-SwitchOR` uses a **relay** and `CM02-SwitchOM` uses a **MOSFET**.
 * Use `CM02-SwitchOR` by default because the power supply of the switched component is separate to the CM02 supply.\
 * Use `CM02-SwitchOM` for frequently switching applications such as solenoids.
 
