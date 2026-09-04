@@ -9,12 +9,12 @@
 | **Function** | Distance / Depth measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/3712b424-e61b-4eb2-a318-e2f4d836c5cc" width=30%>
 | **CM02 card required** | `CM02-VegapulsC21`|
-| CM02 card wiring | <img src="https://github.com/user-attachments/assets/a842af85-9f86-4e21-bd7f-ba6224358c30" width=45%> |
+| CM02 card wiring | <img src="https://github.com/user-attachments/assets/a842af85-9f86-4e21-bd7f-ba6224358c30" width=45%> <img width=3%> <img src="https://github.com/user-attachments/assets/30d5a97d-a078-412e-8baf-f74164ff2446" width=45%> |
 
 
 ***
 ## Summary
-This will connect a Vega Vegapuls C21 radar level sensor to the CM02 and give the distance from the sensor in millimetres.  This can be displayed on the Senteos online portal to show IBC fill levels, tank levels, river height or another physical value.
+Connect a Vega Vegapuls C21 radar level sensor and output distance from the sensor in millimetres.  This can be displayed on the Senteos online portal to show IBC fill levels, tank levels, river height or another physical value.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/540caa04-c448-4b2f-8950-af3a4e4e017e" width=30%>
@@ -28,8 +28,7 @@ This will connect a Vega Vegapuls C21 radar level sensor to the CM02 and give th
 <img src="https://github.com/user-attachments/assets/f09348d7-5936-45bd-ae04-07bee8beb6b4" width=30%>
 </p>
 
-2. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
-3. Connect the wires from the sensor into the terminals on the `CM02-VegapulsC21` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+2. Connect the sensor into the terminals on the `CM02-VegapulsC21` card.
 
 | Wire colour | `CM02-VegapulsC21` Terminals |
 | :---: | :---:|
@@ -37,10 +36,9 @@ This will connect a Vega Vegapuls C21 radar level sensor to the CM02 and give th
 | Brown | Brn |
 | Black | Blk |
 
-4. Terminate all other wires that are unused to ensure they cannot cause shorting.
-5. Insert the card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure.
-6. Switch on the CM02.\
-The card will be automatically detected. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
+3. Terminate unused wires to prevent shorting.
+4. Insert the card into the CM02 core board, with the _terminals towards the outer edge of the enclosure_.
+5. Switch on the CM02 and check the card is shown on the cycling display on the core board screen.
 
 The sensor output will update once per minute.
 
