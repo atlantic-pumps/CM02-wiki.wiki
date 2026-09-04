@@ -8,7 +8,9 @@
 | **Function** | Dissolved Oxygen measurement |
 | **Component image** | <img src="https://github.com/user-attachments/assets/8a4125e2-63be-4748-a3ef-fb2ddf4d6f42" width=30%>
 | **CM02 card required** | `CM02-RDOBlue`|
-| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/426566e0-ff8f-491c-96a3-761cbb5ffa70" width=45%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/426566e0-ff8f-491c-96a3-761cbb5ffa70" width=45%> <img width=3%> <img src="https://github.com/user-attachments/assets/1baf2043-c952-4a71-937c-2e41df87c9da" width=45%> |
+
+
 
 ***
 ## Summary
