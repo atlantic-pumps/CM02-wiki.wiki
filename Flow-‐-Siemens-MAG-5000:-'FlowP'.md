@@ -13,7 +13,7 @@
 
 ***
 ## Summary
-This will connect a Siemens Magflow meter to the CM02. It counts pulses from the flow meter with a default scaling of 100 litres (0.1 m3) per pulse.
+Connect a Siemens MAG flow meter. It counts pulses from the flow meter with a default scaling of 100 litres (0.1 m3) per pulse.
 It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) versions.
 > [!NOTE] 
 > Note that the pulse duration from the flowmeter must be set to 25 milliseconds or greater. This can be viewed / modified in the flowmeter setup. The factory setting is 66 milliseconds.\
@@ -34,18 +34,16 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 | 2 | Neutral (Blue) |
 | Earth/Ground | Earth/Ground |
 
-2. Feed the signal cable from flow meter through the appropriate gland in the CM02 enclosure.
-3. Connect the wires from the flow meter sensor into the terminals on the `FlowP` card.
+2. Connect the flow meter sensor into the terminals on the `FlowP` card.
 
 | Flow meter terminal | CM02 FlowP-B terminal|
 | :---: | :---: |
 | 57 | R |
 | 56 | S |
 
-4. Insert the card into a card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
-5. Terminate all other wires that are unused to ensure they cannot cause shorting.
-6. Switch on the CM02.\
-The CM02 will automatically detect the flow card is inserted. To confirm this, the installer app will display the new parameter on the home screen and the core board screen will add this parameter to the cycling display of status updates.
+3. Terminate unused wires to prevent shorting.
+4. Insert the card into the CM02 core board, with the _terminals towards the outer edge of the enclosure_.
+5. Switch on the CM02 and check the card is shown on the cycling display on the core board screen.
 
 
 <p align="center">
