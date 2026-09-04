@@ -2,7 +2,6 @@
 > [!WARNING]
 > **Power MUST be disconnected from the CM02 for 10+ seconds before inserting/removing cards.**
 
-
 |||
 | ---: | --- |
 | **Component name** | Siemens MAG 5000 (24V & 230V)|
@@ -36,7 +35,7 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 | 2 | Neutral (Blue) |
 | Earth/Ground | Earth/Ground |
 
-2. Connect the flow meter sensor into the terminals on the `FlowP` card.
+2. Connect the flow meter into the terminals on the `FlowP` card.
 
 | Flow meter terminal | CM02 FlowP-B terminal|
 | :---: | :---: |
