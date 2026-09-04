@@ -36,7 +36,7 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 
 2. Connect the flow meter into the terminals on the `FlowP` card.
 
-| Flow meter terminal | CM02 FlowP-B terminal|
+| Flow meter terminal | CM02 `FlowP` terminal|
 | :---: | :---: |
 | 57 | R |
 | 56 | S |
