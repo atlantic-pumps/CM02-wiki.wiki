@@ -44,11 +44,6 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 5. Insert the card into the CM02 core board, with the _terminals towards the outer edge of the enclosure_.
 6. Switch on the CM02 and check the card is shown on the cycling display on the core board screen.
 
-
-<p align="center">
-  <img width=50% src="https://github.com/user-attachments/assets/ba45418f-7697-48ef-9308-58481871a0cb">
-</p>
-
 ### Calibration
 Confirm that the flow per pulse output from the flowmeter is set to match the input expected by the CM02. The default is 100 litres (0.1 m<sup>3</sup>) per pulse.
 
