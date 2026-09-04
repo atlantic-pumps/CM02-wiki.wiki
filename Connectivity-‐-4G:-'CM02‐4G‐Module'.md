@@ -8,7 +8,8 @@
 | **Function** | 4G Network connection |
 | **Component image** | <img src="https://github.com/user-attachments/assets/362873f3-01e9-4537-882d-90c509e583a9" width=10%>
 | **CM02 card required** | `CM02-4G-Module`|
-| **CM02 card image** | <img src="https://github.com/user-attachments/assets/16edd02a-2861-406b-a998-ee2d5a0e459c" width=30%>
+| **CM02 card image** | <img src="https://github.com/user-attachments/assets/fd0f9c0e-8009-4be0-961c-5c052d6dd5d1" width=30%>
+
 
 ***
 ## Summary
