@@ -21,13 +21,12 @@ It can be used with the 24V (11-30V DC or 11-24V AC) or 230V (115 to 230V AC) ve
 > The manual for the MAG 5000 can be found [here](https://cache.industry.siemens.com/dl/files/683/109810683/att_1103281/v1/A5E02338368en_MAG_5000-6000_OI_en-US.pdf). Refer to page 38 for wiring instructions.
 
 ## Wiring & setup instructions
-1. Connect the flowmeter terminals to the power supply. This power supply can be the CM02 core board or an external supply.
+1. Connect the flowmeter terminals to the power supply. On newer `FlowP` cards, 24V supply terminals are included. Otherwise the power supply can be the CM02 core board or an external supply.
 
 | 24V Flow meter terminals | 24V Power supply terminals|
 | :---: | :---: |
-| 1 | + |
-| 2 | - |
-| Earth/Ground | Earth/Ground |
+| 1 | 24V |
+| 2 | 0V |
 
 | 230V Flow meter terminals | 230V Power supply terminals |
 | :---: | :---: |
