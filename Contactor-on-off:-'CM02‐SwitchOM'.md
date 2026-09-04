@@ -12,11 +12,11 @@
 
 ***
 ## Summary
-A 24V DC switched output and an input for a feedback signal, e.g. overload trip, with a low current 24V output if required.
+A 24V DC switched relay output and an input for a feedback signal, e.g. overload trip, with a low current 24V output if required.
 
 `CM02-SwitchOR` and `CM02-SwitchOM` are both contactor on/off cards - `CM02-SwitchOR` uses a **relay** and `CM02-SwitchOM` uses a **MOSFET**.\
-`CM02-SwitchOR` is used by default because the power supply of the switched component is separate to the CM02 supply.\
-`CM02-SwitchOM` is used for frequently switching applications such as solenoids.
+* Use `CM02-SwitchOR` by default because the power supply of the switched component is separate to the CM02 supply.\
+* Use `CM02-SwitchOM` for frequently switching applications such as solenoids.
 
 ### Electrical specification
 * Switched output: 24V, 1.8A (max 30V)
@@ -28,18 +28,17 @@ A 24V DC switched output and an input for a feedback signal, e.g. overload trip,
 > The maximum current is the total for the entire CM02 device. The total of all output currents should be kept well within this maximum.
 
 ## Wiring & setup instructions
-1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
-2. Connect the wires from the actuator into the terminals on the card `CM02-SwitchOM`. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+1. Connect the actuator into the terminals on the `CM02-SwitchOM` card.
 
 | Connections | `CM02-SwitchOM` Terminals |
 | :---: | :---:|
 | Switched 24V | +ve |
 | 0V | -ve |
-| Feedback input | Return |
-| Output signal | Source |
+| Return input | Return |
+| 24V Source | Source |
 
-3. Terminate all other wires that are unused to ensure they cannot cause shorting.
+2. Terminate unused wires to prevent shorting.
 > [!NOTE]
 > Actuator cards including the `CM02-SwitchOM` must be inserted in the correct position on the core board. This is for the CM02 to identify the correct output where more than one of the same card is installed. Refer to the card locations for [standard configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#standard-setup-configurations).
-4. Insert the card into the card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
-5. Switch on the CM02.  The card will be automatically detected and the status of the input and output terminals be displayed on the CM02 core board screen and in the app.
+3. Insert the card into the CM02 core board, with the _terminals towards the outer edge of the enclosure_.
+4. Switch on the CM02 and check the card is shown on the cycling display on the core board screen.
