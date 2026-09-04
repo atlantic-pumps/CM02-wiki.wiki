@@ -27,9 +27,10 @@ Connect a Siemens MAG 8000 flowmeter. It counts pulses from the flow meter with 
 | 56 | S |
 | Cable clamp in flowmeter | 0VDC on `CM02-PSU24` card |
 
-2. Terminate unused wires to prevent shorting.
-3. Insert the card into the CM02 core board, with the _terminals towards the outer edge of the enclosure_.
-4. Switch on the CM02 and check the card is shown on the cycling display on the core board screen.
+2. Set the pulse-per-volume dial on the `FlowP` card to match the flowmeter output (newer cards only).
+3. Terminate unused wires to prevent shorting.
+4. Insert the card into the CM02 core board, with the _terminals towards the outer edge of the enclosure_.
+5. Switch on the CM02 and check the card is shown on the cycling display on the core board screen.
 
 <p align="center">
   <img width=50% src="https://github.com/user-attachments/assets/906b5e6a-bea6-4a74-a1d7-e006397bf6c4">
