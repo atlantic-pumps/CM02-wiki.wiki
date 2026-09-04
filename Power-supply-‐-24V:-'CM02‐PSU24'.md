@@ -10,7 +10,7 @@
 | **Component image** | NA |
 | **CM02 card required** | `CM02-PSU24`|
 | **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/99d6b67b-55d1-47a6-9d35-646464c184e1" width=45%> <img width=3%>
-<img src="https://github.com/user-attachments/assets/eb53b4e6-65a9-4a1a-b092-d18ad3b66d8e" width=45%>
+<img src="https://github.com/user-attachments/assets/eb53b4e6-65a9-4a1a-b092-d18ad3b66d8e" width=45%> |
 
 
 ***
