@@ -12,8 +12,8 @@
 
 ***
 ## Summary
-This CM02 card will control a Prominent Gamma XL dosing pump. The dose rate of the pump is controlled by the card and transmitted as an analogue 4-20mA signal.\
-A 0730 pump can deliver 30 litre/hour at 7 bar.
+Control a Prominent Gamma XL dosing pump. The dose rate of the pump is controlled by the card and transmitted as an analogue 4-20mA signal.\
+A '0730' pump can deliver 30 litre/hour at 7 bar.
 
 * [CM02 Wiring instructions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#cm02-wiring-instructions)
 * [Pump Installation & Operation](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL'#pump-installation--operation)
@@ -22,8 +22,7 @@ A 0730 pump can deliver 30 litre/hour at 7 bar.
 
 
 ## CM02 Wiring instructions
-1. Feed the pump cables through the appropriate glands in the CM02 enclosure.
-2. Connect the wires from the sensor into the terminals on the `CM02-ProMinentGXL` card. The config IO port is the leftmost port on the pump. The external control port is the middle port on the pump.
+1. Connect the pump into the terminals on the `CM02-ProMinentGXL` card. The config IO port is the leftmost port on the pump. The external control port is the middle port on the pump.
 
 | Port & Wire colour | `CM02-ProMinentGXL` Terminals |
 | :---: | :---:|
@@ -37,10 +36,9 @@ A 0730 pump can deliver 30 litre/hour at 7 bar.
 | External Control Blue | Config Blu |
 | External Control Black | Config Blk |
 
-3. Terminate all other wires that are unused to ensure they cannot cause shorting.
-4. Insert the CM02 card into a card slot on the CM02 core board with the cable towards the nearest, outer edge of the enclosure. If the pump is part of a standard configuration such as EnviroHub TU02, the card must be inserted in the correct position. Refer to [System configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#system-configurations) for more information.
-5. Switch on the CM02.\
-The card will be automatically detected. To confirm this, the EnviroHub installer app will display `dose 0.0l/hr` on the home screen and the core board screen will add this parameter to the cycling display of status updates.
+2. Terminate unused wires to prevent shorting.
+4. Insert the card into the CM02 core board, with the _terminals towards the outer edge of the enclosure_. If the pump is part of a standard configuration such as EnviroHub TU02, the card must be inserted in the correct position. Refer to [System configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#system-configurations) for more information.
+5. Switch on the CM02 and check the card is shown on the cycling display on the core board screen.
 
 ## Pump installation & Operation
 ### Cables
