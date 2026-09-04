@@ -9,24 +9,32 @@
 | **Function** | Dosing pump on/off |
 | **Component image** | <img src="https://github.com/user-attachments/assets/c7507650-3f75-44e1-bbf1-e9507d154723" width=30%>
 | **CM02 card required** | `CM02-Dose85MP5` |
-| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/df6e872b-07d6-4a26-bd7a-fca30ef00b1b" width=45%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/df6e872b-07d6-4a26-bd7a-fca30ef00b1b" width=45%> <img src="https://github.com/user-attachments/assets/4a160aac-d4ed-458c-bcdc-b4e98884248b"  width=45%> |
+
+
 
 ***
 ## Summary
-This provides **two** 0V outputs for controlling solid state relays which in turn control **two** Stenner 85MP5 pumps. The relays should be wired with positive permanently applied.\
-The required dose rate is sent to the card, and the card outputs calculates the required duty cycle for each three minute period to achieve the desired dose rate.
+**Two** 0V outputs to control relays to run **two** Stenner 85MP5 pumps. The relays should be wired with positive permanently applied.\
+The CM02 core sends a dose rate instruction to the card and the card calculates the required duty cycle in three minute periods to output this dose rate.
 
 ## Wiring & setup instructions
-1. Feed the sensor cable through the appropriate gland in the CM02 enclosure.
-2. Connect the wires from the pump into the terminals on the `CM02-Dose85MP5` card. Use a pair of long nose pliers to depress the white toggle on each terminal as the wires are inserted.
+1. Connect the pumps into the terminals on the `CM02-Dose85MP5` card.
 
-| Connection | `CM02-Dose85MP5` Terminals |
+| Connection | `CM02-Dose85MP5-A` Terminals |
 | :---: | :---:|
 | 0V pump relay 1 | 0V 1 |
 | 0V pump relay 2 | 0V 2 |
 
-3. Terminate all other wires that are unused to ensure they cannot cause shorting.
+| Connection | `CM02-Dose85MP5-B` Terminals |
+| :---: | :---:|
+| 24V pump relay 1 | 24V 1 |
+| 0V pump relay 1 | 0V 1 |
+| 24V pump relay 2 | 24V 2 |
+| 0V pump relay 2 | 0V 2 |
+
+2. Terminate unused wires to prevent shorting.
 > [!NOTE]
 > Actuator cards including the `CM02-Dose85MP5` must be inserted in the correct position on the core board. This is for the CM02 to identify the correct output where more than one of the same card is installed. Refer to the card locations for [standard configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#standard-setup-configurations).
-4. Insert the card into the card slot on the CM02 core board with the _cable towards the nearest, outer edge of the enclosure_.
-5. Switch on the CM02.  The card will be automatically detected and the status of each 0V output will start displaying on the CM02 core board screen and in the app.
+3. Insert the card into the CM02 core board, with the _terminals towards the outer edge of the enclosure_.
+4. Switch on the CM02 and check the card is shown on the cycling display on the core board screen.
