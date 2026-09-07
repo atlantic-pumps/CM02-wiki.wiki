@@ -1,5 +1,5 @@
 > [!NOTE]
-> State machine viewing & editing on Senteos requires core firmware version 4.3 and 4G Module version 3.6 or later.
+> State machine viewing & editing on Senteos requires **core firmware version 4.3 and 4G Module version 3.6** or later.
 
 > [!NOTE]
 > To view or edit state machines, a user must have Admin permissions.
@@ -32,9 +32,6 @@ On Senteos, the state machine will display blank until either:
 </p>
 
 ## Edit a state machine via Senteos
-> [!WARNING]
-> Care must be taken when editing state machines, particularly on live devices. The state machine setup process will not verify for errors or conflicts in rules and conditions so unexpected behaviour may occur.
-
 All values in the state machine can be edited:
 * States and state machines can be renamed.
 * Rules and conditions can be edited, including setpoints and parameters 
@@ -59,6 +56,8 @@ The portal will show this as `Desired Config` and `Reported Config`:
 <p align="center">
 <img src="https://github.com/user-attachments/assets/73fa49df-9a61-4566-a936-8561550e2109" width=30%>
 </p>
+
+If action buttons are configured for the device, allow a few minutes for these to also show the latest values.
 
 ### Update dose rate on a standard TU02
 > [!NOTE]
@@ -87,7 +86,7 @@ The dose rates are set in the `Dosing` state machine as proportional constants i
 
 ### Update pH setpoint on a standard TU02
 > [!NOTE]
-> Editing setpoints on any other system will be similar, but the condition numbers may be different.
+> For systems other than a TU02, editing setpoints will be similar but the condition numbers may be different.
 
 The pH limits are set in the `Sparger` state machine.
 
