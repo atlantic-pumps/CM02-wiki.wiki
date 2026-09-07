@@ -8,7 +8,7 @@ By default, chemical dosing on an EnviroHub TU02 is proportional to flow. This c
 
 | Application | Dosing | Units |
 | :---: | :---: | --- |
-|EnviroHub TU02 (standard)|Proportional to flow|m3 of chemical per m3 of water|
+|EnviroHub TU02 (default)|Proportional to flow|m3 of chemical per m3 of water|
 |EnviroHub TU02 (TPD) |Proportional to flow and turbidity|m3 of chemical per m3 of water per NTU|
 
 Therefore TPD will give the following behaviour:
@@ -28,21 +28,19 @@ The dose rate proportional factor should be inputted as a negative value.
 The CM02 card requirement is the same as for a standard EnviroHub TU02, with a turbidity card being required not optional.
 
 1. Insert all cards listed and in the order shown (refer to [System Configurations](https://github.com/atlantic-pumps/CM02-wiki/wiki/Inputs-&-Outputs#system-configurations) for more information on card order).
-2. On the EnviroHub Installer App, run the `TU02 Turbidity` configurator.
-<img src="https://github.com/user-attachments/assets/61af5b8d-b1e7-4613-8322-b16fb9a7014e" width=25%>
-
+2. On the EnviroHub Installer App, run the `TU02 TPD` configurator.
 3. The system will now operate as per a standard TU02, apart from this modification to dosing.
 
 ### Cards required
 | Order | CM02 Card | Function | |
 |:---:|:---:|:---:|:---:|
-| 1	| `CM02-PH1`	| pH	| Same as standard TU02
-| 2	| `CM02-FlowP`	| Flowrate	| Same as standard TU02
-| 3	| `CM02-Switch`	| Selector switch input	| Same as standard TU02
-| 4	| `CM02-SwitchOR`	| Pump output and floatswitch input	| Same as standard TU02
-| 5	| `CM02-SwitchOM`	| Solenoid output	| Same as standard TU02
-| 6	| `CM02-Dose85MP5`	| 2x Dosing pumps	| Same as standard TU02
-| 7	| `CM02-SwitchOR`	| Agitator output	| Same as standard TU02
-| 8	| `CM02-PSU24`	| 24V DC power supply	| Same as standard TU02
+| 1	| `CM02-PH1`	| pH	| Same as default TU02
+| 2	| `CM02-FlowP`	| Flowrate	| Same as default TU02
+| 3	| `CM02-Switch`	| Selector switch input	| Same as default TU02
+| 4	| `CM02-SwitchOR`	| Pump output and floatswitch input	| Same as default TU02
+| 5	| `CM02-SwitchOM`	| Solenoid output	| Same as default TU02
+| 6	| `CM02-Dose85MP5`	| 2x Dosing pumps	| Same as default TU02
+| 7	| `CM02-SwitchOR`	| Agitator output	| Same as default TU02
+| 8	| `CM02-PSU24`	| 24V DC power supply	| Same as default TU02
 | 9	| `CM02-Turbidity` | Turbidity	| Additional
-| 10	| `CM02-4G Module`	| 4G connectivity	| Same as standard TU02
+| 10	| `CM02-4G Module`	| 4G connectivity	| Same as default TU02
