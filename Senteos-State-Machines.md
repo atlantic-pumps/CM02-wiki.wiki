@@ -1,5 +1,5 @@
 > [!NOTE]
-> State machine viewing & editing on Senteos requires both the CM02 core board and 4G Module to be updated to July 2026 or later.
+> State machine viewing & editing on Senteos requires core firmware version 4.3 and 4G Module version 3.6 or later.
 
 > [!NOTE]
 > To view or edit state machines, a user must have Admin permissions.
