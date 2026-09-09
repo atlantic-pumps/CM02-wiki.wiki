@@ -1,5 +1,5 @@
 > [!NOTE]
-> Requires both **CM02 core firmware version 4.3 and 4G Module 3.6 **or later.
+> Requires both **CM02 core firmware version 4.3 and 4G Module 3.6** or later.
 
 > [!NOTE]
 > When viewed in the EnviroHub Installer App, dose rate rules will currently display as blank for turbidity proportional dosing. This will be corrected in an imminent update. The dose rate can be checked, confirmed & edited via Senteos in the State Machine viewer. If the dose rate rule is shown in the Senteos `Reported Config`, then this confirms the rule is present and running, regardless of it not being displayed in the App.
