@@ -1,6 +1,3 @@
-> [!IMPORTANT]
-> Feature not released yet
-
 > [!NOTE]
 > State machine viewing & editing on Senteos requires **core firmware version 4.3 and 4G Module version 3.6** or later.
 
