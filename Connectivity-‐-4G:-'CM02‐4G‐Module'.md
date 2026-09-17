@@ -38,3 +38,7 @@ The 4G card is supplied as a stack of two PCBs: the base card includes a SIM car
 <img src="https://github.com/user-attachments/assets/775c4c2b-ed76-4b8f-9338-45215fd8be1b" width=40%>
 <img src="https://github.com/user-attachments/assets/128bff3b-62e0-4eb1-a181-68fc2c532d4f" width=40%>
 </p>
+
+### Tips
+* Core board screen shows 'running' when 4G has connected
+* Typical rssi value is -70. Anything below -80 is a weaker signal.
