@@ -8,7 +8,8 @@
 | **Function** | Actuator on/off |
 | **Component image** | NA
 | **CM02 card required** | `CM02-SwitchOR`|
-| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/ecf22f78-3d94-4e29-87e7-aa5bbba57baa" width=45%> <img width=3%> <img src="https://github.com/user-attachments/assets/e615401e-19bd-4b96-8c64-b06c6ae0dd7f" width=45%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/c51ca2c5-29db-4cc3-97c2-d354513a6c50" width=45%> <img width=3%> <img src="https://github.com/user-attachments/assets/ecfdb770-7c4b-4e74-8a49-72d6a30e62f0" width=45%> |
+
 
 
 ***
@@ -31,18 +32,20 @@ This will provide a 0V contact relay output for items such as generators, AC con
 
 | Connections | `CM02-SwitchOR-A` Terminals |
 | :---: | :---:|
-| Positive | NO |
-| Negative | COM |
-| Return input | Return |
-| 24V Source | Source|
+| Actuator positive | NO |
+| 24V supply | COM |
+| Switch output | Return |
+| Switch input | Source|
 
 | Connections | `CM02-SwitchOR-B` Terminals |
 | :---: | :---:|
-| NC Positive | NC |
-| Negative | COM |
-| NO Positive | NO |
-| Return input | Return |
-| 24V Source | Source|
+| NC Actuator positive | NC |
+| 24V supply | COM |
+| NO Actuator positive | NO |
+| Switch output | Return |
+| Switch input | Source|
+
+Connect NO or NC.
 
 2. Terminate unused wires to prevent shorting.
 > [!NOTE]
