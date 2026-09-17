@@ -8,7 +8,8 @@
 | **Function** | Actuator on/off |
 | **Component image** | NA
 | **CM02 card required** | `CM02-SwitchOM`|
-| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/142060fb-c0f8-4261-a2f3-5340ef94024a" width=45%> |
+| **CM02 card wiring** | <img src="https://github.com/user-attachments/assets/7ef2a27e-9d76-4386-a066-065a8b0f5192" width=45%> |
+
 
 ***
 ## Summary
@@ -34,8 +35,8 @@ A 24V DC switched relay output and an input for a feedback signal, e.g. overload
 | :---: | :---:|
 | Switched 24V | +ve |
 | 0V | -ve |
-| Return input | Return |
-| 24V Source | Source |
+| Switch output | Return |
+| Switch input | Source |
 
 2. Terminate unused wires to prevent shorting.
 > [!NOTE]
