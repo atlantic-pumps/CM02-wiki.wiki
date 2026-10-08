@@ -2,7 +2,7 @@
 > **For Administrator guidance please click [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Online-Portal-%E2%80%90-Admin)**
 
 > [!NOTE]
-> **For latest Senteos updates please click [here]()**
+> **For info on latest update releases to Senteos please click [here]()**
 
 ## Overview
 ![Senteos_device_1_med](https://github.com/user-attachments/assets/1eeaf94a-e446-4566-9547-ffa8adab97d6)
