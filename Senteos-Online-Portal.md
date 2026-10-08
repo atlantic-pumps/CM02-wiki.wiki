@@ -1,7 +1,12 @@
 > [!TIP]
 > **For Administrator guidance please click [here](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Online-Portal-%E2%80%90-Admin)**
+
+> [!NOTE]
+> **For latest Senteos updates please click [here]()**
+
 ## Overview
 ![Senteos_device_1_med](https://github.com/user-attachments/assets/1eeaf94a-e446-4566-9547-ffa8adab97d6)
+
 
 The Senteos Engine is a web portal for viewing parameters monitored by EnviroHub CM01 and CM02 devices. Information is displayed graphically for users to view with data from multiple systems and sites accessible in one place. Historical data is recorded and can be viewed for environmental compliance.
 
