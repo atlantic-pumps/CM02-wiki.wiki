@@ -10,6 +10,10 @@ Dosing proportional to turbidity added. See this page for more info: [Turbidity 
 CM02 state machines can be edited by admin users via Senteos as well as via the EnviroHub Installer App.
 See this page for more info: [Senteos State Machines](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-State-Machines)
 
+### Notifications log
+1/8/2026
+Technical and Super Admin users can now view the log of hard/soft limit alerts as well as the pre-existing gateway/device offline alerts under the Notifications heading in the admin site.
+
 ### Deleted sites management
 1/5/2026
 
