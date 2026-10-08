@@ -1,15 +1,28 @@
 ### State machine editing via Senteos
 1/9/2026
+
 CM02 state machines can be edited by admin users via Senteos as well as via the EnviroHub Installer App.
-This is accessed via the menu button when on a device page.
+See this page for more info [Senteos state machines](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-State-Machines)
 
 
 
 ### Ability to see 'Machine Selector Switch' status from the portal
 1/11/2025
+
 Switch input for machine selector switches can be tagged as such and shown on the device page as a lamp. Admin can quickly confirm selector switch is on remotely when troubleshooting
 
 ### Beacon integration added
 1/8/2025
+
 Beacon card released for CM02 to run a tricolour outdoor beacon. For use as a system status indicator.
 Beacon colour can be shown as lamps on Senteos
+
+### Automated setup of new devices
+1/3/2025
+
+When a new CM02 connects to Senteos for the first time, it will be shown in the Unclaimed Device Pool (admin portal). A graph for each parameter will be created automatically to reduce the manual setup stages.
+
+### System overviews
+1/12/2024
+
+System overviews can be added to device pages. Upload an image or pdf to admin page of the device and an option to view it will shown on the device page.
