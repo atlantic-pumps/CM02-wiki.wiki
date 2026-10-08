@@ -1,10 +1,19 @@
+### Turbidity proportional dosing
+1/9/2026
+
+Dosing proportional to turbidity added. See this page for more info: [Turbidity Proportional Dosing](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-Proportional-Dosing-(TPD))
+
+
 ### State machine editing via Senteos
 1/9/2026
 
 CM02 state machines can be edited by admin users via Senteos as well as via the EnviroHub Installer App.
-See this page for more info [Senteos state machines](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-State-Machines)
+See this page for more info: [Senteos State Machines](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-State-Machines)
 
+### Deleted sites management
+1/5/2026
 
+When a site is deleted, all devices assigned to that site return to the Unclaimed Devices Pool.
 
 ### Ability to see 'Machine Selector Switch' status from the portal
 1/11/2025
@@ -21,6 +30,11 @@ Beacon colour can be shown as lamps on Senteos
 1/3/2025
 
 When a new CM02 connects to Senteos for the first time, it will be shown in the Unclaimed Device Pool (admin portal). A graph for each parameter will be created automatically to reduce the manual setup stages.
+
+### ORP 
+1/9/2025
+
+ORP new parameter added
 
 ### System overviews
 1/12/2024
