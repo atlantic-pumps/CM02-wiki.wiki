@@ -30,7 +30,7 @@ Connect a wide range of 24VDC actuated valves.
 
 NC (normally closed) should be connected to the default state that the valve should take. If the valve should be 'open unless closed', then the `Open` from the valve should be connected to `NC` and the `Close` from the valve to `NO`. If the valve should be 'closed unless opened', then the connections should be reversed.
 
-
+### Default connections (including EFMB valves)
 | Connection | `CM02-Valve24DC` Terminals |
 | :---: | :---:|
 | +24VDC supply |  +in 24VDC supply |
@@ -41,6 +41,23 @@ NC (normally closed) should be connected to the default state that the valve sho
 | `Open` or `Close` | NC |
 | `Fully Open` | FO |
 | `Fully Closed` | FC |
+
+### Connection to J4C valves
+Valve card switch or jumper on the "positive" setting.
+| Connection | `CM02-Valve24DC` Terminals |
+| :---: | :---:|
+| +24VDC supply |  +in 24VDC supply |
+| 0VDC |  -in 24VDC supply |
+| Black plug pin 1 | + |
+| Grey plug pin 1 | - |
+| Grey plug pin 2 | NC |
+| Grey plug pin 3 | NO |
+| Black plug pin 3 | FO |
+| Black plug pin 2 | FC |
+
+
+
+
 
 4. Set the jumper (or toggle switch on rev A) to either `Positive` or `Negative`, dependent upon whether the valve requires positive or negative supply.
 5. Terminate any other unused wires to prevent shorting.
