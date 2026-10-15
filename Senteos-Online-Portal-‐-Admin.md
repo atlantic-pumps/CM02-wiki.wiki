@@ -1,5 +1,4 @@
-An admin user of the Senteos Online Portal has access rights to the management of the portal for their company. This user type is able to add, remove 
-and manage companies, sites, devices and users as well as modify other settings such as configuring action buttons and editing state machines.
+The Senteos portal is managed by logging into the separate admin site.
 
 #### [1. Setup & remove: companies, sites, users, devices & parameters](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-%E2%80%90-Setup-&-remove-entities)
 #### [2. Dose rate actions](https://github.com/atlantic-pumps/CM02-wiki/wiki/Senteos-Portal-Admin-%E2%80%90-Dose-Rate-Changes)
@@ -8,28 +7,42 @@ and manage companies, sites, devices and users as well as modify other settings 
 
 ***
 
-## User types
-The following user types are available within the Senteos portal:
+## User roles
+There are four available user roles with differing levels of permissions.
+* `Client / Site User` is for end user clients. They cannot change any settings.
+* `Admin` is for managers at the end user site/company or administrators at hire partners. They can setup new devices and manage common device settings.
+* `Technical` is for senior technical staff at hire partners. They can manage all device settings including remote system changes.
+* `Superadmin` is reserved for technical managers of Senteos only. They can access all settings.
+
+| Capability	| Client / Site User	| Admin	| Technical	| Super Admin |
+| --- | --- | --- | --- | --- |
+| View assigned Sites	| ✓	| ✓	| ✓	| ✓ | 
+| Invoke Actions	| Designated only	| Designated only	| ✓	| ✓ | 
+| Access the Django admin	| ✗	| ✓	| ✓	| ✓ | 
+| Manage Companies	| ✗	| ✓	| ✓	| ✓ | 
+| Manage Sites	| ✗	| ✓	| ✓	| ✓ | 
+| Manage Client / Site Users	| ✗	| ✓	| ✓	| ✓ | 
+| Manage Devices	| ✗	| ✓	| ✓	| ✓ | 
+| Manage Parameters	| ✗	| ✓	| ✓	| ✓ | 
+| Manage Actions	| ✗	| ✗	| ✓	| ✓ | 
+| Create Admin accounts	| ✗	| ✗	| ✓	| ✓ | 
+| View Device Log	| ✗	| ✗	| ✓	| ✓ | 
+| Manage State Machine configs	| ✗	| ✗	| ✓	| ✓ | 
+| Manage unclaimed Devices	| ✗	| ✗	| AP Only	| ✓ | 
+| Create Technical accounts	| ✗	| ✗	| ✗	| ✓ | 
+| Global device access	| ✗	| ✗	| ✗	| ✓ | 
+
+
+
+Information is assigned between companies, sites, devices and users in the following structure.
 <p align="center">
-<img width=50% src="https://github.com/user-attachments/assets/eada4759-aebc-4484-b155-8571ed653b1d">
+<img width=30% src="https://github.com/user-attachments/assets/1356bf9c-1188-4a91-a8c9-949e15ccd09a">
 </p>
 
-<br>
 
 
-| User type | Description | Assigned to |
-| --- | --- | --- |
-| Companies | Company | NA |
-| Sites | Company site | Assigned to a company |
-| Users (manager) | Can view data from several sites | Assigned to several sites |
-| Users (standard) | Can view data from a single site | Assigned to a single site | 
-| Devices | PLC monitors such as CM01 and CM02 | Assigned to a site |
-| Parameters | Measured variables such as pH | Assigned to a device |
-| Actions (CM02 only) | Configurable inputs to send commands to the CM02 e.g. to change dose rates | Assigned to a device |
-||||
-| Admin | System administrator for management of sites & users on the portal | Assigned to a company |
 
-## Log in as an admin
+## Log in to admin site
 1. Go to https://api.senteosengine.com/admin/login or select the `Settings` gear icon in the left sidebar of the Senteos Portal.
 2. Enter your username and password. This is the same as your Senteos portal login.
 
