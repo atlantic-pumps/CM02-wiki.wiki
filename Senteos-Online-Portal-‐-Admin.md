@@ -9,10 +9,10 @@ The Senteos portal is managed by logging into the separate admin site.
 
 ## User roles
 There are four available user roles with differing levels of permissions.
-* `Client / Site User` is for end user clients. They cannot change any settings.
-* `Admin` is for managers at the end user site/company or administrators at hire partners. They can setup new devices and manage common device settings.
-* `Technical` is for senior technical staff at hire partners. They can manage all device settings including remote system changes.
-* `Superadmin` is reserved for technical managers of Senteos only. They can access all settings.
+* `Client / Site User` is for end-customers. Access is scoped strictly to the sites they are explicitly associated with.
+* `Admin` is for customer-service within Atlantic Pumps or an authorised partner company, able to log in to the admin site.
+* `Technical` is a technical role, typically held within Atlantic Pumps but also available to authorised partner companies. Has all Admin capabilities plus access to additional device functionality.
+* `Superadmin` is reserved for technical or engineering within Atlantic Pumps or development partners. Has global access across the entire platform.
 
 | Capability	| Client / Site User	| Admin	| Technical	| Super Admin |
 | --- | --- | --- | --- | --- |
