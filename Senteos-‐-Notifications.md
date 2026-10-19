@@ -1,132 +1,104 @@
-dsdsaEmails
-Invitation/account confirmation
+Emails and SMS notifications are sent as alerts for parameters exceeding set limits, devices offline and for account administration. 
+Notifications for a user can be enabled/disabled in settings.
 
-Subject: Activate your Senteos Portal account
+A full list of possible notifications are below.
 
-Hello { user },
+# Emails
+### Invitation/account confirmation
 
-You have been registered on the Senteos Portal to receive EnviroHub updates.
+`Subject: Activate your Senteos Portal account`
 
-Your username is ‘{ username }’.
+`Hello { user },`
 
-Please click on the link to confirm your registration:
+`You have been registered on the Senteos Portal to receive EnviroHub updates.`
 
-{ invitation_link }
+`Your username is ‘{ username }’.`
 
-The link is valid for 24 hours.
+`Please click on the link to confirm your registration:`
 
-Should you experience any issues with logging in, please contact your EnviroHub supplier.
+`{ invitation_link }`
 
-Thank you!
+`The link is valid for 24 hours.`
 
-The Senteos Engine Team
+`Should you experience any issues with logging in, please contact your EnviroHub supplier.`
 
 
+### Password Reset
 
-Password Reset
+`Subject: Reset your Senteos Portal password`
 
-Subject: Reset your Senteos Portal password
+`Hello { user },`
 
-Hello { user },
+`We received a request to change the password for your Senteos Portal account.`
 
-We received a request to change the password for your Senteos Portal account.
+`To continue, please follow the link:`
 
-To continue, please follow the link:
+`{ reset_password_link }`
 
-{ reset_password_link }
+`Your username, in case you’ve forgotten: { username }`
 
-Your username, in case you’ve forgotten: { username }
+`If you did not request a change, please ignore this email.`
 
-If you did not request a change, please ignore this email.
+`Your password will not change unless you follow the link and enter a new one.`
 
-Your password will not change unless you follow the link and enter a new one.
 
-Thank you!
+### Device status
 
-The Senteos Engine Team
+`Subject: EnviroHub System offline alert`
 
+`Hello,`
 
+`{ device_display_name } ({ device_name }) has gone offline.`
 
-Device status
+`This may require action from yourselves.`
 
-Subject: EnviroHub System offline alert
 
-Hello,
+### Gateway status
 
-{ device_display_name } ({ device_name }) has gone offline.
+`Subject: Gateway has gone offline`
 
-This may require action from yourselves.
+`Hello,`
 
-Kind regards,
+`Gateway ‘{ gateway_id }’ related to the device ‘{ device_display_name }’ has gone offline.`
 
-The Senteos Engine Team
 
+### Limit alert
 
+`Subject: { parameter_name } for { device_display_name } - { device_name } is out of its limit`
 
-Gateway status
+`Hello,`
 
-Subject: Gateway has gone offline
+`{ parameter_name } of { device_display_name } ({ device_name }) is outside of its { soft/hard } limits.`
 
-Hello,
+`For further details, please see your EnviroHub dashboard: { dashboard_link }`
 
-Gateway ‘{ gateway_id }’ related to the device ‘{ device_display_name }’ has gone offline.
 
-Kind regards,
+### Weekly report
 
-The Senteos Engine Team
+`Subject: Weekly reports from EnviroHub`
 
+`Hello { username },`
 
+`Please find attached the data from your assigned devices for the past week.`
 
-Limit alert
+`[Attachments: one PDF report per device]`
 
-Subject: { parameter_name } for { device_display_name } - { device_name } is out of its limit
 
-Hello,
+# SMS
+### Device status
 
-{ parameter_name } of { device_display_name } ({ device_name }) is outside of its { soft/hard } limits.
+`{ device_display_name } ({ device_name }) has gone offline. This may require action from yourselves.`
 
-For further details, please see your EnviroHub dashboard: { dashboard_link }
 
-Kind regards,
+### Gateway status
 
-The Senteos Engine Team
+`Gateway ‘{ gateway_id }’ related to the device ‘{ device_display_name }’ has gone offline.`
 
 
+### Limit alert
 
-Weekly report
+`{ parameter_name } of { device_display_name } ({ device_name }) is outside of its { soft/hard } limits. For further details, please see your Senteos dashboard.`
 
-Subject: Weekly reports from EnviroHub
+### Login authentication code
 
-Hello { username },
-
-Please find attached the data from your assigned devices for the past week.
-
-[Attachments: one PDF report per device]
-
-Kind regards,
-
-The Senteos Engine Team
-
-
-SMS
-Device status
-
-{ device_display_name } ({ device_name }) has gone offline. This may require action from yourselves.
-
-
-
-Gateway status
-
-Gateway ‘{ gateway_id }’ related to the device ‘{ device_display_name }’ has gone offline.
-
-
-
-Limit alert
-
-{ parameter_name } of { device_display_name } ({ device_name }) is outside of its { soft/hard } limits. For further details, please see your Senteos dashboard.
-
-
-
-Login authentication code
-
-Your Senteos authentication code: { code }
+`Your Senteos authentication code: { code }`
