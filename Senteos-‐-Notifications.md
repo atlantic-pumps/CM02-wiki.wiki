@@ -3,7 +3,15 @@ Notifications for a user can be enabled/disabled in settings.
 
 A full list of possible notifications are below.
 
-# Emails
+## Notification Frequency
+System status is checked every 5 minutes for limit and offline alerts.
+
+For limit alerts, a notification will be sent every 3 hours for hard limits, and every 12 hours for soft limits until the parameter is no longer beyond the limit. (These are tracked separately, so if a soft limit breach turns into a hard limit breach, a notification will be sent regardless of when the soft limit alert was sent.)
+
+For the device/gateway offline status alerts, a notification is only sent once when the status changes, and no more often than once per hour if the device/gateway is cycling online/offline.
+
+
+# Email Notifications
 ### Invitation/account confirmation
 
 `Subject: Activate your Senteos Portal account`
@@ -84,7 +92,7 @@ A full list of possible notifications are below.
 `[Attachments: one PDF report per device]`
 
 
-# SMS
+# SMS Notifications
 ### Device status
 
 `{ device_display_name } ({ device_name }) has gone offline. This may require action from yourselves.`
