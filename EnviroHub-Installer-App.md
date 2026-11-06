@@ -135,5 +135,5 @@ Test mode allows manual triggering of outputs to confirm their function. Automat
 </p>
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/d970923d-e4b8-4c6c-919d-077c2122bd7" width=30%>
+<img src="https://github.com/user-attachments/assets/26f09d35-ea8a-4e59-8072-a338c33b13f8" width=30%>
 </p>
