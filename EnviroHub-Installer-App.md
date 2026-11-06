@@ -12,7 +12,7 @@ The app can be found on the [Google Play Store](https://play.google.com/store/ap
 4. [Configurators](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#configurators)
 5. [Card parameters](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#card-parameters)
 6. [Firmware updates](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#firmware-updates)
-7. [Test mode]()
+7. [Test mode](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#test-mode)
 
 ## Connect to a device
 1. Connect power to the CM02 and open the EnviroHub CM02 Installer app.
