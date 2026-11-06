@@ -12,6 +12,7 @@ The app can be found on the [Google Play Store](https://play.google.com/store/ap
 4. [Configurators](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#configurators)
 5. [Card parameters](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#card-parameters)
 6. [Firmware updates](https://github.com/atlantic-pumps/CM02-wiki/wiki/EnviroHub-Installer-App#firmware-updates)
+7. [Test mode]()
 
 ## Connect to a device
 1. Connect power to the CM02 and open the EnviroHub CM02 Installer app.
@@ -114,3 +115,14 @@ Regular updates are released to both the CM02 core and cards.
 |CM02 Card| Update via [Card Updater](https://github.com/atlantic-pumps/CM02-wiki/wiki/CM02-Card-Updater) only|
 
 The current firmware version installed on the CM02 core is shown at the top of the device homepage of the EnviroHub Installer app (and on the core board screen). If a newer firmware version is available, an update option will appear. (This requires a 4G connection.)
+
+## Test mode
+> [!NOTE]
+> Requires CM02 core v4.4 onwards and the updated EnviroHub Installer App (Android only currently)
+
+Test mode allows manual triggering of outputs to confirm their function. Automatic system behaviour is disabled whilst in test mode.
+
+1. Connect to the device and access test mode via 3 dots at the top right of the device homepage.
+2. The CM02 will beep, the CM02 display shows `TEST MODE` and the app shows a `TEST MODE` banner at the top.
+3. Manually switch on/off any outputs to check their functions.
+4. Select `exit` to return to normal operation.
