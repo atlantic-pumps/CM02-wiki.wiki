@@ -126,3 +126,14 @@ Test mode allows manual triggering of outputs to confirm their function. Automat
 2. The CM02 will beep, the CM02 display shows `TEST MODE` and the app shows a `TEST MODE` banner at the top.
 3. Manually switch on/off any outputs to check their functions.
 4. Select `exit` to return to normal operation.
+
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/da46e76a-4174-4454-a2a3-cdeded285496" width=20%>
+<img width=5%>
+<img src="https://github.com/user-attachments/assets/606a5a08-697d-4840-9942-8422e99a9d98" width=20%>
+</p>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/d970923d-e4b8-4c6c-919d-077c2122bd7" width=30%>
+</p>
