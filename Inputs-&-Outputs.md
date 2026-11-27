@@ -83,11 +83,11 @@ The standard unit includes all the required cards to monitor flow, turbidity and
 | | CM02 Standard Unit contents | Function |
 | --- | --- | --- |
 | 1 | CM02 core board, enclosure, screws, lid seal, 1x M16 gland, 7x aperture plugs | |
-| 2 | `CM02-PSU24` card | 24V DC power supply card |
-| 3 | `CM02-4G-Module` card | Sending data to online Senteos portal |
-| 4 | `CM02-FlowP` card |  Monitoring flow |
-| 5 | `CM02-Turbidity` card | Monitoring turbidity |
-| 6 | `CM02-PH1` card | Monitoring pH |
+| 2 | [`CM02-PSU24`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V:-'CM02%E2%80%90PSU24') card | 24V DC power supply card |
+| 3 | [`CM02-4G-Module`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G:-'CM02%E2%80%904G%E2%80%90Module') card | Sending data to online Senteos portal |
+| 4 | [`CM02-FlowP`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP') card |  Monitoring flow |
+| 5 | [`CM02-Turbidity`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Aqualabo-Sensor:-'CM02%E2%80%90Turbidity') card | Monitoring turbidity |
+| 6 | [`CM02-PH1`](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410:-'CM02%E2%80%90PH1') card | Monitoring pH |
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/37eb2f33-f555-48bc-933a-22fe0e9f7d46" width=50%>
@@ -112,88 +112,88 @@ For standard systems that do require a configuration, a set list of cards must b
 ## EnviroHub TU02
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
-|1|`CM02-PH1`|pH|
-|2|`CM02-FlowP`|Flowrate|
-|3|`CM02-Switch`|Selector switch input|
-|4|`CM02-SwitchOR`|Pump output and floatswitch input|
-|5|`CM02-SwitchOM`|Solenoid output and CO2 floatswitch input|
-|6|`CM02-Dose85MP5`|2x Dosing pumps|
-|7|`CM02-SwitchOR`|Agitator output|
-|8|`CM02-PSU24`|24V DC power supply|
-|9|`CM02-4G Module`| 4G connectivity |
+|1|[`CM02-PH1`](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410:-'CM02%E2%80%90PH1')|pH|
+|2|[`CM02-FlowP`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP')|Flowrate|
+|3|[`CM02-Switch`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Input-on-off:-'CM02%E2%80%90Switch')|Selector switch input|
+|4|[`CM02-SwitchOR`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR')|Pump output and floatswitch input|
+|5|[`CM02-SwitchOM`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOM')|Solenoid output and CO2 floatswitch input|
+|6|[`CM02-Dose85MP5`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dosing-on-off-:-'CM02%E2%80%90Dose85MP5')|2x Dosing pumps|
+|7|[`CM02-SwitchOR`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR')|Agitator output|
+|8|[`CM02-PSU24`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V:-'CM02%E2%80%90PSU24')|24V DC power supply|
+|9|[`CM02-4G Module`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G:-'CM02%E2%80%904G%E2%80%90Module')| 4G connectivity |
 
 ## EnviroHub TU02 with Turbidity-Proportional-Dosing
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
-|1|`CM02-PH1`| pH |
-|2|`CM02-FlowP`| Flowrate |
-|3|`CM02-Switch`| Selector switch input |
-|4|`CM02-SwitchOR`| Pump output and floatswitch input |
-|5|`CM02-SwitchOM`| Solenoid output and CO2 floatswitch input |
-|6|`CM02-Dose85MP5`|2x Dosing pumps |
-|7|`CM02-SwitchOR`| Agitator output |
-|8|`CM02-PSU24`| 24V DC power supply |
-|9|`CM02-Turbidity`| Turbidity |
-|10|`CM02-4G Module`| 4G connectivity |
+|1|[`CM02-PH1`](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410:-'CM02%E2%80%90PH1')| pH |
+|2|[`CM02-FlowP`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP')| Flowrate |
+|3|[`CM02-Switch`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Input-on-off:-'CM02%E2%80%90Switch')| Selector switch input |
+|4|[`CM02-SwitchOR`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR')| Pump output and floatswitch input |
+|5|[`CM02-SwitchOM`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOM')| Solenoid output and CO2 floatswitch input |
+|6|[`CM02-Dose85MP5`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dosing-on-off-:-'CM02%E2%80%90Dose85MP5')|2x Dosing pumps |
+|7|[`CM02-SwitchOR`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR')| Agitator output |
+|8|[`CM02-PSU24`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V:-'CM02%E2%80%90PSU24')| 24V DC power supply |
+|9|[`CM02-Turbidity`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Aqualabo-Sensor:-'CM02%E2%80%90Turbidity')| Turbidity |
+|10|[`CM02-4G Module`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G:-'CM02%E2%80%904G%E2%80%90Module')| 4G connectivity |
 
 ## EnviroHub HD01 Hydrodem
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
-|1|`CM02-PH`| pH probe |
-|2|`CM02-SwitchOM-B`|  Sparger |
-|3|`CM02-Beacon`| Beacon |
-|4|`CM02-PSUAC 110V`|110V AC power supply |
-|5|`CM02-SwitchOR`| 4G Connectivity |
+|1|[`CM02-PH`](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410:-'CM02%E2%80%90PH1')| pH probe |
+|2|[`CM02-SwitchOM-B`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOM')|  Sparger |
+|3|[`CM02-Beacon`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Beacon:-'CM02%E2%80%90Beacon')| Beacon |
+|4|[`CM02-PSUAC 110V`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-110V%E2%80%90230V:-'CM02%E2%80%90PSUAC')|110V AC power supply |
+|5|[`CM02-SwitchOR`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR')| 4G Connectivity |
 
 ## EnviroHub CT01
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
-|1|`CM02-PSU24`|24V DC power supply |
-|2|`CM02-SwitchOR`| Agitator |
-|3|`CM02-SwitchOR`| Washout pump in CW01 |
-|4|`CM02-SwitchOR`| Booster pump for spray hose |
-|5|`CM02-SwitchOM`| Solenoid output |
-|6|`CM02-SwitchOM`| pH corrected lamp|
-|7|`CM02-Switch`| Selector switch |
-|8|`CM02-PH1`| pH probe|
-|9|`CM02-4G Module`| 4G connectivity |
+|1|[`CM02-PSU24`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V:-'CM02%E2%80%90PSU24')|24V DC power supply |
+|2|[`CM02-SwitchOR`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR')| Agitator |
+|3|[`CM02-SwitchOR`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR')| Washout pump in CW01 |
+|4|[`CM02-SwitchOR`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR')| Booster pump for spray hose |
+|5|[`CM02-SwitchOM`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOM')| Solenoid output |
+|6|[`CM02-SwitchOM`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOM')| pH corrected lamp|
+|7|[`CM02-Switch`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Input-on-off:-'CM02%E2%80%90Switch')| Selector switch |
+|8|[`CM02-PH1`](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410:-'CM02%E2%80%90PH1')| pH probe|
+|9|[`CM02-4G Module`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G:-'CM02%E2%80%904G%E2%80%90Module')| 4G connectivity |
 
 ## EnviroHub Sludge Discharge - 1 valve
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
-|1|`CM02-FlowP`|Flow for Valve 1|
-|2|`CM02-Valve24DC`|Valve 1|
-|3|`CM02-PanelPilot`|Panelpilot screen|
-|4|`CM02-PSU24`|24V DC power supply|
+|1|[`CM02-FlowP`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP')|Flow for Valve 1|
+|2|[`CM02-Valve24DC`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Valve-open-close:-'CM02%E2%80%90Valve24DC')|Valve 1|
+|3|[`CM02-PanelPilot`](https://github.com/atlantic-pumps/CM02-wiki/wiki/PanelPilot-Touchscreen-SGD70%E2%80%90A:-'CM02%E2%80%90PanelPilot')|Panelpilot screen|
+|4|[`CM02-PSU24`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V:-'CM02%E2%80%90PSU24')|24V DC power supply|
 
 ## EnviroHub Sludge Discharge - 6 valves
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
-|1|`CM02-FlowP`|Flow for Valve 1|
-|2|`CM02-FlowP`|Flow for Valve 2|
-|3|`CM02-FlowP`|Flow for Valve 3|
-|4|`CM02-FlowP`|Flow for Valve 4|
-|5|`CM02-FlowP`|Flow for Valve 5|
-|6|`CM02-FlowP`|Flow for Valve 6|
-|7|`CM02-Valve24DC`|Valve 1|
-|8|`CM02-Valve24DC`|Valve 2|
-|9|`CM02-Valve24DC`|Valve 3|
-|10|`CM02-Valve24DC`|Valve 4|
-|11|`CM02-Valve24DC`|Valve 5|
-|12|`CM02-Valve24DC`|Valve 6|
-|13|`CM02-PanelPilot`|Panelpilot screen|
-|14|`CM02-PSU24`|24V DC power supply|
+|1|[`CM02-FlowP`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP')|Flow for Valve 1|
+|2|[`CM02-FlowP`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP')|Flow for Valve 2|
+|3|[`CM02-FlowP`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP')|Flow for Valve 3|
+|4|[`CM02-FlowP`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP')|Flow for Valve 4|
+|5|[`CM02-FlowP`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP')|Flow for Valve 5|
+|6|[`CM02-FlowP`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP')|Flow for Valve 6|
+|7|[`CM02-Valve24DC`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Valve-open-close:-'CM02%E2%80%90Valve24DC')|Valve 1|
+|8|[`CM02-Valve24DC`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Valve-open-close:-'CM02%E2%80%90Valve24DC')|Valve 2|
+|9|[`CM02-Valve24DC`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Valve-open-close:-'CM02%E2%80%90Valve24DC')|Valve 3|
+|10|[`CM02-Valve24DC`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Valve-open-close:-'CM02%E2%80%90Valve24DC')|Valve 4|
+|11|[`CM02-Valve24DC`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Valve-open-close:-'CM02%E2%80%90Valve24DC')|Valve 5|
+|12|[`CM02-Valve24DC`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Valve-open-close:-'CM02%E2%80%90Valve24DC')|Valve 6|
+|13|[`CM02-PanelPilot`](https://github.com/atlantic-pumps/CM02-wiki/wiki/PanelPilot-Touchscreen-SGD70%E2%80%90A:-'CM02%E2%80%90PanelPilot')|Panelpilot screen|
+|14|[`CM02-PSU24`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V:-'CM02%E2%80%90PSU24')|24V DC power supply|
 
 ## EnviroHub HL150
 | Order | CM02 Card | Function |
 | :---: | :---: | :---: |
-|1|`CM02-Phathom`|Turbidity 1|
-|2|`CM02-Phathom`|Turbidity 2|
-|3|`CM02-Phathom`|Turbidity 3|
-|4|`CM02-SwitchOR`|Relay output pump 1|
-|5|`CM02-SwitchOR`|Relay output pump 2|
-|6|`CM02-SwitchOR`|Relay output pump 3|
-|7|`CM02-SwitchOR`|Relay output solenoid valve|
-|8|`CM02-PanelPilot`|Touchscreen|
-|9|`CM02-PSU24`|24V DC power supply|
-|10|`CM02-4G Module`| 4G connectivity |
+|1|[`CM02-Phathom`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW:-'CM02%E2%80%90Phathom')|Turbidity 1|
+|2|[`CM02-Phathom`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW:-'CM02%E2%80%90Phathom')|Turbidity 2|
+|3|[`CM02-Phathom`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW:-'CM02%E2%80%90Phathom')|Turbidity 3|
+|4|[`CM02-SwitchOR`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR')|Relay output pump 1|
+|5|[`CM02-SwitchOR`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR')|Relay output pump 2|
+|6|[`CM02-SwitchOR`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR')|Relay output pump 3|
+|7|[`CM02-SwitchOR`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR')|Relay output solenoid valve|
+|8|[`CM02-PanelPilot`](https://github.com/atlantic-pumps/CM02-wiki/wiki/PanelPilot-Touchscreen-SGD70%E2%80%90A:-'CM02%E2%80%90PanelPilot')|Touchscreen|
+|9|[`CM02-PSU24`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V:-'CM02%E2%80%90PSU24')|24V DC power supply|
+|10|[`CM02-4G Module`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G:-'CM02%E2%80%904G%E2%80%90Module')| 4G connectivity |
