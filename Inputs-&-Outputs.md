@@ -29,29 +29,29 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 
 | Function | Component | CM02 Card |
 | :---: | :---: | :---: |
-| Beacon | [Werma Tricolour Beacon 24V DC](https://github.com/atlantic-pumps/CM02-wiki/wiki/Beacon:-'CM02%E2%80%90Beacon') | `CM02-Beacon` |
-| Contactor on/off | [Generic actuator e.g. solenoid](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOM') | `CM02-SwitchOM` |
-| Contactor on/off | [Generic actuator e.g. pump, agitator](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR') | `CM02-SwitchOR` |
-| Dosing on/off | [Stenner 85MP5 or other fixed dose rate pump](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dosing-on-off-:-'CM02%E2%80%90Dose85MP5')| `CM02-Dose85MP5` |
-| Dosing ProMinent | [ProMinent Gamma XL dosing pump control](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL')| `CM02-ProMinentGXL` |
-| Valve open/close | [Actuated valve 24VDC](https://github.com/atlantic-pumps/CM02-wiki/wiki/Valve-open-close:-'CM02%E2%80%90Valve24DC') | `CM02-Valve24DC` |
+| Beacon | Werma Tricolour Beacon 24V DC | [`CM02-Beacon`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Beacon:-'CM02%E2%80%90Beacon') |
+| Contactor on/off | [Generic actuator e.g. solenoid] | [`CM02-SwitchOM`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOM') |
+| Contactor on/off | Generic actuator e.g. pump, agitator | [`CM02-SwitchOR`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Contactor-on-off:-'CM02%E2%80%90SwitchOR') |
+| Dosing on/off | Stenner 85MP5 or other fixed dose rate pump| [`CM02-Dose85MP5`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dosing-on-off-:-'CM02%E2%80%90Dose85MP5') |
+| Dosing ProMinent | ProMinent Gamma XL dosing pump control| [`CM02-ProMinentGXL`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Prominent-Gamma-XL-'CM02%E2%80%90ProMinentGXL') |
+| Valve open/close | Actuated valve 24VDC | [`CM02-Valve24DC`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Valve-open-close:-'CM02%E2%80%90Valve24DC') |
 
 ## Measurement
 
 | Function | Component | CM02 Card | Measured value |
 |:---:|:---:|:---:|:---:|
-| Conductivity | [ECS20 probe](https://github.com/atlantic-pumps/CM02-wiki/wiki/Conductivity:-ECS20-'CM02%E2%80%90Conductivity') |  `CM02-Conductivity` | microsiemens |
-| Dissolved oxygen | [In-Situ RDOBlue probe](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dissolved-Oxygen-%E2%80%90-In%E2%80%90Situ-RDOBlue-probe:-'CM02%E2%80%90RDOBlue') |  `CM02-RDOBlue` | DO Concentration, DO saturation |
-| Distance / Depth | [Vega Vegapuls C21 radar level sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/Distance-%E2%80%90-Vega-Vegapuls-C21-radar-level-sensor:-'CM02%E2%80%90VegapulsC21') | `CM02-VegapulsC21` | mm | 
-| Flow | [Siemens MAG 5000](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP') | `FlowP` | m<sup>3</sup>/hr, litre/sec |
-| Flow | [Siemens MAG 8000](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-8000:-'FlowP') | `FlowP` | m<sup>3</sup>/hr, litre/sec |
-| Flow | [Siemens FMT020](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-FMT020:-'FlowP') | `FlowP` | m<sup>3</sup>/hr, litre/sec |
-| Flow | [Any mechanical flowmeter](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Any-mechanical-flowmeter) | `FlowP` | m<sup>3</sup>/hr, litre/sec |
-| pH | [Broadley James pH sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410:-'CM02%E2%80%90PH1') | `CM02-PH1` | pH |
-| Redox | [Khrone ORP 1590 probe](https://github.com/atlantic-pumps/CM02-wiki/wiki/Redox-%E2%80%90-Khrone-ORP-1590-probe:-'CM02%E2%80%90ORP1590') | `CM02-ORP1590` | ORP, mV |
-|Total Suspended Solids <sup>[1]</sup>| [Phathom S40-SWW](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW:-'CM02%E2%80%90Phathom') | `CM02-Phathom` | milligram/litre |
-| Turbidity | [Aqualabo NTU sensor](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Aqualabo-Sensor:-'CM02%E2%80%90Turbidity') | `CM02-Turbidity` |  NTU |
-| Turbidity | [Phathom S40-SWW](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW:-'CM02%E2%80%90Phathom') | `CM02-Phathom` | NTU |
+| Conductivity | ECS20 probe |  [`CM02-Conductivity`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Conductivity:-ECS20-'CM02%E2%80%90Conductivity') | microsiemens |
+| Dissolved oxygen | In-Situ RDOBlue probe |  [`CM02-RDOBlue`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Dissolved-Oxygen-%E2%80%90-In%E2%80%90Situ-RDOBlue-probe:-'CM02%E2%80%90RDOBlue') | DO Concentration, DO saturation |
+| Distance / Depth | Vega Vegapuls C21 radar level sensor | [`CM02-VegapulsC21`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Distance-%E2%80%90-Vega-Vegapuls-C21-radar-level-sensor:-'CM02%E2%80%90VegapulsC21') | mm | 
+| Flow | Siemens MAG 5000 | [`FlowP`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-5000:-'FlowP') | m<sup>3</sup>/hr, litre/sec |
+| Flow | Siemens MAG 8000 | [`FlowP`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-MAG-8000:-'FlowP') | m<sup>3</sup>/hr, litre/sec |
+| Flow | Siemens FMT020 | [`FlowP`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Siemens-FMT020:-'FlowP') | m<sup>3</sup>/hr, litre/sec |
+| Flow | Any mechanical flowmeter | [`FlowP`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Flow-%E2%80%90-Any-mechanical-flowmeter) | m<sup>3</sup>/hr, litre/sec |
+| pH | Broadley James pH sensor | [`CM02-PH1`](https://github.com/atlantic-pumps/CM02-wiki/wiki/pH-%E2%80%90-Broadley-James-S410:-'CM02%E2%80%90PH1') | pH |
+| Redox | Khrone ORP 1590 probe | [`CM02-ORP1590`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Redox-%E2%80%90-Khrone-ORP-1590-probe:-'CM02%E2%80%90ORP1590') | ORP, mV |
+|Total Suspended Solids <sup>[1]</sup>| Phathom S40-SWW | [`CM02-Phathom`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW:-'CM02%E2%80%90Phathom') | milligram/litre |
+| Turbidity | Aqualabo NTU sensor | [`CM02-Turbidity`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Aqualabo-Sensor:-'CM02%E2%80%90Turbidity') |  NTU |
+| Turbidity | Phathom S40-SWW | [`CM02-Phathom`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Turbidity-%E2%80%90-Phathom-S40%E2%80%90SWW:-'CM02%E2%80%90Phathom') | NTU |
 
 <sup>[1]</sup> Total Suspended Solids is measured via Turbidity. Lab analysis of a sample is required to correlate the NTU measurement to milligram/litre.
 
@@ -59,11 +59,11 @@ A 4G module card is required for remote control or monitoring. Bluetooth connect
 
 | Function | Component | CM02 Card |
 | :---: | :---: | :---: |
-| Connectivity | [4G module](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G:-'CM02%E2%80%904G%E2%80%90Module') | `CM02-4G-Module` |
-| Control touchscreen | [PanelPilot touchscreen](https://github.com/atlantic-pumps/CM02-wiki/wiki/PanelPilot-Touchscreen-SGD70%E2%80%90A:-'CM02%E2%80%90PanelPilot') | `CM02-PanelPilot` |
-| Power supply 24V | [24V supply](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V:-'CM02%E2%80%90PSU24') | `CM02-PSU24` |
-| Power supply 110V-230V | [110V-230V supply](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-110V%E2%80%90230V:-'CM02%E2%80%90PSUAC') | `CM02-PSUAC` |
-| Switch input (on/off) | [Switch input](https://github.com/atlantic-pumps/CM02-wiki/wiki/Input-on-off:-'CM02%E2%80%90Switch') | `CM02-Switch` |
+| Connectivity | 4G module | [`CM02-4G-Module`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Connectivity-%E2%80%90-4G:-'CM02%E2%80%904G%E2%80%90Module') |
+| Control touchscreen | PanelPilot touchscreen | [`CM02-PanelPilot`](https://github.com/atlantic-pumps/CM02-wiki/wiki/PanelPilot-Touchscreen-SGD70%E2%80%90A:-'CM02%E2%80%90PanelPilot') |
+| Power supply 24V | 24V supply | [`CM02-PSU24`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-24V:-'CM02%E2%80%90PSU24') |
+| Power supply 110V-230V | 110V-230V supply | [`CM02-PSUAC`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Power-supply-%E2%80%90-110V%E2%80%90230V:-'CM02%E2%80%90PSUAC') |
+| Switch input (on/off) | Switch input | [`CM02-Switch`](https://github.com/atlantic-pumps/CM02-wiki/wiki/Input-on-off:-'CM02%E2%80%90Switch') |
 
 # Standard setups
 There are 15 card slots on the CM02 core board for these removeable cards. By default, the CM02 is supplied as either a Base Unit or a Standard Unit.
